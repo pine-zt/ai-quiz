@@ -10859,16 +10859,8 @@ window.QUESTIONS = [
 
 </script>
 <script>
-/* 英语写作积累 · 专题 1–4（选项已由 tools/rebalance_en.js 打散；逐项解析由 tools/merge_en.js 合并）*/
+/* 英语写作积累 · 专题 2–4（语言知识题；逐项解析由 tools/knowledge_only_en.js 整理）*/
 window.EN_CHAPTERS = [
-  {
-    "id": "en-1",
-    "sub": "en",
-    "name": "英语1 · 评分标准与写作要求",
-    "short": "英语一",
-    "desc": "四六级 15 分五档、考研英语一/二字数与分值、14 分范文结构",
-    "source": "Lecture 2 · 31 页"
-  },
   {
     "id": "en-2",
     "sub": "en",
@@ -10927,302 +10919,6 @@ window.EN_CHAPTERS = [
   }
 ];
 window.EN_QUESTIONS = [
-  {
-    "id": "en1-01",
-    "ch": "en-1",
-    "type": "single",
-    "tag": "评分标准",
-    "kp": "CET 作文满分",
-    "diff": "基础",
-    "stem": "四、六级写作（作文）部分的满分是多少？",
-    "options": [
-      "15 分",
-      "100 分",
-      "30 分",
-      "25 分"
-    ],
-    "answer": [
-      0
-    ],
-    "explain": "四、六级作文满分是 15 分，采用五档总体印象评分。",
-    "source": "Lecture 2 p6",
-    "optionExplains": [
-      "15 分：与课件「作文满分为15分，分为五个档次」完全一致，是四六级写作单题的满分。（Lecture 2 p6）",
-      "100 分：课件明确作文满分为 15 分，100 分与这一分值相差悬殊，不能作为单题满分。（Lecture 2 p6）",
-      "30 分：30 分是考研英语（二）写作 A、B 两节的合计分值，不是四六级作文的满分。（Lecture 2 p30）",
-      "25 分：25 分是考研英语（一）写作两节的合计分值，四六级作文满分没有这么高。（Lecture 2 p29）"
-    ]
-  },
-  {
-    "id": "en1-02",
-    "ch": "en-1",
-    "type": "single",
-    "tag": "评分标准",
-    "kp": "14 分档区间",
-    "diff": "基础",
-    "stem": "四六级作文 14 分档对应的分数区间是：",
-    "options": [
-      "13–15 分",
-      "14–15 分",
-      "10–12 分",
-      "11–13 分"
-    ],
-    "answer": [
-      0
-    ],
-    "explain": "四、六级作文 14 分档对应 13–15 分。",
-    "source": "Lecture 2 p6",
-    "optionExplains": [
-      "13–15 分：课件原文「14分档（13-15分）」，区间上下限都吻合。（Lecture 2 p6）",
-      "14–15 分：这是把档位名称「14 分」误当成了区间下限，实际下限是 13 分。（Lecture 2 p6）",
-      "10–12 分：这是 11 分档的区间，不是 14 分档。（Lecture 2 p6）",
-      "11–13 分：课件没有这一档，14 分档的完整区间是 13–15 分。（Lecture 2 p6）"
-    ]
-  },
-  {
-    "id": "en1-03",
-    "ch": "en-1",
-    "type": "single",
-    "tag": "评分标准",
-    "kp": "11 分档区间",
-    "diff": "基础",
-    "stem": "四六级作文 11 分档对应的分数区间是：",
-    "options": [
-      "9–11 分",
-      "8–10 分",
-      "10–12 分",
-      "11–13 分"
-    ],
-    "answer": [
-      2
-    ],
-    "explain": "四、六级作文 11 分档对应 10–12 分。",
-    "source": "Lecture 2 p6",
-    "optionExplains": [
-      "9–11 分：把 11 分档的下限写成 9 分，实际下限是 10 分。（Lecture 2 p6）",
-      "8–10 分：这一区间跨到了 8 分档，11 分档的上限是 12 分。（Lecture 2 p6）",
-      "10–12 分：课件原文「11分档（10-12分）」，与选项完全一致。（Lecture 2 p6）",
-      "11–13 分：这一区间与 14 分档的 13–15 分重叠，不是 11 分档的范围。（Lecture 2 p6）"
-    ]
-  },
-  {
-    "id": "en1-04",
-    "ch": "en-1",
-    "type": "single",
-    "tag": "评分标准",
-    "kp": "8 分档区间",
-    "diff": "基础",
-    "stem": "四六级作文 8 分档对应的分数区间是：",
-    "options": [
-      "8–10 分",
-      "6–8 分",
-      "7–9 分",
-      "5–7 分"
-    ],
-    "answer": [
-      2
-    ],
-    "explain": "四、六级作文 8 分档对应 7–9 分。",
-    "source": "Lecture 2 p6",
-    "optionExplains": [
-      "8–10 分：这是把档位名称当成下限，8 分档的实际下限是 7 分。（Lecture 2 p6）",
-      "6–8 分：6 分属于 5 分档（4–6 分），不在 8 分档内。（Lecture 2 p6）",
-      "7–9 分：课件原文「8分档（7-9分）」，区间完全对应。（Lecture 2 p6）",
-      "5–7 分：这一区间横跨 5 分档与 8 分档，不是 8 分档的完整范围。（Lecture 2 p6）"
-    ]
-  },
-  {
-    "id": "en1-05",
-    "ch": "en-1",
-    "type": "judge",
-    "tag": "评分标准",
-    "kp": "评分方式",
-    "diff": "基础",
-    "stem": "四六级作文采用「按档次总体印象评分」的方式，而不是逐句扣分。",
-    "options": [
-      "正确",
-      "错误"
-    ],
-    "answer": [
-      0
-    ],
-    "explain": "正确，四六级作文采用总体印象评分，不是逐句扣分。",
-    "source": "Lecture 2 p6",
-    "optionExplains": [
-      "正确：课件明确写「四级和六级的作文评分均采用总体印象评分方式」，按整体印象定档。（Lecture 2 p6）",
-      "错误：课件用的是总体印象评分，并无逐句扣分的评分方式，选错误会与原文相反。（Lecture 2 p6）"
-    ]
-  },
-  {
-    "id": "en1-06",
-    "ch": "en-1",
-    "type": "multi",
-    "tag": "评分标准",
-    "kp": "考核技能",
-    "diff": "基础",
-    "stem": "四六级写作的考核技能包括哪些？（多选）",
-    "options": [
-      "思想表达（中心思想、重要信息、观点态度）",
-      "篇章组织（围绕题目、连贯组句成段）",
-      "写作策略",
-      "语言运用（词汇、语法、句式、标点、衔接）"
-    ],
-    "answer": [
-      0,
-      1,
-      2,
-      3
-    ],
-    "explain": "四项都是四六级写作的考核技能。",
-    "source": "Lecture 2 p8",
-    "optionExplains": [
-      "思想表达：对应课件的 A 项，包括表达中心思想、重要信息和观点态度。（Lecture 2 p8）",
-      "篇章组织：对应课件的 B 项，要求围绕题目叙述、议论或描述，并连贯组句成段。（Lecture 2 p8）",
-      "写作策略：对应课件的 D 项「运用写作策略帮助表达」，是独立的考核技能。（Lecture 2 p8）",
-      "语言运用：对应课件的 C 项，包括词汇、语法、句式、标点和衔接手段。（Lecture 2 p8）"
-    ]
-  },
-  {
-    "id": "en1-07",
-    "ch": "en-1",
-    "type": "single",
-    "tag": "考研要求",
-    "kp": "英语一写作总分",
-    "diff": "基础",
-    "stem": "考研英语（一）写作部分的总分是：",
-    "options": [
-      "20 分",
-      "25 分",
-      "30 分",
-      "15 分"
-    ],
-    "answer": [
-      1
-    ],
-    "explain": "考研英语（一）写作部分共 25 分。",
-    "source": "Lecture 2 p29",
-    "optionExplains": [
-      "20 分：20 分是英语（二）B 节短文的分值，不是英语（一）写作总分。（Lecture 2 p30）",
-      "25 分：课件原文「共2小题共25分」，A 节约 100 词 10 分，B 节 150 词 15 分。（Lecture 2 p29）",
-      "30 分：30 分是英语（二）写作 A、B 两节的合计分值。（Lecture 2 p30）",
-      "15 分：15 分只是英语（一）B 节短文的分值，单节分数不等于写作总分。（Lecture 2 p29）"
-    ]
-  },
-  {
-    "id": "en1-08",
-    "ch": "en-1",
-    "type": "single",
-    "tag": "考研要求",
-    "kp": "英语二 B 节字数",
-    "diff": "基础",
-    "stem": "考研英语（二）B 节短文写作的字数要求是：",
-    "options": [
-      "150 词左右",
-      "160–200 词",
-      "100 词左右",
-      "200–250 词"
-    ],
-    "answer": [
-      1
-    ],
-    "explain": "英语（二）B 节要求 160–200 词。",
-    "source": "Lecture 2 p30",
-    "optionExplains": [
-      "150 词左右：150 词是英语（一）B 节的要求，不是英语（二）。（Lecture 2 p29）",
-      "160–200 词：课件原文「写一篇 160~200 词……的短文」，并注明标点不计算在内。（Lecture 2 p30）",
-      "100 词左右：100 词是 A 节应用文的要求，B 节短文要求更长。（Lecture 2 p30）",
-      "200–250 词：课件给出的上限是 200 词，200–250 词超出了要求范围。（Lecture 2 p30）"
-    ]
-  },
-  {
-    "id": "en1-09",
-    "ch": "en-1",
-    "type": "fill",
-    "tag": "考研要求",
-    "kp": "英语一 A 节字数",
-    "diff": "基础",
-    "stem": "考研英语（一）A 节应用文（书信/通知等）要求约 ______ 词。",
-    "options": [],
-    "answer": [],
-    "accept": [
-      "100",
-      "100词",
-      "100 词",
-      "约100词"
-    ],
-    "explain": "考研英语（一）A 节应用文要求约 100 词。逐项看：\n✓ 参考答案：100 词：课件原文「写一篇约 100词（标点符号不计算在内）的应用文」，A 节共 10 分。（Lecture 2 p29）\n○ 误填 150 词：150 词是英语（一）B 节短文的要求，不是 A 节应用文。（Lecture 2 p29）\n○ 误填 160–200 词：这是英语（二）B 节短文的要求，英语（一）A 节只需约 100 词。（Lecture 2 p30）",
-    "source": "Lecture 2 p29"
-  },
-  {
-    "id": "en1-10",
-    "ch": "en-1",
-    "type": "judge",
-    "tag": "考研要求",
-    "kp": "英语二 B 节分值",
-    "diff": "基础",
-    "stem": "考研英语（二）B 节短文写作的分值是 15 分。",
-    "options": [
-      "正确",
-      "错误"
-    ],
-    "answer": [
-      1
-    ],
-    "explain": "错误，英语（二）B 节短文是 20 分，不是 15 分。",
-    "source": "Lecture 2 p30",
-    "optionExplains": [
-      "正确：英语（二）B 节实际是 20 分，说成 15 分与课件原文不符。（Lecture 2 p30）",
-      "错误：课件原文「B 节……共20分」，15 分是英语（一）B 节短文的分值。（Lecture 2 p30）"
-    ]
-  },
-  {
-    "id": "en1-11",
-    "ch": "en-1",
-    "type": "single",
-    "tag": "范文结构",
-    "kp": "14 分范文思路",
-    "diff": "进阶",
-    "stem": "讲义中 14 分范文的典型行文逻辑是：",
-    "options": [
-      "数据堆砌 → 对比 → 反问 → 结束",
-      "先道歉 → 说明原因 → 请求原谅 → 署名",
-      "直接下结论 → 罗列三个例子 → 结尾口号",
-      "现象引入 → 让步 → 明确立场 → 分层论证 → 结论"
-    ],
-    "answer": [
-      3
-    ],
-    "explain": "14 分范文走的是「引入—让步—亮立场—分层论证—结论」的思路。",
-    "source": "Lecture 2 p15",
-    "optionExplains": [
-      "数据堆砌 → 对比 → 反问 → 结束：范文没有堆砌数据，也不是以反问收尾，而是分层说理后作结。（Lecture 2 p15–p18）",
-      "先道歉 → 说明原因 → 请求原谅 → 署名：范文是图画议论文，不含道歉、请求原谅和署名这些书信要素。（Lecture 2 p15–p18）",
-      "直接下结论 → 罗列三个例子 → 结尾口号：范文先引入现象再表态，并非开头就下结论，也没有口号式结尾。（Lecture 2 p15–p18）",
-      "现象引入 → 让步 → 明确立场 → 分层论证 → 结论：范文先描述图画现象，摆出「年轻学生中常见」的论调（让步），再以「然而」转折亮明立场，用首先/此外分层论证，最后基于以上原因收束。（Lecture 2 p15–p18）"
-    ]
-  },
-  {
-    "id": "en1-12",
-    "ch": "en-1",
-    "type": "judge",
-    "tag": "备考策略",
-    "kp": "字数与得分",
-    "diff": "基础",
-    "stem": "四六级作文写得越长，得分一定越高。",
-    "options": [
-      "正确",
-      "错误"
-    ],
-    "answer": [
-      1
-    ],
-    "explain": "错误，课件评分看档次与四项写作技能，并没有「越长分越高」的规则。",
-    "source": "Lecture 2 p6",
-    "optionExplains": [
-      "正确：课件只列五档分值和四项技能，没有说篇幅越长得分越高，该说法缺少依据。（Lecture 2 p6、p8）",
-      "错误：课件列出的评分依据是五档总体印象与四项写作技能，没有任何「长度加分」的规定。（Lecture 2 p6、p8）"
-    ]
-  },
   {
     "id": "en2-01",
     "ch": "en-2",
@@ -11380,21 +11076,28 @@ window.EN_QUESTIONS = [
   {
     "id": "en2-07",
     "ch": "en-2",
-    "type": "fill",
+    "type": "single",
     "tag": "图表描写",
     "kp": "下降表达",
     "diff": "基础",
-    "stem": "请填入表示「下降」的动词（原形，一个词）：The number of visitors began to ______ after 2019.",
-    "options": [],
-    "answer": [],
-    "accept": [
+    "stem": "The number of visitors began to ______ after 2019. 画线处应填表示「下降」的动词原形。",
+    "options": [
       "decline",
-      "decrease",
-      "drop",
-      "fall"
+      "raise",
+      "soar",
+      "remain"
     ],
-    "explain": "表示下降可用 decline、decrease、drop、fall，填原形即可。逐项看：\n✓ 参考答案：decline：课件把 drop/fall/decrease/decline 列为表示下降趋势的动词，此处 began to 后接原形。（Lecture 7 p10）\n✓ 参考答案：decrease：decrease 同样在下降趋势词表中，与 decline 一样可作 began to 后的原形。（Lecture 7 p10）\n✓ 参考答案：drop / fall：drop 与 fall 也都是课件列出的下降表达，填入后语义通顺。（Lecture 7 p10）\n○ 误填 rise / increase：这两个词表示上升，与题干「after 2019 数量下降」的语境相反。（Lecture 7 p10）",
-    "source": "Lecture 7 p10"
+    "answer": [
+      0
+    ],
+    "explain": "表示「下降」且能接在 began to 后的不及物动词是 decline（同义还有 decrease、drop、fall）。",
+    "source": "Lecture 7 p10",
+    "optionExplains": [
+      "decline：不及物动词，意为「下降、减少」，与 after 2019 的转折语境吻合，讲义把它列为下降趋势词（Lecture 7 p10）。",
+      "raise：及物动词，意为「提高、举起」，后面必须带宾语，不能单独放在 began to 后表示数量下降（Lecture 7 p10）。",
+      "soar：意为「急升、猛增」，与题干要求的「下降」方向相反，不能入选（Lecture 7 p10）。",
+      "remain：意为「保持、仍然」，只说明状态不变，不能表达数量下降（Lecture 7 p10）。"
+    ]
   },
   {
     "id": "en2-08",
@@ -11497,18 +11200,28 @@ window.EN_QUESTIONS = [
   {
     "id": "en2-12",
     "ch": "en-2",
-    "type": "fill",
+    "type": "single",
     "tag": "图表描写",
     "kp": "outnumber",
     "diff": "进阶",
-    "stem": "填入一个动词：In 2023, online learners ______ classroom learners by nearly two to one.（数量超过）",
-    "options": [],
-    "answer": [],
-    "accept": [
-      "outnumbered"
+    "stem": "In 2023, online learners ______ classroom learners by nearly two to one.（数量超过）",
+    "options": [
+      "outnumbered",
+      "outnumber",
+      "outnumbering",
+      "outnumbers"
     ],
-    "explain": "应填 outnumber 的过去式 outnumbered。逐项看：\n✓ 参考答案：outnumbered：课件例句用「outnumbered」表示在数量上超过，题干 In 2023 也要求过去式。（Lecture 7 p12）\n○ 误填 outnumber：原形与 In 2023 的过去时语境不符，此处应使用过去式 outnumbered。（Lecture 7 p12）\n○ 误填 outnumbering：进行式需要 be 动词配合，空白处单独填它不符合句子结构。（Lecture 7 p12）",
-    "source": "Lecture 7 p12"
+    "answer": [
+      0
+    ],
+    "explain": "主语 online learners 是复数、时间 In 2023 为过去，谓语用过去式 outnumbered。",
+    "source": "Lecture 7 p12",
+    "optionExplains": [
+      "outnumbered：outnumber 的过去式，既与 In 2023 的过去时间一致，也符合复数主语的数，讲义例句即用此形（Lecture 7 p12）。",
+      "outnumber：动词原形，不能单独作 2023 年已发生事件的谓语，时态不符（Lecture 7 p12）。",
+      "outnumbering：现在分词，不能单独作谓语；若用进行时还缺少 be 动词（Lecture 7 p12）。",
+      "outnumbers：第三人称单数现在时，与复数主语 online learners 及时态 In 2023 都不匹配（Lecture 7 p12）。"
+    ]
   },
   {
     "id": "en3-01",
@@ -11819,19 +11532,28 @@ window.EN_QUESTIONS = [
   {
     "id": "en3-13",
     "ch": "en-3",
-    "type": "fill",
+    "type": "single",
     "tag": "篇章类型",
     "kp": "exemplification",
     "diff": "基础",
-    "stem": "「例证型说明文」的英文术语是 ______。",
-    "options": [],
-    "answer": [],
-    "accept": [
+    "stem": "「例证型说明文」的英文术语是（ ）。",
+    "options": [
       "exemplification",
-      "exemplification essay"
+      "example",
+      "exemplifying",
+      "illustrative"
     ],
-    "explain": "例证型说明文的固定术语是 exemplification。逐项看：\n✓ exemplification——p7 标题就写作「例证型（Exemplification）」，说明它靠典型例子使抽象事物具体化（Lecture 8 p7）。\n○ example——example 只指「例子」这一材料，不是文体类型的术语，故已从 accept 中删去（Lecture 8 p7）。",
-    "source": "Lecture 8 p7"
+    "answer": [
+      0
+    ],
+    "explain": "例证型说明文的固定术语是 exemplification（exemplification essay）。",
+    "source": "Lecture 8 p7",
+    "optionExplains": [
+      "exemplification：讲义 p7 标题写作「例证型（Exemplification）」，指用典型例子把抽象事物具体化的说明文类型（Lecture 8 p7）。",
+      "example：只表示「例子」这一材料，是具体素材的名称，不是文章类型的术语（Lecture 8 p7）。",
+      "exemplifying：动词 exemplify 的现在分词，表示「举例说明」的动作，不是文体名称（Lecture 8 p7）。",
+      "illustrative：形容词「说明性的、例证性的」，可作定语，但不是讲义给这一文体的术语（Lecture 8 p7）。"
+    ]
   },
   {
     "id": "en3-14",
@@ -12068,19 +11790,28 @@ window.EN_QUESTIONS = [
   {
     "id": "en4-09",
     "ch": "en-4",
-    "type": "fill",
+    "type": "single",
     "tag": "论点",
     "kp": "thesis statement",
     "diff": "基础",
-    "stem": "「中心论点」的英文术语是 ______ statement。",
-    "options": [],
-    "answer": [],
-    "accept": [
+    "stem": "「中心论点」的英文术语是（ ）statement。",
+    "options": [
       "thesis",
-      "thesis statement"
+      "topic",
+      "subject",
+      "argument"
     ],
-    "explain": "中心论点的英文术语是 thesis（thesis statement）。逐项看：\n✓ thesis——p10 的结构把 Thesis 放在 Introduction 部分，p3 把论点称作 Argument，须明确（Lecture 9 p3、p10）。\n○ 错填 topic——topic 只是议论的话题，p9 要求引言提出中心论点并表明态度（Lecture 9 p9）。",
-    "source": "Lecture 9 p3"
+    "answer": [
+      0
+    ],
+    "explain": "中心论点的术语是 thesis statement，thesis 即「论点、论题」。",
+    "source": "Lecture 9 p3",
+    "optionExplains": [
+      "thesis：thesis statement 即「中心论点句」，讲义结构把 Thesis 放在 Introduction 部分，是议论文的核心主张（Lecture 9 p3、p10）。",
+      "topic：topic 指「话题」，只是议论的对象，不包含作者态度与主张（Lecture 9 p9）。",
+      "subject：subject 泛指「主题、科目」，范围比中心论点宽，也不要求表明立场（Lecture 9 p9）。",
+      "argument：argument 指「论证、论点」的泛称，讲义 p3 虽用 Argument 指论点，但「中心论点句」的固定术语仍是 thesis statement（Lecture 9 p3）。"
+    ]
   },
   {
     "id": "en4-10",
@@ -12210,34 +11941,8 @@ window.EN_QUESTIONS = [
 
 </script>
 <script>
-/* 英语写作积累 · 专题 5–8（选项已由 tools/rebalance_en.js 打散；逐项解析由 tools/merge_en.js 合并）*/
+/* 英语写作积累 · 专题 5–8（语言知识题；逐项解析由 tools/knowledge_only_en.js 整理）*/
 window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
-  {
-    "id": "en5-01",
-    "ch": "en-5",
-    "type": "single",
-    "tag": "开头段",
-    "kp": "开头段词数",
-    "diff": "基础",
-    "stem": "四六级作文开头段比较合适的长度是：",
-    "options": [
-      "40–60 词",
-      "80–100 词",
-      "10–20 词",
-      "120 词以上"
-    ],
-    "answer": [
-      0
-    ],
-    "explain": "开头段控制在 40–60 词最稳妥。",
-    "source": "核心句型 2.1",
-    "optionExplains": [
-      "40–60 词：资料明确「开头段不宜过长，控制在 40-60 词为宜」，这一长度能兼顾切入话题与表明立场（核心句型 2.1）。",
-      "80–100 词：篇幅偏长，会挤占主体段展开论据的空间，不符合资料建议（核心句型 2.1）。",
-      "10–20 词：过短，难以同时完成切入话题、展示语言功底与表明立场三项任务（核心句型 2.1）。",
-      "120 词以上：几乎相当于整篇短文，开头段严重超载，违背资料要求（核心句型 2.1）。"
-    ]
-  },
   {
     "id": "en5-02",
     "ch": "en-5",
@@ -12395,20 +12100,28 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
   {
     "id": "en5-08",
     "ch": "en-5",
-    "type": "fill",
+    "type": "single",
     "tag": "修辞",
     "kp": "not uncommon",
     "diff": "进阶",
-    "stem": "「It is not uncommon to see…」中，not uncommon 使用的修辞手法是 ______（中文作答）。",
-    "options": [],
-    "answer": [],
-    "accept": [
+    "stem": "「It is not uncommon to see…」中，not uncommon 使用的修辞手法是（ ）。",
+    "options": [
       "双重否定",
-      "否定之否定",
-      "double negative"
+      "比喻",
+      "排比",
+      "倒装"
     ],
-    "explain": "not uncommon 是双重否定，两个否定相抵表肯定，语气比直接说 common 更审慎。逐项看：\n✓ 答案：双重否定（亦接受「否定之否定」「double negative」）：not 与 uncommon 两个否定词连用，实际表达「并不罕见」的肯定含义（核心句型 2.1）。\n说明：这种写法能弱化绝对化判断、增强分寸感，是议论文常见修辞（核心句型 2.1）。",
-    "source": "核心句型 2.1"
+    "answer": [
+      0
+    ],
+    "explain": "not + uncommon 两个否定相抵，属双重否定，语气比直接说 common 更审慎。",
+    "source": "核心句型 2.1",
+    "optionExplains": [
+      "双重否定：not 与 uncommon 两个否定词连用，实际表达肯定「并不罕见」，可弱化绝对判断（核心句型 2.1）。",
+      "比喻：比喻需要本体与喻体，not uncommon 只是否定词叠加，没有打比方（核心句型 2.1）。",
+      "排比：排比要求三个以上结构相似的成分并列，此处只有一个形容词短语（核心句型 2.1）。",
+      "倒装：倒装是把谓语或助动词提前，not uncommon 位于系动词后，语序正常（核心句型 2.1）。"
+    ]
   },
   {
     "id": "en5-09",
@@ -12492,32 +12205,6 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     ]
   },
   {
-    "id": "en5-12",
-    "ch": "en-5",
-    "type": "single",
-    "tag": "备考策略",
-    "kp": "句型数量",
-    "diff": "基础",
-    "stem": "讲义建议，一篇 30 分钟作文熟练调用多少个核心句型即可？",
-    "options": [
-      "越多越好",
-      "1–2 个",
-      "5–8 个",
-      "20 个以上"
-    ],
-    "answer": [
-      2
-    ],
-    "explain": "30 分钟内熟练调用 5–8 个核心句型即可撑起一篇完整作文。",
-    "source": "核心句型 前言",
-    "optionExplains": [
-      "越多越好：堆砌句型容易生硬出错，资料强调熟练变通而非数量（核心句型 前言）。",
-      "1–2 个：数量偏少，难以覆盖开头、主体、结尾与过渡的多种功能（核心句型 前言）。",
-      "5–8 个：资料前言明确「在 30 分钟的考试时间内，熟练调用 5-8 个核心句型」（核心句型 前言）。",
-      "20 个以上：30 分钟内既写不完也难保证质量，远超资料建议（核心句型 前言）。"
-    ]
-  },
-  {
     "id": "en5-13",
     "ch": "en-5",
     "type": "judge",
@@ -12542,21 +12229,28 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
   {
     "id": "en5-14",
     "ch": "en-5",
-    "type": "fill",
+    "type": "single",
     "tag": "话题句型",
     "kp": "spark discussion",
     "diff": "进阶",
-    "stem": "「The issue has sparked widespread discussion.」中 sparked 在此处的意思是 ______（中文）。",
-    "options": [],
-    "answer": [],
-    "accept": [
+    "stem": "「The issue has sparked widespread discussion.」中 sparked 的意思是（ ）。",
+    "options": [
       "引发",
-      "引起",
-      "激起",
-      "触发"
+      "熄灭",
+      "记录",
+      "夸大"
     ],
-    "explain": "sparked 在此引申为「引发」，指话题引起广泛讨论。逐项看：\n✓ 答案：引发（亦接受「引起」「激起」「触发」）：spark 本义「点燃」，在 spark widespread discussion 中引申为引发讨论（核心句型 2.1）。\n说明：该搭配是「现象描述型·社会热点」的高分表达，比 cause 更形象（核心句型 2.1）。",
-    "source": "核心句型 2.1"
+    "answer": [
+      0
+    ],
+    "explain": "spark 本义「点燃」，在 spark discussion 中引申为「引发（讨论）」。",
+    "source": "核心句型 2.1",
+    "optionExplains": [
+      "引发：spark widespread discussion 即「引发广泛讨论」，由「点燃」引申而来，比 cause 更形象（核心句型 2.1）。",
+      "熄灭：熄灭是 spark 的反义方向，且与「讨论」搭配不合逻辑（核心句型 2.1）。",
+      "记录：记录讨论应说 record the discussion，spark 没有「记录」义（核心句型 2.1）。",
+      "夸大：夸大应说 exaggerate，spark 不含「夸大」含义（核心句型 2.1）。"
+    ]
   },
   {
     "id": "en6-01",
@@ -12587,21 +12281,28 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
   {
     "id": "en6-02",
     "ch": "en-6",
-    "type": "fill",
+    "type": "single",
     "tag": "系动词",
     "kp": "prove / turn out",
     "diff": "基础",
-    "stem": "「The plan ______ (证明) to be effective.」请填入一个动词（注意时态与主谓一致）。",
-    "options": [],
-    "answer": [],
-    "accept": [
-      "proved",
+    "stem": "The plan ______ to be effective.（证明）",
+    "options": [
       "proves",
-      "turned out",
-      "turns out"
+      "proves out",
+      "turns",
+      "turns up"
     ],
-    "explain": "prove / turn out 可作系动词，接 to be 表「证明是、结果是」。逐项看：\n✓ 答案：proves（也可填 proved / turns out / turned out）：资料用 prove / turn out 替换 be 动词，例句为 Honesty proves to be the cornerstone…（核心语法 1.1）。\n说明：The plan 为单数第三人称，谓语须用 proves、proved 或 turns out、turned out；原形 prove 会造成主谓不一致（核心语法 1.1）。",
-    "source": "核心语法 1.1"
+    "answer": [
+      0
+    ],
+    "explain": "prove 可作系动词，prove to be + 形容词表示「证明是、结果是」。",
+    "source": "核心语法 1.1",
+    "optionExplains": [
+      "proves：prove 作系动词接 to be，主语 The plan 为第三人称单数，故用 proves，讲义例句即 prove to be the cornerstone（核心语法 1.1）。",
+      "proves out：prove out 是「结果证明成功」的不及物短语，后面不接 to be effective（核心语法 1.1）。",
+      "turns：turn 表示「变成」时直接接形容词，不接 to be；turn to be 不是规范搭配（核心语法 1.1）。",
+      "turns up：turn up 意为「出现、露面」，与「证明有效」无关（核心语法 1.1）。"
+    ]
   },
   {
     "id": "en6-03",
@@ -12931,19 +12632,28 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
   {
     "id": "en6-16",
     "ch": "en-6",
-    "type": "fill",
+    "type": "single",
     "tag": "强调句",
     "kp": "It is…that…",
     "diff": "基础",
     "stem": "强调句的基本结构是：It is / It was + 被强调部分 + ______ + 其余部分。",
-    "options": [],
-    "answer": [],
-    "accept": [
+    "options": [
       "that",
-      "who"
+      "which",
+      "what",
+      "where"
     ],
-    "explain": "强调句结构为 It is/was + 被强调部分 + that/who + 其余部分。逐项看：\n✓ 答案：that（强调人时也可用 who）：资料写明强调人用 who、强调物或状语用 that（核心语法 1.7）。\n说明：判断方法是去掉 It is…that… 后剩余部分仍能成句，这是强调句与形式主语句的区别（核心语法 1.7）。",
-    "source": "核心语法 1.7"
+    "answer": [
+      0
+    ],
+    "explain": "强调句用 It is/was + 被强调部分 + that/who + 其余部分，强调人时可用 who。",
+    "source": "核心语法 1.7",
+    "optionExplains": [
+      "that：讲义写明强调物或状语用 that，强调人可用 who，构成 It is … that … 的固定框架（核心语法 1.7）。",
+      "which：which 引导定语从句或非限制性从句，不用于强调句的连接词位置（核心语法 1.7）。",
+      "what：what 引导名词性从句，强调句的连接词只能是 that 或 who（核心语法 1.7）。",
+      "where：where 引导地点状语从句，不能充当强调句的连接词（核心语法 1.7）。"
+    ]
   },
   {
     "id": "en7-01",
@@ -13156,22 +12866,28 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
   {
     "id": "en7-09",
     "ch": "en-7",
-    "type": "fill",
+    "type": "single",
     "tag": "形容词",
     "kp": "numerous",
     "diff": "基础",
-    "stem": "填入一个形容词替换 many：There are ______ reasons for this phenomenon.",
-    "options": [],
-    "answer": [],
-    "accept": [
+    "stem": "There are ______ reasons for this phenomenon.（替换 many，语气更强）",
+    "options": [
       "numerous",
-      "countless",
-      "myriad",
-      "multitudinous",
-      "innumerable"
+      "much",
+      "a great deal of",
+      "few"
     ],
-    "explain": "能替换 many 的形容词是 numerous、countless 一类，参考答案为 numerous。逐项看：\n✓ numerous：英文释义 many，意为「众多的」，修饰可数复数 reasons（高频词汇 3.6）。\n✓ countless：英文释义 too many to count，意为「无数的」，程度比 many 更强（高频词汇 3.6）。\n✓ myriad：英文释义 a great number of，可直接修饰复数名词，如 myriad reasons（高频词汇 3.6）。\n✓ multitudinous / innumerable：3.6 同组的两个替换词，均表「繁多、数不清」，可修饰复数名词（高频词汇 3.6）。\n○ various：意为「各种各样的」，强调种类而非数量，3.6 的 many 组没有收（高频词汇 3.6）。\n○ a wealth of：书信替换表虽列为 many 的替换，但属量词短语，不合题干「形容词」的要求（书信 高级词汇替换表）。",
-    "source": "高频词汇 3.6"
+    "answer": [
+      0
+    ],
+    "explain": "替换 many 修饰可数复数 reasons，用 numerous（同义 countless、myriad）。",
+    "source": "高频词汇 3.6",
+    "optionExplains": [
+      "numerous：英文释义 many，意为「众多的」，修饰可数复数 reasons，是讲义给出的高分替换（高频词汇 3.6）。",
+      "much：much 修饰不可数名词，不能修饰可数复数 reasons（高频词汇 3.6）。",
+      "a great deal of：同样只修饰不可数名词，与 reasons 搭配错误（高频词汇 3.6）。",
+      "few：few 意为「很少」，语义与 many 相反，也削弱了「理由很多」的论述（高频词汇 3.6）。"
+    ]
   },
   {
     "id": "en7-10",
@@ -13580,30 +13296,6 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       "正确：资料把「一、开头段」的功能定为「写信目的」，7.1–7.3 三个模板的首句也都是目的句（书信 一、7.1–7.3）。",
       "错误：首段若长篇寒暄，会稀释写信目的，不符合英文书信开门见山的格式（书信 一、开头段）。"
     ]
-  },
-  {
-    "id": "en8-14",
-    "ch": "en-8",
-    "type": "fill",
-    "tag": "书信句型",
-    "kp": "I am writing to",
-    "diff": "基础",
-    "stem": "书信开头「I am writing to…」的中文意思是：我写信是为了 ______。",
-    "options": [],
-    "answer": [],
-    "accept": [
-      "…",
-      "……",
-      "说明",
-      "告知",
-      "表达",
-      "申请",
-      "邀请",
-      "感谢",
-      "道歉"
-    ],
-    "explain": "I am writing to... 意为「我写信是为了……」，to 后接动词原形点明目的。逐项看：\n✓ 申请：I am writing to apply for... 即「我写信是为了申请……」，对应 1.1 的申请开头（书信 1.1）。\n✓ 邀请：I am writing to invite you to... 即「我写信是为了邀请你……」，对应 1.2（书信 1.2）。\n✓ 感谢：I am writing to express my sincere gratitude for... 即「我写信是为了感谢……」（书信 1.4）。\n✓ 道歉：I am writing to apologize for... 即「我写信是为了道歉……」（书信 1.5）。\n○ 填名词或形容词：to 后须接 apply、invite、express、apologize 等动词原形，词性不符就错（书信 一、开头段）。",
-    "source": "书信 开头段"
   }
 ]);
 
@@ -13789,7 +13481,7 @@ window.Cloud = (function () {
   var CHAPTERS = (window.QUIZ_CHAPTERS || []).concat(window.EN_CHAPTERS || []);
   var SUBJECTS = [
     { id: "cs", name: "计算机与AI", hint: "9 个讲次 · 课程题库" },
-    { id: "en", name: "英语写作积累", hint: "8 个专题 · 四六级/考研" },
+    { id: "en", name: "英语写作积累", hint: "7 个专题 · 四六级/考研" },
   ];
   function chapterSubject(c) { return (c && c.sub) || "cs"; }
   var QMAP = {};
@@ -13997,7 +13689,8 @@ var footLead = document.getElementById("footLead");
     var o = loadResumes();
     o[session.key] = {
       ids: session.ids, idx: session.idx, title: session.title, mode: session.mode,
-      picked: session.picked, graded: session.graded, results: session.results, ts: Date.now()
+      picked: session.picked, graded: session.graded, results: session.results,
+      hist: session.hist || {}, ts: Date.now()
     };
     writeResumes(o);
     scheduleSync();
@@ -14054,14 +13747,14 @@ var footLead = document.getElementById("footLead");
     if (r) {
       session = {
         key: key, ids: r.ids, idx: r.idx, title: r.title, mode: r.mode || mode || "practice",
-        picked: r.picked || [], graded: !!r.graded, results: r.results || []
+        picked: r.picked || [], graded: !!r.graded, results: r.results || [], hist: r.hist || {}
       };
       resultData = null;
       toast("接着上次 · 第 " + (session.idx + 1) + " 题");
       go("/quiz");
       return;
     }
-    session = { key: key, ids: ids, idx: 0, title: title, mode: mode || "practice", picked: [], graded: false, results: [] };
+    session = { key: key, ids: ids, idx: 0, title: title, mode: mode || "practice", picked: [], graded: false, results: [], hist: {} };
     resultData = null;
     go("/quiz");
   }
@@ -14206,7 +13899,7 @@ var footLead = document.getElementById("footLead");
         '<div class="eyebrow">' + (isEn ? 'English Writing · 积累' : 'Computer &amp; AI · 题库') + '</div>' +
         '<h1>' + greeting() + '，<span class="glow">' + (isEn ? '今天背几句？' : '今天练几道？') + '</span></h1>' +
         '<p>' + (isEn
-          ? '从评分标准、描写、说明、议论，到句型、语法、词汇与书信，8 个专题按相关性串起来练；做错自动进错题本，连续答对累积连击。'
+          ? '从描写、说明、议论三大文体，到核心句型、核心语法、高频词汇与书信表达，7 个专题按相关性串起来练；每题逐项解析，做错自动进错题本。'
           : '题目覆盖《计算机与人工智能》9 个讲次的核心知识点，做错自动收进错题本，连续答对会累积连击。') + '</p>' +
         '<div class="hero-actions">' +
           '<button class="btn btn-primary" data-act="start-smart">开始智能练习 →</button>' +
@@ -14262,7 +13955,7 @@ var footLead = document.getElementById("footLead");
 
     view.innerHTML =
       subjTabs() +
-      '<div class="section-head" style="margin-top:6px"><h2>练习</h2><span class="hint">' + (isEn ? '8 个写作专题 · ' : '') + '共 ' + ids.length + ' 题</span></div>' +
+      '<div class="section-head" style="margin-top:6px"><h2>练习</h2><span class="hint">' + (isEn ? '7 个写作专题 · ' : '') + '共 ' + ids.length + ' 题</span></div>' +
       '<div class="panel">' +
         '<div class="kv">' +
           '<div class="item"><div class="k">题库总量</div><div class="v">' + ids.length + '</div></div>' +
@@ -14324,9 +14017,13 @@ var footLead = document.getElementById("footLead");
     }
 
     var actions = session.graded
-      ? '<div class="actions"><button class="btn btn-primary" data-act="next">' + (n < total ? "下一题 →" : "查看结果 →") + '</button>' +
-        '<button class="btn btn-ghost" data-act="quit">退出练习</button></div>'
-      : '<div class="actions"><button class="btn btn-primary" data-act="submit">提交答案</button>' +
+      ? '<div class="actions">' +
+        (session.idx > 0 ? '<button class="btn btn-ghost" data-act="prev">← 上一题</button>' : '') +
+        '<button class="btn btn-primary" data-act="next">' + (n < total ? "下一题 →" : "查看结果 →") + '</button>' +
+        '<span class="spacer"></span><button class="btn btn-ghost" data-act="quit">退出练习</button></div>'
+      : '<div class="actions">' +
+        (session.idx > 0 ? '<button class="btn btn-ghost" data-act="prev">← 上一题</button>' : '') +
+        '<button class="btn btn-primary" data-act="submit">提交答案</button>' +
         '<span class="kbd-hint">' + (q.type === "multi" ? "可多选" : q.type === "fill" ? "回车提交" : "键盘 1–4 选择") + '</span>' +
         '<span class="spacer"></span><button class="btn btn-ghost" data-act="quit">退出</button></div>';
 
@@ -14380,8 +14077,12 @@ var footLead = document.getElementById("footLead");
     }
     session.graded = true;
     var ok = isCorrect(q, session.picked);
-    record(q.id, ok);
-    session.results.push({ id: q.id, ok: ok });
+    var prev = session.hist[session.idx];
+    if (!prev || !prev.graded) {
+      session.hist[session.idx] = { picked: session.picked.slice(), graded: true };
+      record(q.id, ok);
+      session.results.push({ id: q.id, ok: ok });
+    }
     saveResume();
     renderQuiz();
   }
@@ -14389,10 +14090,22 @@ var footLead = document.getElementById("footLead");
   function nextQuestion() {
     if (!session) return;
     session.idx += 1;
-    session.picked = [];
-    session.graded = false;
-    if (session.idx >= session.ids.length) finishSession();
-    else { saveResume(); renderQuiz(); }
+    if (session.idx >= session.ids.length) { finishSession(); return; }
+    var h = session.hist[session.idx];
+    session.picked = h ? h.picked.slice() : [];
+    session.graded = !!(h && h.graded);
+    saveResume();
+    renderQuiz();
+  }
+
+  function prevQuestion() {
+    if (!session || session.idx <= 0) return;
+    session.idx -= 1;
+    var h = session.hist[session.idx];
+    session.picked = h ? h.picked.slice() : [];
+    session.graded = !!(h && h.graded);
+    saveResume();
+    renderQuiz();
   }
 
   function finishSession() {
@@ -14516,7 +14229,7 @@ var footLead = document.getElementById("footLead");
     view.innerHTML =
       '<div class="section-head" style="margin-top:6px"><h2>关于</h2><span class="hint">v0.4 · 双板块</span></div>' +
       '<div class="panel">' +
-        '<div class="exp-block" style="margin-top:0">由小挽制作。目前两个板块：<b>计算机与人工智能</b>（9 个讲次 · ' + csQ + ' 题）和<b>英语写作积累</b>（8 个专题 · ' + enQ + ' 题，覆盖四六级与考研写作的评分标准、描写/说明/议论三大文体、核心句型、核心语法、高频词汇与书信模板）。含单选、多选、判断、填空；账号登录与跨设备同步已可用。</div>' +
+        '<div class="exp-block" style="margin-top:0">由小挽制作。目前两个板块：<b>计算机与人工智能</b>（9 个讲次 · ' + csQ + ' 题）和<b>英语写作积累</b>（7 个专题 · ' + enQ + ' 题，覆盖描写/说明/议论三大文体、核心句型、核心语法、高频词汇与书信表达）。计算机板块含单选、多选、判断、填空；英语板块全部为带逐项解析的选择题，只收语言知识，不收考试规格类题目。账号登录与跨设备同步已可用。</div>' +
       '</div>' +
       '<div class="panel"><div class="section-head" style="margin:0 0 8px"><h2 style="font-size:14px">计算机与AI · 题目分布</h2></div>' +
         '<div class="source-list">' + rows(csCh) + '</div>' +
@@ -14690,6 +14403,10 @@ var footLead = document.getElementById("footLead");
       } else if (e.key === "Enter") {
         if (session.graded) { e.preventDefault(); nextQuestion(); }
         else if (q.type !== "fill") { e.preventDefault(); submitAnswer(); }
+      } else if (session.graded && e.key === "ArrowLeft") {
+        e.preventDefault(); prevQuestion();
+      } else if (session.graded && e.key === "ArrowRight") {
+        e.preventDefault(); nextQuestion();
       }
     };
   }
@@ -14716,6 +14433,7 @@ var footLead = document.getElementById("footLead");
     if (act === "opt") { toggleOption(parseInt(t.getAttribute("data-i"), 10)); return; }
     if (act === "submit") { submitAnswer(); return; }
     if (act === "next") { nextQuestion(); return; }
+    if (act === "prev") { prevQuestion(); return; }
     if (act === "quit") { saveResume(); session = null; go("/practice"); return; }
     if (act === "home") { go("/home"); return; }
     if (act === "subject") {
