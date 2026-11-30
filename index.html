@@ -13477,6 +13477,7 @@ var footLead = document.getElementById("footLead");
     Object.keys(o).forEach(function (k) {
       var r = o[k];
       if (!r || !r.ids || r.idx >= r.ids.length) return;
+      if (!idsInSubject(r.ids)) return;
       if (!best || (r.ts || 0) > (best.ts || 0)) { r.key = k; best = r; }
     });
     return best;
@@ -13507,6 +13508,10 @@ var footLead = document.getElementById("footLead");
     }
     key = key || "";
     var r = key ? resumeFor(key) : null;
+    if (r && !idsInSubject(r.ids)) {
+      dropResume(key);
+      r = null;
+    }
     if (r) {
       session = {
         key: key, ids: r.ids, idx: r.idx, title: r.title, mode: r.mode || mode || "practice",
@@ -13533,6 +13538,19 @@ var footLead = document.getElementById("footLead");
   function curQuestionIds() {
     var ids = curChapterIds();
     return QUESTIONS.filter(function (q) { return ids.indexOf(q.ch) >= 0; }).map(function (q) { return q.id; });
+  }
+
+  function idsInSubject(ids) {
+    var chs = curChapterIds();
+    for (var i = 0; i < ids.length; i++) {
+      var q = QMAP[ids[i]];
+      if (!q || chs.indexOf(q.ch) < 0) return false;
+    }
+    return true;
+  }
+
+  function subjKey(k) {
+    return k + ":" + state.subject;
   }
 
   function subjLabel() {
@@ -14091,7 +14109,7 @@ var footLead = document.getElementById("footLead");
         }
       }
       if (params.smart) {
-        startSession(smartIds(10), "智能练习", "smart", "smart");
+        startSession(smartIds(10), "智能练习", "smart", subjKey("smart"));
         return;
       }
       // 刷新或直接打开 /quiz：接着最近一次进度
@@ -14166,7 +14184,7 @@ var footLead = document.getElementById("footLead");
       if (state.subject !== sub) { state.subject = sub; save(); render(); }
       return;
     }
-    if (act === "start-smart") { startSession(smartIds(10), "智能练习", "smart", "smart"); return; }
+    if (act === "start-smart") { startSession(smartIds(10), "智能练习", "smart", subjKey("smart")); return; }
     if (act === "restart-ch") {
       var rch = t.getAttribute("data-ch");
       dropResume("ch:" + rch);
@@ -14183,7 +14201,7 @@ var footLead = document.getElementById("footLead");
     if (act === "start-review") {
       var ids = wrongIds();
       if (!ids.length) { toast("错题本是空的"); return; }
-      startSession(shuffle(ids), "错题重练", "review", "review");
+      startSession(shuffle(ids), "错题重练", "review", subjKey("review"));
       return;
     }
     if (act === "start-q") {
