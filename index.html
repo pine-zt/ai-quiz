@@ -508,7 +508,7 @@ button, input, select { font-family: inherit; font-size: inherit; color: inherit
 .verdict.ok { color: var(--ok); background: var(--ok-soft); }
 .verdict.no { color: var(--bad); background: var(--bad-soft); }
 
-.exp-block { color: var(--text-2); font-size: 13.5px; margin: 8px 0; }
+.exp-block { color: var(--text-2); font-size: 13.5px; margin: 8px 0; white-space: pre-line; }
 .exp-block b { color: var(--text); }
 .exp-block .li { display: flex; gap: 8px; margin: 5px 0; }
 .exp-block .li i { font-style: normal; color: var(--muted); flex: none; }
@@ -10859,7 +10859,7 @@ window.QUESTIONS = [
 
 </script>
 <script>
-/* 英语写作积累 · 专题 1–4（选项已由 tools/rebalance_en.js 打散） */
+/* 英语写作积累 · 专题 1–4（选项已由 tools/rebalance_en.js 打散；逐项解析由 tools/merge_en.js 合并）*/
 window.EN_CHAPTERS = [
   {
     "id": "en-1",
@@ -10926,7 +10926,6 @@ window.EN_CHAPTERS = [
     "source": "四级书信写作句型汇总 · 5 页"
   }
 ];
-
 window.EN_QUESTIONS = [
   {
     "id": "en1-01",
@@ -10945,8 +10944,14 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "四六级作文满分 15 分，采用总体印象评分，按五个档次给分。",
-    "source": "Lecture 2 p1"
+    "explain": "四、六级作文满分是 15 分，采用五档总体印象评分。",
+    "source": "Lecture 2 p6",
+    "optionExplains": [
+      "15 分：与课件「作文满分为15分，分为五个档次」完全一致，是四六级写作单题的满分。（Lecture 2 p6）",
+      "100 分：课件明确作文满分为 15 分，100 分与这一分值相差悬殊，不能作为单题满分。（Lecture 2 p6）",
+      "30 分：30 分是考研英语（二）写作 A、B 两节的合计分值，不是四六级作文的满分。（Lecture 2 p30）",
+      "25 分：25 分是考研英语（一）写作两节的合计分值，四六级作文满分没有这么高。（Lecture 2 p29）"
+    ]
   },
   {
     "id": "en1-02",
@@ -10965,8 +10970,14 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "14 分档是 13–15 分；11 分档是 10–12 分；8 分档是 7–9 分；5 分档是 4–6 分；2 分档是 1–3 分。",
-    "source": "Lecture 2 p1"
+    "explain": "四、六级作文 14 分档对应 13–15 分。",
+    "source": "Lecture 2 p6",
+    "optionExplains": [
+      "13–15 分：课件原文「14分档（13-15分）」，区间上下限都吻合。（Lecture 2 p6）",
+      "14–15 分：这是把档位名称「14 分」误当成了区间下限，实际下限是 13 分。（Lecture 2 p6）",
+      "10–12 分：这是 11 分档的区间，不是 14 分档。（Lecture 2 p6）",
+      "11–13 分：课件没有这一档，14 分档的完整区间是 13–15 分。（Lecture 2 p6）"
+    ]
   },
   {
     "id": "en1-03",
@@ -10985,8 +10996,14 @@ window.EN_QUESTIONS = [
     "answer": [
       2
     ],
-    "explain": "11 分档为 10–12 分，属于中等偏上、表达基本清楚但仍有欠缺的一档。",
-    "source": "Lecture 2 p1"
+    "explain": "四、六级作文 11 分档对应 10–12 分。",
+    "source": "Lecture 2 p6",
+    "optionExplains": [
+      "9–11 分：把 11 分档的下限写成 9 分，实际下限是 10 分。（Lecture 2 p6）",
+      "8–10 分：这一区间跨到了 8 分档，11 分档的上限是 12 分。（Lecture 2 p6）",
+      "10–12 分：课件原文「11分档（10-12分）」，与选项完全一致。（Lecture 2 p6）",
+      "11–13 分：这一区间与 14 分档的 13–15 分重叠，不是 11 分档的范围。（Lecture 2 p6）"
+    ]
   },
   {
     "id": "en1-04",
@@ -11005,8 +11022,14 @@ window.EN_QUESTIONS = [
     "answer": [
       2
     ],
-    "explain": "8 分档为 7–9 分，表示基本切题但语言错误较多、连贯性不足。",
-    "source": "Lecture 2 p1"
+    "explain": "四、六级作文 8 分档对应 7–9 分。",
+    "source": "Lecture 2 p6",
+    "optionExplains": [
+      "8–10 分：这是把档位名称当成下限，8 分档的实际下限是 7 分。（Lecture 2 p6）",
+      "6–8 分：6 分属于 5 分档（4–6 分），不在 8 分档内。（Lecture 2 p6）",
+      "7–9 分：课件原文「8分档（7-9分）」，区间完全对应。（Lecture 2 p6）",
+      "5–7 分：这一区间横跨 5 分档与 8 分档，不是 8 分档的完整范围。（Lecture 2 p6）"
+    ]
   },
   {
     "id": "en1-05",
@@ -11023,8 +11046,12 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "四六级作文按五档总体印象给分：先定档，再在档内微调，因此结构和整体表达比单句小错更重要。",
-    "source": "Lecture 2 p1"
+    "explain": "正确，四六级作文采用总体印象评分，不是逐句扣分。",
+    "source": "Lecture 2 p6",
+    "optionExplains": [
+      "正确：课件明确写「四级和六级的作文评分均采用总体印象评分方式」，按整体印象定档。（Lecture 2 p6）",
+      "错误：课件用的是总体印象评分，并无逐句扣分的评分方式，选错误会与原文相反。（Lecture 2 p6）"
+    ]
   },
   {
     "id": "en1-06",
@@ -11046,8 +11073,14 @@ window.EN_QUESTIONS = [
       2,
       3
     ],
-    "explain": "四项都是评分观察点：内容、组织、语言、策略，四者共同决定档次。",
-    "source": "Lecture 2 p1"
+    "explain": "四项都是四六级写作的考核技能。",
+    "source": "Lecture 2 p8",
+    "optionExplains": [
+      "思想表达：对应课件的 A 项，包括表达中心思想、重要信息和观点态度。（Lecture 2 p8）",
+      "篇章组织：对应课件的 B 项，要求围绕题目叙述、议论或描述，并连贯组句成段。（Lecture 2 p8）",
+      "写作策略：对应课件的 D 项「运用写作策略帮助表达」，是独立的考核技能。（Lecture 2 p8）",
+      "语言运用：对应课件的 C 项，包括词汇、语法、句式、标点和衔接手段。（Lecture 2 p8）"
+    ]
   },
   {
     "id": "en1-07",
@@ -11066,8 +11099,14 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "英语（一）写作 25 分：A 节应用文 10 分 + B 节短文 15 分。",
-    "source": "Lecture 2 p2"
+    "explain": "考研英语（一）写作部分共 25 分。",
+    "source": "Lecture 2 p29",
+    "optionExplains": [
+      "20 分：20 分是英语（二）B 节短文的分值，不是英语（一）写作总分。（Lecture 2 p30）",
+      "25 分：课件原文「共2小题共25分」，A 节约 100 词 10 分，B 节 150 词 15 分。（Lecture 2 p29）",
+      "30 分：30 分是英语（二）写作 A、B 两节的合计分值。（Lecture 2 p30）",
+      "15 分：15 分只是英语（一）B 节短文的分值，单节分数不等于写作总分。（Lecture 2 p29）"
+    ]
   },
   {
     "id": "en1-08",
@@ -11086,8 +11125,14 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "英语（二）B 节要求 160–200 词、20 分；英语（一）B 节则是 150 词、15 分。",
-    "source": "Lecture 2 p2"
+    "explain": "英语（二）B 节要求 160–200 词。",
+    "source": "Lecture 2 p30",
+    "optionExplains": [
+      "150 词左右：150 词是英语（一）B 节的要求，不是英语（二）。（Lecture 2 p29）",
+      "160–200 词：课件原文「写一篇 160~200 词……的短文」，并注明标点不计算在内。（Lecture 2 p30）",
+      "100 词左右：100 词是 A 节应用文的要求，B 节短文要求更长。（Lecture 2 p30）",
+      "200–250 词：课件给出的上限是 200 词，200–250 词超出了要求范围。（Lecture 2 p30）"
+    ]
   },
   {
     "id": "en1-09",
@@ -11105,8 +11150,8 @@ window.EN_QUESTIONS = [
       "100 词",
       "约100词"
     ],
-    "explain": "英语（一）和（二）的 A 节应用文都要求约 100 词、10 分。",
-    "source": "Lecture 2 p2"
+    "explain": "考研英语（一）A 节应用文要求约 100 词。逐项看：\n✓ 参考答案：100 词：课件原文「写一篇约 100词（标点符号不计算在内）的应用文」，A 节共 10 分。（Lecture 2 p29）\n○ 误填 150 词：150 词是英语（一）B 节短文的要求，不是 A 节应用文。（Lecture 2 p29）\n○ 误填 160–200 词：这是英语（二）B 节短文的要求，英语（一）A 节只需约 100 词。（Lecture 2 p30）",
+    "source": "Lecture 2 p29"
   },
   {
     "id": "en1-10",
@@ -11123,8 +11168,12 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "英语（二）B 节是 20 分（160–200 词）；15 分是英语（一）B 节的分数。",
-    "source": "Lecture 2 p2"
+    "explain": "错误，英语（二）B 节短文是 20 分，不是 15 分。",
+    "source": "Lecture 2 p30",
+    "optionExplains": [
+      "正确：英语（二）B 节实际是 20 分，说成 15 分与课件原文不符。（Lecture 2 p30）",
+      "错误：课件原文「B 节……共20分」，15 分是英语（一）B 节短文的分值。（Lecture 2 p30）"
+    ]
   },
   {
     "id": "en1-11",
@@ -11143,8 +11192,14 @@ window.EN_QUESTIONS = [
     "answer": [
       3
     ],
-    "explain": "14 分范文先用现象引入，再让步以显客观，随后亮明立场、分层论证，最后收束，整体有层次、有观点。",
-    "source": "Lecture 2 p3"
+    "explain": "14 分范文走的是「引入—让步—亮立场—分层论证—结论」的思路。",
+    "source": "Lecture 2 p15",
+    "optionExplains": [
+      "数据堆砌 → 对比 → 反问 → 结束：范文没有堆砌数据，也不是以反问收尾，而是分层说理后作结。（Lecture 2 p15–p18）",
+      "先道歉 → 说明原因 → 请求原谅 → 署名：范文是图画议论文，不含道歉、请求原谅和署名这些书信要素。（Lecture 2 p15–p18）",
+      "直接下结论 → 罗列三个例子 → 结尾口号：范文先引入现象再表态，并非开头就下结论，也没有口号式结尾。（Lecture 2 p15–p18）",
+      "现象引入 → 让步 → 明确立场 → 分层论证 → 结论：范文先描述图画现象，摆出「年轻学生中常见」的论调（让步），再以「然而」转折亮明立场，用首先/此外分层论证，最后基于以上原因收束。（Lecture 2 p15–p18）"
+    ]
   },
   {
     "id": "en1-12",
@@ -11161,8 +11216,12 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "评分看内容、组织与语言质量，不看绝对长度；超长但空洞、错误多反而降档。",
-    "source": "Lecture 2 p1"
+    "explain": "错误，课件评分看档次与四项写作技能，并没有「越长分越高」的规则。",
+    "source": "Lecture 2 p6",
+    "optionExplains": [
+      "正确：课件只列五档分值和四项技能，没有说篇幅越长得分越高，该说法缺少依据。（Lecture 2 p6、p8）",
+      "错误：课件列出的评分依据是五档总体印象与四项写作技能，没有任何「长度加分」的规定。（Lecture 2 p6、p8）"
+    ]
   },
   {
     "id": "en2-01",
@@ -11181,8 +11240,14 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "描写文诉诸感官与形象，把对象写得可见可感；说明文重解释，议论文重说服，记叙文重叙事。",
-    "source": "Lecture 7 p1"
+    "explain": "描写文用生动语言描绘人物、景物或场面，让读者如见其形。",
+    "source": "Lecture 7 p3",
+    "optionExplains": [
+      "用生动具体的语言描绘人物、景物或场面，使读者如见其形、如临其境：与课件「用生动的语言描写各种事物、环境以及人物」及「读者能够在脑海中重现所描写的对象」一致。（Lecture 7 p3、p4）",
+      "用数据和事实说明一个事理：这是说明文的功能，课件说说明文旨在让读者获取信息。（Lecture 7 p3）",
+      "提出观点并用论据说服读者：这是议论文的功能，靠摆事实、讲道理阐明观点。（Lecture 7 p3）",
+      "按时间顺序叙述一件事情的经过：这是记叙文的功能，用来叙述人物经历或过去发生的事。（Lecture 7 p3）"
+    ]
   },
   {
     "id": "en2-02",
@@ -11203,8 +11268,14 @@ window.EN_QUESTIONS = [
       2,
       3
     ],
-    "explain": "常见三种：显著优先、空间顺序、次要—重点；字母顺序不是描写文的组织逻辑。",
-    "source": "Lecture 7 p2"
+    "explain": "描写文常用显著优先、空间顺序和「次要—重点」三种组织方法。",
+    "source": "Lecture 7 p5",
+    "optionExplains": [
+      "按字母顺序罗列所有细节：课件列的三种方法里没有字母顺序，按字母排列也不符合描写对象的内在逻辑。（Lecture 7 p5）",
+      "按空间顺序（从上到下、从左到右等）展开：课件明确说「可以按照空间顺序描述，比如由上及下，从左到右」。（Lecture 7 p5）",
+      "先写最显眼的部分，再写周围细节：课件说「可以先描写最明显的事物，然后再涉及周围的其他事物」。（Lecture 7 p5）",
+      "先写次要细节，把重点留到最后：课件说「甚至可以先写次要的事物，最后再着重描写最重要的」。（Lecture 7 p5）"
+    ]
   },
   {
     "id": "en2-03",
@@ -11221,8 +11292,12 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "描写文要客观、具体，靠细节和感官描写让读者自己感受；凭空想象会削弱真实性。",
-    "source": "Lecture 7 p1"
+    "explain": "错误，描写文以客观描写为主，细节不能靠主观想象硬补。",
+    "source": "Lecture 7 p6",
+    "optionExplains": [
+      "正确：课件说描写文「一般对人或景物进行客观地描写，较少加入个人主观感情」，并非以主观抒情为主。（Lecture 7 p7）",
+      "错误：描写文要求客观、具体，靠五感细节呈现对象，凭空想象会偏离被描写的真实对象。（Lecture 7 p6、p7）"
+    ]
   },
   {
     "id": "en2-04",
@@ -11241,8 +11316,14 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "show/illustrate/demonstrate an upward trend 是描述上升趋势的固定搭配；result from 表原因，differ from 表差异。",
-    "source": "Lecture 7 p5"
+    "explain": "描述数据持续上升，最贴切的是 show an upward trend。",
+    "source": "Lecture 7 p10",
+    "optionExplains": [
+      "The figures account for an upward trend.：account for 意为「解释、占（比例）」，不能表示数据本身呈现上升趋势。（Lecture 7 p10）",
+      "The figures show an upward trend.：课件把「show an upward trend」列为表示上升趋势的固定表达。（Lecture 7 p10）",
+      "The figures result from an upward trend.：result from 表示「由……造成」，方向变成上升趋势导致数据，逻辑相反。（Lecture 7 p10）",
+      "The figures differ from an upward trend.：differ from 表示「与……不同」，与「呈现上升趋势」的意思不符。（Lecture 7 p10）"
+    ]
   },
   {
     "id": "en2-05",
@@ -11261,8 +11342,14 @@ window.EN_QUESTIONS = [
     "answer": [
       3
     ],
-    "explain": "sharp/dramatic/drastic/steep 表急剧；gradual/moderate/modest/steady 表平缓、温和或稳定。",
-    "source": "Lecture 7 p5"
+    "explain": "表示急剧上升应选 sharp。",
+    "source": "Lecture 7 p11",
+    "optionExplains": [
+      "gradual：gradual 属于「上升幅度较小」一类的形容词，表示渐进、平缓。（Lecture 7 p11）",
+      "steady：steady 也在幅度较小的词表中，强调稳定而非急剧。（Lecture 7 p11）",
+      "modest：modest 同样属于小幅上升，不能表示急剧。（Lecture 7 p11）",
+      "sharp：课件把 sharp/dramatic/drastic/steep 列为表示上升幅度较大的词。（Lecture 7 p11）"
+    ]
   },
   {
     "id": "en2-06",
@@ -11281,8 +11368,14 @@ window.EN_QUESTIONS = [
     "answer": [
       3
     ],
-    "explain": "gradual 强调渐进、平缓；sharp/dramatic/drastic 都强调幅度大、变化猛。",
-    "source": "Lecture 7 p5"
+    "explain": "「缓慢而平稳地上升」应选 a gradual rise。",
+    "source": "Lecture 7 p11",
+    "optionExplains": [
+      "a sharp rise：sharp 表示幅度大、变化猛，与「缓慢」相反。（Lecture 7 p11）",
+      "a dramatic rise：dramatic 属于急剧上升一类，不适合缓慢的变化。（Lecture 7 p11）",
+      "a drastic rise：drastic 强调剧烈，和「缓慢而平稳」矛盾。（Lecture 7 p11）",
+      "a gradual rise：四个选项中只有 gradual 属于课件所列的小幅上升词，表示渐进、缓慢的变化。（Lecture 7 p11）"
+    ]
   },
   {
     "id": "en2-07",
@@ -11300,8 +11393,8 @@ window.EN_QUESTIONS = [
       "drop",
       "fall"
     ],
-    "explain": "decline/decrease/drop/fall 都可表下降；decline 最正式，常用于数据描述。",
-    "source": "Lecture 7 p5"
+    "explain": "表示下降可用 decline、decrease、drop、fall，填原形即可。逐项看：\n✓ 参考答案：decline：课件把 drop/fall/decrease/decline 列为表示下降趋势的动词，此处 began to 后接原形。（Lecture 7 p10）\n✓ 参考答案：decrease：decrease 同样在下降趋势词表中，与 decline 一样可作 began to 后的原形。（Lecture 7 p10）\n✓ 参考答案：drop / fall：drop 与 fall 也都是课件列出的下降表达，填入后语义通顺。（Lecture 7 p10）\n○ 误填 rise / increase：这两个词表示上升，与题干「after 2019 数量下降」的语境相反。（Lecture 7 p10）",
+    "source": "Lecture 7 p10"
   },
   {
     "id": "en2-08",
@@ -11318,8 +11411,12 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "人物描写要抓主要特征和最能表现性格的细节，面面俱到会变成流水账。",
-    "source": "Lecture 7 p3"
+    "explain": "错误，人物描写要抓主要特征，不能面面俱到。",
+    "source": "Lecture 7 p41",
+    "optionExplains": [
+      "正确：课件明确说描写要「抓住主要细节进行详细描写，不能囊括所有细节」，面面俱到反而没有主次。（Lecture 7 p6）",
+      "错误：课件要求人物描写选取一两个典型性格特点，用动作、事例刻画，避免主次不分明。（Lecture 7 p41）"
+    ]
   },
   {
     "id": "en2-09",
@@ -11338,8 +11435,14 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "描写文通常先交代对象和整体印象，再展开细节，最后收束，形成完整画面。",
-    "source": "Lecture 7 p6"
+    "explain": "描写文常见结构是 Introduction—Body—Conclusion。",
+    "source": "Lecture 7 p13",
+    "optionExplains": [
+      "Question → Answer → Question：课件给出描写文结构时没有这种问答循环，p13 只列引言—主体—结论。（Lecture 7 p13）",
+      "Introduction（点明对象与总体印象）→ Body（细节描写）→ Conclusion（收束感受）：课件原文「一般采用『引言(Introduction) – 主体(Body) – 结论(Conclusion)』的结构」，引言说明描写对象。（Lecture 7 p13、p15）",
+      "Problem → Solution → Evaluation：课件没有把问题—解决—评价列为描写文结构，描写文以描绘对象为主。（Lecture 7 p13）",
+      "Thesis → Counter-argument → Refutation：课件把议论文定义为摆事实、讲道理阐明观点，这种立论驳论结构不属于描写文。（Lecture 7 p3、p13）"
+    ]
   },
   {
     "id": "en2-10",
@@ -11360,8 +11463,14 @@ window.EN_QUESTIONS = [
       2,
       3
     ],
-    "explain": "描写文常见三类：图表（数据趋势）、人物、场景；实验报告属于说明/科技写作。",
-    "source": "Lecture 7 p7"
+    "explain": "讲义按描述对象把描写文分为图表、人物、场景三类。",
+    "source": "Lecture 7 p13",
+    "optionExplains": [
+      "实验报告：课件明确只列图表、人物、场景三类，实验报告不在其中，不能算描写文类型。（Lecture 7 p13）",
+      "图表描写：课件原文「描写文可分为描述图表、描述人物和描述场景三类」。（Lecture 7 p13）",
+      "场景描写：与课件「描述场景」一类对应。（Lecture 7 p13）",
+      "人物描写：与课件「描述人物」一类对应。（Lecture 7 p13）"
+    ]
   },
   {
     "id": "en2-11",
@@ -11378,8 +11487,12 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "先总述（overall trend）再分述（key figures），读者才能迅速抓住重点。",
-    "source": "Lecture 7 p5"
+    "explain": "正确，图表描写要抓住主要趋势，并辅以关键数据。",
+    "source": "Lecture 7 p17",
+    "optionExplains": [
+      "正确：课件要求「抓住主要趋势的同时附加一些重要的数值」，范文也是先总述主要格局，再按时间展开升降细节。（Lecture 7 p17、p19）",
+      "错误：若逐项罗列零散数字而不先抓趋势，容易写成流水账，与课件「抓住主要趋势」的要求相反。（Lecture 7 p17）"
+    ]
   },
   {
     "id": "en2-12",
@@ -11392,12 +11505,10 @@ window.EN_QUESTIONS = [
     "options": [],
     "answer": [],
     "accept": [
-      "outnumber",
-      "outnumbered",
-      "outnumbering"
+      "outnumbered"
     ],
-    "explain": "outnumber 表示「在数量上超过」，是图表对比中的高分动词。",
-    "source": "Lecture 7 p5"
+    "explain": "应填 outnumber 的过去式 outnumbered。逐项看：\n✓ 参考答案：outnumbered：课件例句用「outnumbered」表示在数量上超过，题干 In 2023 也要求过去式。（Lecture 7 p12）\n○ 误填 outnumber：原形与 In 2023 的过去时语境不符，此处应使用过去式 outnumbered。（Lecture 7 p12）\n○ 误填 outnumbering：进行式需要 be 动词配合，空白处单独填它不符合句子结构。（Lecture 7 p12）",
+    "source": "Lecture 7 p12"
   },
   {
     "id": "en3-01",
@@ -11416,8 +11527,14 @@ window.EN_QUESTIONS = [
     "answer": [
       2
     ],
-    "explain": "说明文以解释为核心，对象可以是具体事物，也可以是抽象事理（原因、构造、特性、规律）。",
-    "source": "Lecture 8 p1"
+    "explain": "说明文的落点是解释与说明，让读者获得知识、明白事理背后的规律。",
+    "source": "Lecture 8 p2",
+    "optionExplains": [
+      "记录一天中发生的事件——那是记叙文的职能，p2 未把记事列为说明文的目的（Lecture 8 p2）。",
+      "提出主张并驳斥对立观点——这是议论文的说服任务，见 Lecture 9 p2 对议论文目的的界定（Lecture 9 p2）。",
+      "解释事物或事理，使读者获得知识、理解原因与规律——与 p2「说明文的核心在于阐释」以及「事理指内在规律」完全对应（Lecture 8 p2）。",
+      "用形象语言描绘景物——属描写手法，且 p2 要求说明文客观据实、不能主观臆断（Lecture 8 p2）。"
+    ]
   },
   {
     "id": "en3-02",
@@ -11438,8 +11555,14 @@ window.EN_QUESTIONS = [
       2,
       3
     ],
-    "explain": "举例、对比、因果分析是说明文的三大基本写法；抒情属于描写/散文手法。",
-    "source": "Lecture 8 p2"
+    "explain": "课件把说明文的基本写法归为举例、对比、分析，抒情不在其中。",
+    "source": "Lecture 8 p3",
+    "optionExplains": [
+      "举例（exemplification）——p3 定义「举例，就是用列举实例的办法把比较复杂的事物或抽象的事理解说得具体明晰」（Lecture 8 p3）。",
+      "抒情（lyricism）——p3 的写作方法清单里没有抒情，它属散文的抒情手法，不能拿来解说事物（Lecture 8 p3）。",
+      "分析（cause and effect）——p3 的「分析」是剖析事理、说明内在规律与因果原委，故与因果分析对应（Lecture 8 p3）。",
+      "对比（comparison and contrast）——p3 定义「对比，就是把一事物同另一事物放在一起加以比较」，还强调要有可比性（Lecture 8 p3）。"
+    ]
   },
   {
     "id": "en3-03",
@@ -11456,8 +11579,12 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "对比对象必须具有可比性（同属一类或有共同维度），否则比较没有意义。",
-    "source": "Lecture 8 p2"
+    "explain": "对比必须先有可比性，随手抓两个不相干的对象来比，说明不了任何问题。",
+    "source": "Lecture 8 p3",
+    "optionExplains": [
+      "正确——两对象毫无共同点时，比较既显不出异同也显不出高下，与 p3 的可比性要求相悖（Lecture 8 p3）。",
+      "错误——p3 要求对比注意「事物与事物或事理之间是否有可比性」，不要风马牛不相及（Lecture 8 p3）。"
+    ]
   },
   {
     "id": "en3-04",
@@ -11476,8 +11603,14 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "a case in point 意为「一个恰当的例子」；其余分别表对比、因果、转折。",
-    "source": "Lecture 8 p3"
+    "explain": "只有 a case in point 是「举例」的固定表达。",
+    "source": "Lecture 8 p4",
+    "optionExplains": [
+      "On the contrary…——表相反与对照，属 p5 的对照类表达（Lecture 8 p5）。",
+      "A case in point is…——p4「表示举例的常见表达」清单里就有 a case in point（Lecture 8 p4）。",
+      "As a result of…——表因果，是 p6 因果表达清单里的说法（Lecture 8 p6）。",
+      "In contrast to…——表对照，见于 p5 的对照清单，不能用来引出例子（Lecture 8 p5）。"
+    ]
   },
   {
     "id": "en3-05",
@@ -11496,8 +11629,14 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "likewise/similarly 表相似；whereas/conversely/despite 表对照或让步。",
-    "source": "Lecture 8 p4"
+    "explain": "表示相似要用 likewise，它与 similarly、the same as 同属 p5 的「对比」类。",
+    "source": "Lecture 8 p5",
+    "optionExplains": [
+      "likewise——p5「对比」清单首列 similarly、likewise，用来指出相似之处（Lecture 8 p5）。",
+      "despite——表让步，p5 把它归入对照类，与「相似」意思相反（Lecture 8 p5）。",
+      "conversely——p5 对照类表达，意为「反过来」，表相反而非相似（Lecture 8 p5）。",
+      "whereas——p5 对照类的连词，用于对比差异，不表相似（Lecture 8 p5）。"
+    ]
   },
   {
     "id": "en3-06",
@@ -11516,8 +11655,14 @@ window.EN_QUESTIONS = [
     "answer": [
       2
     ],
-    "explain": "in contrast / on the contrary / conversely 表对照；in addition 表递进，as a result 表结果。",
-    "source": "Lecture 8 p4"
+    "explain": "表「对比、相反」的固定表达是 in contrast（另有 on the contrary、conversely）。",
+    "source": "Lecture 8 p5",
+    "optionExplains": [
+      "as a result——表结果，属 p6 的因果关系表达，不表对照（Lecture 8 p6）。",
+      "in addition——表递进补充，p5 的对照清单里没有它（Lecture 8 p5）。",
+      "in contrast——p5「对照」清单直接列出 in contrast to、contrast with、conversely（Lecture 8 p5）。",
+      "for instance——表举例，见 p4 的举例表达清单（Lecture 8 p4）。"
+    ]
   },
   {
     "id": "en3-07",
@@ -11536,8 +11681,14 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "result in = 导致（后接结果）；result from / be caused by = 由……造成（后接原因）。",
-    "source": "Lecture 8 p5"
+    "explain": "result in 后面接结果，所以「A 导致 B」写作 A results in B。",
+    "source": "Lecture 8 p6",
+    "optionExplains": [
+      "A results in B——p6 把 result in、lead to 归入表原因（引出结果）的表达（Lecture 8 p6）。",
+      "A is a result of B——这是「A 由 B 造成」，主客颠倒（Lecture 8 p6）。",
+      "A is caused by B——被动态，意思仍是 A 由 B 引起，方向相反（Lecture 8 p6）。",
+      "A results from B——result from 后接原因，等于「A 由 B 造成」（Lecture 8 p6）。"
+    ]
   },
   {
     "id": "en3-08",
@@ -11556,8 +11707,14 @@ window.EN_QUESTIONS = [
     "answer": [
       2
     ],
-    "explain": "result from 后接原因，主语是结果；results in / leads to / contributes to 后面接结果。",
-    "source": "Lecture 8 p5"
+    "explain": "「B 由 A 造成」要把结果放主语、原因放 from 之后，写作 B results from A。",
+    "source": "Lecture 8 p6",
+    "optionExplains": [
+      "B contributes to A——contribute to 意为「促成、造成」，方向变成 B 导致 A（Lecture 8 p6）。",
+      "B leads to A——lead to 后接结果，成了 B 导致 A，方向反了（Lecture 8 p6）。",
+      "B results from A——result from 后接原因，主语 B 是结果，正合题意（Lecture 8 p6）。",
+      "B results in A——result in 后接结果，同样成了 B 导致 A（Lecture 8 p6）。"
+    ]
   },
   {
     "id": "en3-09",
@@ -11574,8 +11731,12 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "X results from Y = X 由 Y 造成，Y 是原因；方向与 result in 正好相反。",
-    "source": "Lecture 8 p5"
+    "explain": "result from 的 from 后面跟原因，这是它与 result in 的分水岭。",
+    "source": "Lecture 8 p6",
+    "optionExplains": [
+      "正确——X results from Y 即 X 由 Y 造成，Y 正是原因，句法方向与 p6 的归类一致（Lecture 8 p6）。",
+      "错误——若 from 后跟结果，result from 就与 result in 同义，p6 的因果分工便不成立（Lecture 8 p6）。"
+    ]
   },
   {
     "id": "en3-10",
@@ -11594,8 +11755,14 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "说明文按组织方式分为例证型（exemplification）、比较对照型（comparison & contrast）、因果分析型（cause & effect）。",
-    "source": "Lecture 8 p6"
+    "explain": "三类组织方式是例证型、比较对照型、因果分析型。",
+    "source": "Lecture 8 p7",
+    "optionExplains": [
+      "描写型、记叙型、抒情型——这是按表达方式划分的其他文体，不是 p7 的分类（Lecture 8 p7）。",
+      "例证型、比较对照型、因果分析型——p7、p9、p14 依次讲例证型、比较对照型、因果分析型三个小节（Lecture 8 p7、p9、p14）。",
+      "申请型、邀请型、道歉型——属应用文的书信类型，课件未作此分（Lecture 8 p7）。",
+      "图表型、人物型、场景型——课件没有这种分类，属自拟名目（Lecture 8 p7）。"
+    ]
   },
   {
     "id": "en3-11",
@@ -11614,8 +11781,14 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "Point by Point 是按维度交替比较（A 的第一点 vs B 的第一点）；Block 是整体先讲 A 再讲 B。",
-    "source": "Lecture 8 p7"
+    "explain": "逐点交替就是 Point by Point（交替模式），按比较点逐一对照两个对象。",
+    "source": "Lecture 8 p9",
+    "optionExplains": [
+      "Block——这是整体模式，先讲完对象 1 再讲对象 2（Lecture 8 p11）。",
+      "Point by Point——p9 称交替模式为 Point by Point Form，p10 给出逐点 A/B 的结构（Lecture 8 p9、p10）。",
+      "Exemplification——例证型，靠例子说明，与交替比较无关（Lecture 8 p7）。",
+      "Cause and Effect——因果分析型，分析原因与结果，不是比较模式（Lecture 8 p14）。"
+    ]
   },
   {
     "id": "en3-12",
@@ -11634,8 +11807,14 @@ window.EN_QUESTIONS = [
     "answer": [
       2
     ],
-    "explain": "Block 模式先集中讲对象 A 的全部特点，再集中讲对象 B，适合差异明显的两个对象。",
-    "source": "Lecture 8 p7"
+    "explain": "整体模式（Block Form 或 Subject by Subject Form）先集中写对象 1，再集中写对象 2。",
+    "source": "Lecture 8 p9",
+    "optionExplains": [
+      "Problem–Solution——问题与解决型，课件未将其列为比较对照的模式（Lecture 8 p11）。",
+      "Point by Point——交替模式，逐点对比，与「整体」的写法相反（Lecture 8 p10）。",
+      "Block / Subject by Subject——p9 把整体模式写作 Block Form 或 Subject by Subject Form，p11 给出其结构（Lecture 8 p9、p11）。",
+      "Thesis–Refutation——立论加驳论，属议论文结构（Lecture 9 p14）。"
+    ]
   },
   {
     "id": "en3-13",
@@ -11649,11 +11828,10 @@ window.EN_QUESTIONS = [
     "answer": [],
     "accept": [
       "exemplification",
-      "exemplification essay",
-      "example"
+      "exemplification essay"
     ],
-    "explain": "exemplification 即「举例说明」，是说明文最常用的组织方式之一。",
-    "source": "Lecture 8 p6"
+    "explain": "例证型说明文的固定术语是 exemplification。逐项看：\n✓ exemplification——p7 标题就写作「例证型（Exemplification）」，说明它靠典型例子使抽象事物具体化（Lecture 8 p7）。\n○ example——example 只指「例子」这一材料，不是文体类型的术语，故已从 accept 中删去（Lecture 8 p7）。",
+    "source": "Lecture 8 p7"
   },
   {
     "id": "en3-14",
@@ -11674,8 +11852,14 @@ window.EN_QUESTIONS = [
       1,
       2
     ],
-    "explain": "例子要真实、有代表性、具体生动并有启发性；长度不是标准，切题和说明力才是。",
-    "source": "Lecture 8 p3"
+    "explain": "好例子要真实、有代表性、具体生动，并有一定启发性，篇幅长短不是标准。",
+    "source": "Lecture 8 p3",
+    "optionExplains": [
+      "有代表性——p3 要求例子具备「真实性、代表性」，能说明一类现象（Lecture 8 p3）。",
+      "具体生动——p3 明说「力求具体生动」，笼统抽象的例子说明力弱（Lecture 8 p3）。",
+      "真实可信——p3 第一条就是「例子的真实性」，编造的例子会毁掉说明力（Lecture 8 p3）。",
+      "越长越好——p3 只提真实、典型、具体、有启发性，从未以篇幅长短为标准（Lecture 8 p3）。"
+    ]
   },
   {
     "id": "en4-01",
@@ -11696,8 +11880,14 @@ window.EN_QUESTIONS = [
       1,
       3
     ],
-    "explain": "论点、论据、论证是议论文的三要素；抒情不是议论文的构成要素。",
-    "source": "Lecture 9 p1"
+    "explain": "议论文由论点、论据、论证三要素构成，抒情不在其列。",
+    "source": "Lecture 9 p3",
+    "optionExplains": [
+      "论证（reasoning）——p3 说议论文由论点、论据、论证构成，p4 定义论证为说明论点的方法和过程（Lecture 9 p3、p4）。",
+      "论据（evidence）——p3 定义论据为建立观点的理由、依据和事实（Lecture 9 p3）。",
+      "抒情（emotion）——p2 说议论文靠逻辑推理分析问题，抒情不是构成要素之一（Lecture 9 p2）。",
+      "论点（thesis）——p3 定义论点为作者提出、需加阐述的观点，且要十分明确（Lecture 9 p3）。"
+    ]
   },
   {
     "id": "en4-02",
@@ -11714,8 +11904,12 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "论据要为论点服务，关键在于论证合理、切题；堆砌无关论据反而削弱说服力。",
-    "source": "Lecture 9 p2"
+    "explain": "论据贵在准确、典型、恰当，堆得多不等于论证有力。",
+    "source": "Lecture 9 p3",
+    "optionExplains": [
+      "正确——只比数量、不管论证是否合理，文章就成了材料堆砌，与 p3、p4 的要求相悖（Lecture 9 p3）。",
+      "错误——p3 强调论据「关键在于选择，要选择的准确、典型、恰当」，p4 又要求论证合理、符合逻辑（Lecture 9 p3、p4）。"
+    ]
   },
   {
     "id": "en4-03",
@@ -11734,8 +11928,14 @@ window.EN_QUESTIONS = [
     "answer": [
       2
     ],
-    "explain": "立论型以正面论证为主：提出论点后，用理由、例子、数据等分层支撑，最后重申结论。",
-    "source": "Lecture 9 p3"
+    "explain": "立论型的主体按分论点分层推进，每个分论点都配理由与论据。",
+    "source": "Lecture 9 p9",
+    "optionExplains": [
+      "先承认对方有理，再全盘否定——这是驳论的路数，且「全盘否定」也不是 p13 讲的批驳方式（Lecture 9 p13）。",
+      "列举数据后不作解释——p4 要求论证合理、符合逻辑，只摆数据不解释等于没有论证（Lecture 9 p4）。",
+      "围绕中心论点分层给出理由和论据，逐层推进——p9 说正文陈述支撑论点的各分论点并大量举证，p10 结构为三个 supporting point 加 evidence（Lecture 9 p9、p10）。",
+      "按时间顺序讲一个故事——叙事不是议论文主体，p10 的结构里没有故事线（Lecture 9 p10）。"
+    ]
   },
   {
     "id": "en4-04",
@@ -11754,8 +11954,14 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "先公平、准确地概括对方观点（concession/summary），再指出论据或推理的漏洞，批驳才有针对性。",
-    "source": "Lecture 9 p4"
+    "explain": "驳论先要「立靶」：把对方观点准确复述出来，再指出漏洞。",
+    "source": "Lecture 9 p8",
+    "optionExplains": [
+      "先引用名人名言——引证只是 p5 的一种论证方法，不是驳论的前置步骤（Lecture 9 p5）。",
+      "准确概括对方的观点，再指出其漏洞——p8 教了陈述对立观点的表达，p17 范文先摆出动物权利活动人士的主张再逐条反驳（Lecture 9 p8、p17）。",
+      "先讲自己的经历——个人经历可当例子，但不能替代对对方观点的概括（Lecture 9 p5）。",
+      "直接宣布对方错误，不必复述——不复述就无从证明错在哪里，p13 要求批驳有针对性（Lecture 9 p13）。"
+    ]
   },
   {
     "id": "en4-05",
@@ -11774,8 +11980,14 @@ window.EN_QUESTIONS = [
     "answer": [
       2
     ],
-    "explain": "中心论点通常出现在引言段末尾，起统领全文的作用；结论段再以不同措辞重申。",
-    "source": "Lecture 9 p2"
+    "explain": "thesis statement 一般落在引言段末尾，用来统领全文。",
+    "source": "Lecture 9 p9",
+    "optionExplains": [
+      "任意一段中间——p10 的结构把 thesis 固定在 Introduction，不是随手放在中间（Lecture 9 p10）。",
+      "文章最后一句——末句属结论段，p9 说结尾是概括主旨、重申观点，不是首次提出论点（Lecture 9 p9）。",
+      "引言段末尾——p9 说引言的任务是提出中心论点，p10 结构把 Thesis 放在 Introduction 部分，p11 范文的论点就在首段内（Lecture 9 p9、p10、p11）。",
+      "标题里——标题可以暗示立场，但 p10 的 thesis 明确在引言中展开（Lecture 9 p10）。"
+    ]
   },
   {
     "id": "en4-06",
@@ -11794,8 +12006,14 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "驳论讲究「先立靶、再打靶」：准确概括、指出漏洞、用反例或反证击破，最后回到自己的立场。",
-    "source": "Lecture 9 p4"
+    "explain": "合理顺序是概括对方观点、指出漏洞、用反例或反证击破，最后回到己方立场。",
+    "source": "Lecture 9 p13",
+    "optionExplains": [
+      "概括对方观点 → 指出漏洞 → 给出反例或反证 → 回到己方立场——与 p17 范文的驳论路径一致，也符合 p13「通过对立观点的反驳确立自己论点」的思路（Lecture 9 p13、p17）。",
+      "只列举数据 → 不作解释——少了「指出漏洞」这一步，数据本身完不成批驳（Lecture 9 p4）。",
+      "先道歉 → 再让步 → 不表态——p2 要求作者有鲜明观点和立场，不表态等于没有论证（Lecture 9 p2）。",
+      "给出己方立场 → 忽略对方 → 结束——忽略对方就只是立论，不是驳论（Lecture 9 p13）。"
+    ]
   },
   {
     "id": "en4-07",
@@ -11812,8 +12030,12 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "两种组织都常见：先驳后立（先破后立）或先立后驳；关键是逻辑连贯、立场一致。",
-    "source": "Lecture 9 p5"
+    "explain": "批驳可以放在正面论证之前，也可以放在之后。",
+    "source": "Lecture 9 p13",
+    "optionExplains": [
+      "正确——p13 原文「批驳部分可以出现在正面论证的前面，亦可后面」，p14、p15 分别给出两种结构（Lecture 9 p13、p14、p15）。",
+      "错误——若只允许一种位置，p14 与 p15 的两张结构图就不会并列存在（Lecture 9 p14、p15）。"
+    ]
   },
   {
     "id": "en4-08",
@@ -11822,7 +12044,7 @@ window.EN_QUESTIONS = [
     "tag": "篇章类型",
     "kp": "议论文三类",
     "diff": "基础",
-    "stem": "讲义把议论文分为哪几类？（多选）",
+    "stem": "下列哪些属于讲义讲到的议论文类型？（多选）",
     "options": [
       "说明型",
       "立论型",
@@ -11834,8 +12056,14 @@ window.EN_QUESTIONS = [
       2,
       3
     ],
-    "explain": "议论文按论证方式分为立论型、有立有驳型（综合型）、驳论型；说明型属于说明文。",
-    "source": "Lecture 9 p3"
+    "explain": "讲义讲到立论型与有立有驳型（驳论型），说明型属说明文。",
+    "source": "Lecture 9 p9",
+    "optionExplains": [
+      "说明型——说明文的类型（如 p7 的例证型），不属于议论文（Lecture 8 p7）。",
+      "立论型——p9 把它编为第一类「立论型」，正面阐述论点并分层举证（Lecture 9 p9）。",
+      "驳论型——p13 标题把第二类写作「有立有驳型 / 驳论型」，靠反驳对立观点来确立己方论点（Lecture 9 p13）。",
+      "有立有驳型——与驳论型在 p13 是同一标题下的两个名称，正面论证与批驳相辅相成（Lecture 9 p13）。"
+    ]
   },
   {
     "id": "en4-09",
@@ -11851,8 +12079,8 @@ window.EN_QUESTIONS = [
       "thesis",
       "thesis statement"
     ],
-    "explain": "thesis statement 是全文的中心主张，通常一句话，放在引言段末尾。",
-    "source": "Lecture 9 p2"
+    "explain": "中心论点的英文术语是 thesis（thesis statement）。逐项看：\n✓ thesis——p10 的结构把 Thesis 放在 Introduction 部分，p3 把论点称作 Argument，须明确（Lecture 9 p3、p10）。\n○ 错填 topic——topic 只是议论的话题，p9 要求引言提出中心论点并表明态度（Lecture 9 p9）。",
+    "source": "Lecture 9 p3"
   },
   {
     "id": "en4-10",
@@ -11871,8 +12099,14 @@ window.EN_QUESTIONS = [
     "answer": [
       2
     ],
-    "explain": "议论文靠逻辑和证据说服读者；情绪、辞藻、反问只能辅助，不能替代论证。",
-    "source": "Lecture 9 p1"
+    "explain": "议论文的论证核心是用理由和证据以理服人。",
+    "source": "Lecture 9 p2",
+    "optionExplains": [
+      "用反问句代替论证——反问只是修辞，p4 要求论证合理、符合逻辑，不能被修辞替代（Lecture 9 p4）。",
+      "用华丽辞藻堆砌——p6 要求语言精确严密、简练犀利，堆辞藻与「以理服人」相反（Lecture 9 p6）。",
+      "用理由和证据以理服人——p2 说议论文靠逻辑推理分析问题、说服读者，p6 明确「议论文要以理服人」（Lecture 9 p2、p6）。",
+      "用强烈情绪感染读者——p2 的落点是使读者相信观点，靠情绪而不靠论证就站不住（Lecture 9 p2）。"
+    ]
   },
   {
     "id": "en4-11",
@@ -11889,8 +12123,12 @@ window.EN_QUESTIONS = [
     "answer": [
       1
     ],
-    "explain": "驳论也要「有破有立」：批驳之后必须亮出自己的立场，否则文章没有落点。",
-    "source": "Lecture 9 p4"
+    "explain": "驳论也要有破有立，批完对方必须亮出自己的论点。",
+    "source": "Lecture 9 p13",
+    "optionExplains": [
+      "正确——只批不立，文章就没有作者立场，与 p2「作者要有鲜明的观点和立场」冲突（Lecture 9 p2）。",
+      "错误——p13 说驳论是「通过对立观点的反驳来确立自己的论点」，落脚点仍是自己的论点（Lecture 9 p13）。"
+    ]
   },
   {
     "id": "en4-12",
@@ -11909,8 +12147,14 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "结论段收束全文：重申立场、概括要点，可提出建议或展望，但不引入全新论点。",
-    "source": "Lecture 9 p6"
+    "explain": "结论段收束全文：重申论点、概括论证，可加呼吁或展望。",
+    "source": "Lecture 9 p9",
+    "optionExplains": [
+      "重申论点、总结论证，并给出呼吁或展望——p9 说结尾概括全文主旨、重新明确观点和态度，p12 范文结尾正是一句呼吁（Lecture 9 p9、p12）。",
+      "详细展开新的论据——论据属正文，p10 的结构把 evidence 全放在 Body（Lecture 9 p10）。",
+      "逐条复述全文每一句话——p9 要求的是概括主旨，逐句复述既冗长又无重点（Lecture 9 p9）。",
+      "提出一个全新的论点——结尾才换论点会让全文失焦，p9 要求重新明确原有观点（Lecture 9 p9）。"
+    ]
   },
   {
     "id": "en4-13",
@@ -11931,8 +12175,14 @@ window.EN_QUESTIONS = [
       2,
       3
     ],
-    "explain": "事实、数据、事例、权威观点都可作论据；情绪宣泄不是论据。",
-    "source": "Lecture 9 p2"
+    "explain": "事实、数据、事例、权威观点都能当论据，情绪宣泄不能。",
+    "source": "Lecture 9 p3",
+    "optionExplains": [
+      "个人情绪宣泄——p2 要求以逻辑推理说服读者，情绪宣泄不是 p3 所列的任何一类论据（Lecture 9 p2、p3）。",
+      "事实与数据——p3 说论据可以是概括的事实，也可以是一般的统计数字（Lecture 9 p3）。",
+      "具体事例——p3 明确论据可以是具体的事例，这是最常见的论据形态（Lecture 9 p3）。",
+      "权威观点或研究结论——p3 说可以是经过实践证明的经典性言论或科学定理，即权威依据（Lecture 9 p3）。"
+    ]
   },
   {
     "id": "en4-14",
@@ -11949,14 +12199,18 @@ window.EN_QUESTIONS = [
     "answer": [
       0
     ],
-    "explain": "议论文以理服人，语气应客观、克制、有分寸；过度情绪化会削弱可信度。",
-    "source": "Lecture 9 p7"
+    "explain": "议论文要以理服人，语言应精确、严密、克制，不靠情绪取胜。",
+    "source": "Lecture 9 p6",
+    "optionExplains": [
+      "正确——p6 要求语言精确严密、简练犀利、深入浅出，并强调「议论文要以理服人」（Lecture 9 p6）。",
+      "错误——若允许情绪化表达，就与 p6「以理服人」的要求相悖，也会削弱可信度（Lecture 9 p6）。"
+    ]
   }
 ];
 
 </script>
 <script>
-/* 英语写作积累 · 专题 5–8（选项已由 tools/rebalance_en.js 打散） */
+/* 英语写作积累 · 专题 5–8（选项已由 tools/rebalance_en.js 打散；逐项解析由 tools/merge_en.js 合并）*/
 window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
   {
     "id": "en5-01",
@@ -11975,8 +12229,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "开头段不宜过长，40–60 词内完成「切入话题 + 表明立场」最稳妥。",
-    "source": "核心句型 2.1"
+    "explain": "开头段控制在 40–60 词最稳妥。",
+    "source": "核心句型 2.1",
+    "optionExplains": [
+      "40–60 词：资料明确「开头段不宜过长，控制在 40-60 词为宜」，这一长度能兼顾切入话题与表明立场（核心句型 2.1）。",
+      "80–100 词：篇幅偏长，会挤占主体段展开论据的空间，不符合资料建议（核心句型 2.1）。",
+      "10–20 词：过短，难以同时完成切入话题、展示语言功底与表明立场三项任务（核心句型 2.1）。",
+      "120 词以上：几乎相当于整篇短文，开头段严重超载，违背资料要求（核心句型 2.1）。"
+    ]
   },
   {
     "id": "en5-02",
@@ -11997,8 +12257,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       1,
       2
     ],
-    "explain": "开头段三件事：切入、亮功底、表态；论据应留到主体段展开。",
-    "source": "核心句型 2.1"
+    "explain": "好的开头段要迅速切入、展示语言功底、明确立场，论据留到主体段。",
+    "source": "核心句型 2.1",
+    "optionExplains": [
+      "展示语言功底：资料把「展示语言功底」列为开头段三要素之一，用高分词汇和句式建立第一印象（核心句型 2.1）。",
+      "迅速切入话题：三要素之首就是迅速切入话题，避免绕圈子（核心句型 2.1）。",
+      "明确全文立场：开头段须明确表明立场，让读者一眼看出全文态度（核心句型 2.1）。",
+      "把所有论据先列一遍：论据应留到主体段展开，开头段列完会头重脚轻且与后文重复（核心句型 2.1）。"
+    ]
   },
   {
     "id": "en5-03",
@@ -12018,7 +12284,13 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       2
     ],
     "explain": "该句描述近年逐渐增强的社会意识，属于现象描述式开头。",
-    "source": "核心句型 2.1"
+    "source": "核心句型 2.1",
+    "optionExplains": [
+      "设问式：设问式以问句开篇，如 Have you ever pondered over…，本句是陈述句（核心句型 2.1）。",
+      "引言式：引言式要引用谚语或名人名言，本句没有引语（核心句型 2.1）。",
+      "现象描述式：资料把「In recent years, there has been a growing awareness of…」归入「现象描述型·社会热点」（核心句型 2.1）。",
+      "数据引用式：数据引用式须出现 survey、statistics、百分比等数据，本句没有（核心句型 2.1）。"
+    ]
   },
   {
     "id": "en5-04",
@@ -12037,8 +12309,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "引用调查数据增强客观性和说服力，是数据引用式开头。",
-    "source": "核心句型 2.1"
+    "explain": "引用调查数据增强客观性，是数据引用式开头。",
+    "source": "核心句型 2.1",
+    "optionExplains": [
+      "对比式：对比式要用 Whereas、While 等引出今昔或正反比较，本句没有对比对象（核心句型 2.1）。",
+      "数据引用式：资料「数据引用型·调查数据」的模板正是 According to a recent survey conducted by…（核心句型 2.1）。",
+      "现象描述式：现象描述式只陈述现象，不引用具体调查与百分比（核心句型 2.1）。",
+      "设问式：设问式以问句开篇，本句是陈述句（核心句型 2.1）。"
+    ]
   },
   {
     "id": "en5-05",
@@ -12057,8 +12335,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "以问句引发读者思考，是设问式开头；注意设问后要尽快给出自己的回答。",
-    "source": "核心句型 2.1"
+    "explain": "以问句引发读者思考，是设问式开头。",
+    "source": "核心句型 2.1",
+    "optionExplains": [
+      "共识式：共识式用 It is universally acknowledged that… 等陈述普遍看法，不用问句（核心句型 2.1）。",
+      "设问式：资料「问题导入型·设问开篇」的模板即 Have you ever pondered over the question of why…（核心句型 2.1）。",
+      "让步式：让步式先承认再转折，常用 Admittedly、Although，本句没有让步（核心句型 2.1）。",
+      "数据引用式：数据引用式须有调查、统计或百分比，本句没有（核心句型 2.1）。"
+    ]
   },
   {
     "id": "en5-06",
@@ -12077,8 +12361,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "借用普遍共识引出话题，属于共识引出式，语气正式、稳妥。",
-    "source": "核心句型 2.1"
+    "explain": "借普遍共识引出话题，属于共识引出式。",
+    "source": "核心句型 2.1",
+    "optionExplains": [
+      "共识引出式：资料「共识引出型·普遍认可」的模板即 It is universally acknowledged that…（核心句型 2.1）。",
+      "设问式：设问式以问句开篇，本句是陈述句（核心句型 2.1）。",
+      "对比式：对比式需要 Whereas、While 等对比结构，本句只有单一判断（核心句型 2.1）。",
+      "数据引用式：数据引用式须引用调查或统计数字，本句没有（核心句型 2.1）。"
+    ]
   },
   {
     "id": "en5-07",
@@ -12095,8 +12385,12 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "否定副词 Hardly 置于句首，句子部分倒装（a day goes by 为陈述语序的倒装变体），强调「几乎每天」。",
-    "source": "核心句型 2.1"
+    "explain": "资料把 Hardly…without 列为倒装句式，故按资料判「正确」。",
+    "source": "核心句型 2.1",
+    "optionExplains": [
+      "正确：资料在该句型的高分提示中明确写「Hardly...without 倒装句式」（核心句型 2.1）。",
+      "错误：资料已把该结构标注为倒装，选错误会与给定依据相矛盾（核心句型 2.1）。"
+    ]
   },
   {
     "id": "en5-08",
@@ -12113,7 +12407,7 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       "否定之否定",
       "double negative"
     ],
-    "explain": "not uncommon = 并不罕见，用双重否定弱化绝对化、增强分寸感，是议论文常见修辞。",
+    "explain": "not uncommon 是双重否定，两个否定相抵表肯定，语气比直接说 common 更审慎。逐项看：\n✓ 答案：双重否定（亦接受「否定之否定」「double negative」）：not 与 uncommon 两个否定词连用，实际表达「并不罕见」的肯定含义（核心句型 2.1）。\n说明：这种写法能弱化绝对化判断、增强分寸感，是议论文常见修辞（核心句型 2.1）。",
     "source": "核心句型 2.1"
   },
   {
@@ -12133,8 +12427,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "Admittedly 引出让步，yet 转折回到己方立场，能显示思维的辩证性。",
-    "source": "核心句型 2.2"
+    "explain": "Admittedly…yet… 先让一步再转折，使论证显得客观辩证。",
+    "source": "核心句型 2.2",
+    "optionExplains": [
+      "先让步再转折，使论证更客观：资料「让步转折·承认优点」用 Admittedly 引出让步、再转折回到己方立场（核心句型 2.2）。",
+      "表示举例：举例常用 To illustrate、A case in point，Admittedly 不表举例（核心句型 2.2）。",
+      "表示总结：总结常用 In conclusion、To summarize，与 Admittedly 功能不同（核心句型 2.2）。",
+      "表示因果：因果常用 therefore、consequently，Admittedly 表让步而非因果（核心句型 2.2）。"
+    ]
   },
   {
     "id": "en5-10",
@@ -12153,8 +12453,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "It is high time that… 是典型的呼吁句型，常用于结尾提出行动建议（从句用过去式）。",
-    "source": "核心句型 2.3"
+    "explain": "It is high time that… 是结尾段呼吁行动、提出建议的典型句型。",
+    "source": "核心句型 2.3",
+    "optionExplains": [
+      "引用数据：引用数据要用 statistics、survey 等，该句型不含数据（核心句型 2.3）。",
+      "发出呼吁、提出建议：资料「呼吁行动·个人层面」用 It is high time that each of us shouldered the responsibility…（核心句型 2.3）。",
+      "举例说明：举例要用 for instance、a case in point，该句型不承担举例功能（核心句型 2.3）。",
+      "概括对方观点：概括对方观点常用 Some argue that…，与该呼吁句型无关（核心句型 2.3）。"
+    ]
   },
   {
     "id": "en5-11",
@@ -12176,8 +12482,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       2,
       3
     ],
-    "explain": "递进（Moreover）、转折（Nevertheless）、因果（Consequently）、强调（Above all）都是常用过渡关系。",
-    "source": "核心句型 2.4"
+    "explain": "过渡衔接按逻辑功能分为八大类，递进、转折、强调、因果都在其中。",
+    "source": "核心句型 2.4",
+    "optionExplains": [
+      "递进：资料八大类含「递进补充」，如 Furthermore、More importantly（核心句型 2.4）。",
+      "转折：八大类含「转折让步」，如 However、Nevertheless（核心句型 2.4）。",
+      "强调：八大类含「强调突出」，用于突出关键信息（核心句型 2.4）。",
+      "因果：八大类含「因果推理」，如 therefore、consequently（核心句型 2.4）。"
+    ]
   },
   {
     "id": "en5-12",
@@ -12196,8 +12508,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       2
     ],
-    "explain": "掌握 5–8 个高质量句型并熟练变通，比堆砌几十个生硬句型更有效。",
-    "source": "核心句型 前言"
+    "explain": "30 分钟内熟练调用 5–8 个核心句型即可撑起一篇完整作文。",
+    "source": "核心句型 前言",
+    "optionExplains": [
+      "越多越好：堆砌句型容易生硬出错，资料强调熟练变通而非数量（核心句型 前言）。",
+      "1–2 个：数量偏少，难以覆盖开头、主体、结尾与过渡的多种功能（核心句型 前言）。",
+      "5–8 个：资料前言明确「在 30 分钟的考试时间内，熟练调用 5-8 个核心句型」（核心句型 前言）。",
+      "20 个以上：30 分钟内既写不完也难保证质量，远超资料建议（核心句型 前言）。"
+    ]
   },
   {
     "id": "en5-13",
@@ -12214,8 +12532,12 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "正确做法是仿写、改写、替换关键词，让句型适配具体题目；整句照搬容易跑题、生硬。",
-    "source": "核心句型 前言"
+    "explain": "句型要仿写改写、灵活套用，不能整句死搬。",
+    "source": "核心句型 前言",
+    "optionExplains": [
+      "正确：若整句照搬，容易与题目话题脱节、显得生硬，正是资料反对的做法（核心句型 前言）。",
+      "错误：资料强调句型价值「不在于死记硬背，而在于理解其逻辑功能后进行仿写与改写」（核心句型 前言）。"
+    ]
   },
   {
     "id": "en5-14",
@@ -12233,8 +12555,8 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       "激起",
       "触发"
     ],
-    "explain": "spark 本义「点燃」，此处引申为「引发（讨论/争议）」，是话题类作文的高频动词。",
-    "source": "核心句型 2.8"
+    "explain": "sparked 在此引申为「引发」，指话题引起广泛讨论。逐项看：\n✓ 答案：引发（亦接受「引起」「激起」「触发」）：spark 本义「点燃」，在 spark widespread discussion 中引申为引发讨论（核心句型 2.1）。\n说明：该搭配是「现象描述型·社会热点」的高分表达，比 cause 更形象（核心句型 2.1）。",
+    "source": "核心句型 2.1"
   },
   {
     "id": "en6-01",
@@ -12253,8 +12575,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       2
     ],
-    "explain": "remain + 形容词/过去分词作表语，表示「仍然处于某种状态」，是写作中常用的系动词。",
-    "source": "核心语法 1.1"
+    "explain": "remain 在此是系动词，后接过去分词 unsolved 作表语，表示状态延续。",
+    "source": "核心语法 1.1",
+    "optionExplains": [
+      "实义动词，表示停留：remain 作实义动词时后接地点状语，本句后接形容词性表语，不是实义用法（核心语法 1.1）。",
+      "情态动词，表示可能：remain 不是情态动词，不能表示「可能」（核心语法 1.1）。",
+      "系动词，表示状态延续：资料指出 remain 强调状态的延续，属主系表结构中的系动词（核心语法 1.1）。",
+      "助动词，构成时态：remain 不构成时态，本句谓语就是 remains 本身（核心语法 1.1）。"
+    ]
   },
   {
     "id": "en6-02",
@@ -12263,7 +12591,7 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "tag": "系动词",
     "kp": "prove / turn out",
     "diff": "基础",
-    "stem": "「The plan ______ (证明) to be effective.」请填入一个动词（原形）。",
+    "stem": "「The plan ______ (证明) to be effective.」请填入一个动词（注意时态与主谓一致）。",
     "options": [],
     "answer": [],
     "accept": [
@@ -12272,7 +12600,7 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       "turned out",
       "turns out"
     ],
-    "explain": "prove / turn out to be… 表示「证明是、结果是」，常接 to be 结构作表语。",
+    "explain": "prove / turn out 可作系动词，接 to be 表「证明是、结果是」。逐项看：\n✓ 答案：proves（也可填 proved / turns out / turned out）：资料用 prove / turn out 替换 be 动词，例句为 Honesty proves to be the cornerstone…（核心语法 1.1）。\n说明：The plan 为单数第三人称，谓语须用 proves、proved 或 turns out、turned out；原形 prove 会造成主谓不一致（核心语法 1.1）。",
     "source": "核心语法 1.1"
   },
   {
@@ -12292,8 +12620,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "provide sb with sth = provide sth for sb；写作中 with 结构更常用。",
-    "source": "核心语法 1.1"
+    "explain": "provide sb with sth 是固定搭配，with 引出所提供的东西。",
+    "source": "核心语法 1.1",
+    "optionExplains": [
+      "of：provide 不与 of 搭配表示「提供」，of 多表所属（核心语法 1.1）。",
+      "to：provide sth to sb 不是资料给出的标准搭配，正式写作宜用 with 或 for（核心语法 1.1）。",
+      "for：for 用于 provide sth for sb 的语序，本句宾语是 students，须用 with（核心语法 1.1）。",
+      "with：资料明确列出 provide sb. with sth. 与 provide sth. for sb. 两种结构（核心语法 1.1）。"
+    ]
   },
   {
     "id": "en6-04",
@@ -12313,7 +12647,13 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       0
     ],
     "explain": "make + it + 形容词 + to do 中，it 是形式宾语，真正宾语是后面的不定式。",
-    "source": "核心语法 1.1"
+    "source": "核心语法 1.1",
+    "optionExplains": [
+      "形式宾语，真正宾语是 to…：make 的宾语位置先放 it 占位，把较长的不定式后置，符合宾补结构 make + 宾语 + 补语（核心语法 1.1）。",
+      "形式主语：形式主语位于句首替代 that 从句或不定式，本句 it 在动词 make 之后作宾语（核心语法 1.1）。",
+      "关系代词：关系代词引导定语从句并指代先行词，本句 it 不引导从句（核心语法 1.4）。",
+      "强调词：强调句用 It is/was…that… 结构，本句没有 that 从句（核心语法 1.7）。"
+    ]
   },
   {
     "id": "en6-05",
@@ -12330,8 +12670,12 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "there be 表示「某处存在」，have 表示「拥有」；两者语义不同，不能随意互换。",
-    "source": "核心语法 1.1"
+    "explain": "there be 表「存在」，have 表「拥有」，两者语义不同，不能随意互换。",
+    "source": "核心语法 1.1",
+    "optionExplains": [
+      "正确：若说「拥有」应用 have；There is a book on the desk 只表桌上有书，并非「拥有」（核心语法 1.1）。",
+      "错误：资料明确指出 there be 表存在、have 表拥有，二者不可混淆（核心语法 1.1）。"
+    ]
   },
   {
     "id": "en6-06",
@@ -12348,8 +12692,12 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "there be 是倒装，be 的单复数看后面的主语：There are two reasons… / There is a reason…",
-    "source": "核心语法 1.1"
+    "explain": "there be 存在句的 be 单复数由后面的真正主语决定。",
+    "source": "核心语法 1.1",
+    "optionExplains": [
+      "正确：资料写明 there be 句型「谓语动词的单复数由紧跟其后的主语决定」（核心语法 1.1）。",
+      "错误：若按句首的 there 判断单复数就会出错，如 There are two reasons 用 are（核心语法 1.1）。"
+    ]
   },
   {
     "id": "en6-07",
@@ -12368,8 +12716,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "It is high time that… 从句用一般过去时（或 should + 动词原形）表示虚拟，故用 paid。",
-    "source": "核心语法 1.7"
+    "explain": "It is high time that… 从句用一般过去时（或 should + 动词原形）表虚拟，故填 paid。",
+    "source": "核心语法 1.7",
+    "optionExplains": [
+      "will pay：虚拟语气不用 will + 动词原形，will pay 是真实将来时（核心语法 1.7）。",
+      "have paid：现在完成时表示已完成，与「该做而未做」的虚拟含义不符（核心语法 1.7）。",
+      "pay：一般现在时不能体现 high time 从句要求的虚拟过去式（核心语法 1.7）。",
+      "paid：资料把「It is high time that + did/should do」列为虚拟语气第三种用法（核心语法 1.7）。"
+    ]
   },
   {
     "id": "en6-08",
@@ -12388,8 +12742,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "Not only 置于句首时，主句要部分倒装：助动词 + 主语 + 实义动词，故用 does the report analyze。",
-    "source": "核心语法 1.7"
+    "explain": "Not only 置于句首时主句要部分倒装，即助动词 + 主语 + 实义动词。",
+    "source": "核心语法 1.7",
+    "optionExplains": [
+      "does the report analyze：Not only 句首触发部分倒装，助动词 does 提前，实义动词 analyze 留后（核心语法 1.7）。",
+      "the report does analyze：does 只用于强调，未提到主语之前，不构成倒装（核心语法 1.7）。",
+      "the report analyzes：这是正常陈述语序，Not only 句首时不符合倒装要求（核心语法 1.7）。",
+      "analyzes the report：实义动词直接提前只在完全倒装中出现，此处需要助动词 does（核心语法 1.7）。"
+    ]
   },
   {
     "id": "en6-09",
@@ -12406,8 +12766,12 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "although 与 but 不能连用，二者择一；同理 because 与 so 也不连用。",
-    "source": "核心语法 1.5"
+    "explain": "although 与 but 不能连用，二者只能择一。",
+    "source": "核心语法 1.5",
+    "optionExplains": [
+      "正确：若连用会出现两个转折标记、句子结构失衡，属于典型语法错误（核心语法 1.5）。",
+      "错误：资料高分提示明确「although/though 与 but 不可连用」（核心语法 1.5）。"
+    ]
   },
   {
     "id": "en6-10",
@@ -12426,8 +12790,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "neither…nor 连接主语时，谓语遵循「就近原则」，靠近谓语的是 the teacher，故用 is。",
-    "source": "核心语法 1.2"
+    "explain": "neither…nor… 连接主语时谓语遵循就近原则，靠近谓语的 the teacher 决定用 is。",
+    "source": "核心语法 1.2",
+    "optionExplains": [
+      "are：are 与最近的单数主语 the teacher 不一致，误按复数 students 判断（核心语法 1.2）。",
+      "were：过去式与句子现在的语境不符，且同样未遵循就近原则（核心语法 1.2）。",
+      "be：be 是原形，不能直接作本句谓语，需按主语变位（核心语法 1.2）。",
+      "is：资料指出 neither…nor… 的谓语单复数遵循「就近原则」（核心语法 1.2）。"
+    ]
   },
   {
     "id": "en6-11",
@@ -12449,8 +12819,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       2,
       3
     ],
-    "explain": "名词性从句包括主语、宾语、表语、同位语从句四类，写作中常用于提升句式多样性。",
-    "source": "核心语法 1.3"
+    "explain": "名词性从句包括主语、宾语、表语、同位语四类。",
+    "source": "核心语法 1.3",
+    "optionExplains": [
+      "同位语从句：资料 1.3 明确把同位语从句列入名词性从句四类之一（核心语法 1.3）。",
+      "主语从句：主语从句在句中充当主语，是四类之一（核心语法 1.3）。",
+      "表语从句：表语从句位于系动词后，是四类之一（核心语法 1.3）。",
+      "宾语从句：宾语从句在句中充当宾语，是四类之一（核心语法 1.3）。"
+    ]
   },
   {
     "id": "en6-12",
@@ -12469,8 +12845,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "先行词 book 是物，关系代词用 which/that；what 不能引导定语从句。",
-    "source": "核心语法 1.4"
+    "explain": "先行词 book 指物，关系代词用 which（或 that），故填 which。",
+    "source": "核心语法 1.4",
+    "optionExplains": [
+      "what：what 不能引导定语从句，它本身已包含先行词含义（核心语法 1.4）。",
+      "which：资料指出物用 which/that，book 是物且在从句中作 borrowed 的宾语（核心语法 1.4）。",
+      "who：who 只能指人，先行词 book 是物（核心语法 1.4）。",
+      "where：where 是关系副词，只能指地点，本句从句缺宾语而非地点状语（核心语法 1.4）。"
+    ]
   },
   {
     "id": "en6-13",
@@ -12489,8 +12871,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "unless = if…not（除非），表示「如果不更努力就会失败」。",
-    "source": "核心语法 1.5"
+    "explain": "unless = if…not，表示「除非」，本句意为「除非更努力，否则会失败」。",
+    "source": "核心语法 1.5",
+    "optionExplains": [
+      "if：填 if 会变成「如果更努力就会失败」，与常理相反（核心语法 1.5）。",
+      "because：because 表原因，句子不构成因果，且语义不通（核心语法 1.5）。",
+      "so that：so that 表目的或结果，不能表达「除非」的条件关系（核心语法 1.5）。",
+      "unless：资料指出 unless 等于 if not，表「除非」，正合「不更努力就失败」的逻辑（核心语法 1.5）。"
+    ]
   },
   {
     "id": "en6-14",
@@ -12509,8 +12897,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       2
     ],
-    "explain": "provided that = on condition that（只要），提出条件，常用于正式文体。",
-    "source": "核心语法 1.5"
+    "explain": "provided that 表示「只要、在……条件下」，用于提出条件。",
+    "source": "核心语法 1.5",
+    "optionExplains": [
+      "As though：as though 表「好像」，引导方式状语从句，不表条件（核心语法 1.5）。",
+      "Even though：even though 表让步「即使」，与「提交表格就受理」的条件逻辑不符（核心语法 1.5）。",
+      "Provided that：资料把 provided that 列为条件状语从句连词，意为「只要」（核心语法 1.5）。",
+      "In case：in case 表「以防」，与「只要…就…」的条件含义不同（核心语法 1.5）。"
+    ]
   },
   {
     "id": "en6-15",
@@ -12527,8 +12921,12 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "no matter what = whatever，no matter how = however，二者都引导让步状语从句。",
-    "source": "核心语法 1.5"
+    "explain": "no matter + 疑问词与疑问词 + -ever 都引导让步状语从句，基本可互换。",
+    "source": "核心语法 1.5",
+    "optionExplains": [
+      "正确：资料高分提示写明「no matter + 疑问词 = 疑问词 + ever」（核心语法 1.5）。",
+      "错误：no matter what 与 whatever、no matter how 与 however 在让步从句中功能相同（核心语法 1.5）。"
+    ]
   },
   {
     "id": "en6-16",
@@ -12544,7 +12942,7 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       "that",
       "who"
     ],
-    "explain": "强调句用 It is/was…that/who… 结构；被强调部分指人时可用 who，其余用 that。",
+    "explain": "强调句结构为 It is/was + 被强调部分 + that/who + 其余部分。逐项看：\n✓ 答案：that（强调人时也可用 who）：资料写明强调人用 who、强调物或状语用 that（核心语法 1.7）。\n说明：判断方法是去掉 It is…that… 后剩余部分仍能成句，这是强调句与形式主语句的区别（核心语法 1.7）。",
     "source": "核心语法 1.7"
   },
   {
@@ -12564,8 +12962,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "advocate 意为公开提倡、主张，可替换 support / call for，是议论文高频动词。",
-    "source": "高频词汇 3.1"
+    "explain": "「advocate」意为公开提倡、主张，本题选 D。",
+    "source": "高频词汇 3.1",
+    "optionExplains": [
+      "复制：对应 copy，advocate 的词条里没有「复制」这一义项（高频词汇 3.1）。",
+      "反对：对应 oppose，与 advocate「公开支持」的语义正好相反（高频词汇 3.1）。",
+      "忽视：对应 ignore，advocate 强调主动发声支持，而不是视而不见（高频词汇 3.1）。",
+      "提倡、主张：英文释义 to publicly support or recommend，及物动词，可直接接名词，如 advocate a flexible curriculum（高频词汇 3.1）。"
+    ]
   },
   {
     "id": "en7-02",
@@ -12584,8 +12988,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "cultivate 本义「耕种」，引申为培养（能力、习惯、兴趣），比 develop 更书面。",
-    "source": "高频词汇 3.1"
+    "explain": "cultivate 意为「培养（能力、习惯）」，可替换句中的 develop，本题选 B。",
+    "source": "高频词汇 3.1",
+    "optionExplains": [
+      "delay：意为推迟，说「推迟学生的创造力」搭配不成立（高频词汇 3.1）。",
+      "cultivate：英文释义 to foster the growth of; to develop by education，用于培养创造力、习惯，比 develop 更书面（高频词汇 3.1）。",
+      "borrow：意为借入，与 creativity 不能搭配成「培养」之意（高频词汇 3.1）。",
+      "destroy：意为破坏，与「培养创造力」的意思正好相反（高频词汇 3.1）。"
+    ]
   },
   {
     "id": "en7-03",
@@ -12604,8 +13014,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "facilitate = make easier，促进、便利，是替换 help 的高分动词。",
-    "source": "高频词汇 3.1"
+    "explain": "facilitate 意为「促进、使便利」，本题选 B。",
+    "source": "高频词汇 3.1",
+    "optionExplains": [
+      "推迟：对应 postpone，与「使师生交流更便利」的句意无关（高频词汇 3.1）。",
+      "促进、使便利：英文释义 to make an action or process easier，常接 communication、exchange 等名词（高频词汇 3.1）。",
+      "禁止：对应 prohibit，语义与 facilitate 正好相反（高频词汇 3.1）。",
+      "阻碍：对应 hinder，正是 facilitate 的反义词（高频词汇 3.1）。"
+    ]
   },
   {
     "id": "en7-04",
@@ -12624,8 +13040,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "jeopardize 意为使处于危险中、危及，常用于健康、环境、就业等话题。",
-    "source": "高频词汇 3.1"
+    "explain": "jeopardize 意为「危及、损害」，本题选 A。",
+    "source": "高频词汇 3.1",
+    "optionExplains": [
+      "危及、损害：英文释义 to put at risk; to endanger，常接 health、performance 等词，语气正式（高频词汇 3.1）。",
+      "忽略：对应 ignore，jeopardize 强调使陷入危险，而不是没看见（高频词汇 3.1）。",
+      "改善：对应 improve，与「危及健康」的意思相反（高频词汇 3.1）。",
+      "保证：对应 guarantee，与「使健康受损」正好相反（高频词汇 3.1）。"
+    ]
   },
   {
     "id": "en7-05",
@@ -12644,8 +13066,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       2
     ],
-    "explain": "mitigate = make less severe，缓解、减轻，常与 effects / impact / risk 搭配。",
-    "source": "高频词汇 3.1"
+    "explain": "mitigate 意为「缓解、减轻」，本题选 C。",
+    "source": "高频词汇 3.1",
+    "optionExplains": [
+      "忽视：对应 ignore，不能表达「减轻影响」的意思（高频词汇 3.1）。",
+      "加剧：对应 exacerbate，是 mitigate 的反义词（高频词汇 3.1）。",
+      "缓解、减轻：英文释义 to make less severe or painful，常与 effects、impact、risk 搭配（高频词汇 3.1）。",
+      "测量：对应 measure，与「缓解气候变化的影响」无关（高频词汇 3.1）。"
+    ]
   },
   {
     "id": "en7-06",
@@ -12664,8 +13092,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "exacerbate 意为使（问题、病情）恶化，是 mitigate 的反义高分词。",
-    "source": "高频词汇 3.1"
+    "explain": "exacerbate 意为「加剧、使恶化」，本题选 D。",
+    "source": "高频词汇 3.1",
+    "optionExplains": [
+      "缓解：对应 mitigate，与 exacerbate 的语义相反（高频词汇 3.1）。",
+      "解释：对应 explain，只是拼写形近，词义并不相同（高频词汇 3.1）。",
+      "解决：对应 solve，与「使问题变得更糟」相反（高频词汇 3.1）。",
+      "加剧、使恶化：英文释义 to make a bad situation worse，含贬义，常接 problem、divide 等词（高频词汇 3.1）。"
+    ]
   },
   {
     "id": "en7-07",
@@ -12684,8 +13118,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "undermine 意为从根基上削弱、暗中破坏，常与 confidence / authority / trust 搭配。",
-    "source": "高频词汇 3.1"
+    "explain": "undermine 意为「削弱、逐渐破坏」，本题选 D。",
+    "source": "高频词汇 3.1",
+    "optionExplains": [
+      "建立：对应 build，与 undermine 的语义相反（高频词汇 3.1）。",
+      "忽视：对应 ignore，不能表达「逐渐侵蚀」的过程（高频词汇 3.1）。",
+      "增强：对应 strengthen，与 undermine 正好相反（高频词汇 3.1）。",
+      "削弱、逐渐破坏：英文释义 to weaken or sabotage gradually，强调从根基上一点点破坏，常接 confidence、trust（高频词汇 3.1）。"
+    ]
   },
   {
     "id": "en7-08",
@@ -12704,8 +13144,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "harness 本义「给马上挽具」，引申为利用（资源、力量），科技类作文常用。",
-    "source": "高频词汇 3.1"
+    "explain": "harness 意为「利用、驾驭」，本题选 B。",
+    "source": "高频词汇 3.1",
+    "optionExplains": [
+      "放弃：对应 abandon，与「加以利用」的意思相反（高频词汇 3.1）。",
+      "利用、驾驭：英文释义 to control and make use of; to utilize，常接 energy、power 等资源类名词（高频词汇 3.1）。",
+      "害怕：对应 fear，harness 的词条里没有这个义项（高频词汇 3.1）。",
+      "限制：对应 restrict，harness 强调掌控并加以使用，不是压制（高频词汇 3.1）。"
+    ]
   },
   {
     "id": "en7-09",
@@ -12720,10 +13166,11 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "accept": [
       "numerous",
       "countless",
-      "various",
-      "a wealth of"
+      "myriad",
+      "multitudinous",
+      "innumerable"
     ],
-    "explain": "numerous / countless 可替换 many；a wealth of 后接不可数或复数名词，也表「大量」。",
+    "explain": "能替换 many 的形容词是 numerous、countless 一类，参考答案为 numerous。逐项看：\n✓ numerous：英文释义 many，意为「众多的」，修饰可数复数 reasons（高频词汇 3.6）。\n✓ countless：英文释义 too many to count，意为「无数的」，程度比 many 更强（高频词汇 3.6）。\n✓ myriad：英文释义 a great number of，可直接修饰复数名词，如 myriad reasons（高频词汇 3.6）。\n✓ multitudinous / innumerable：3.6 同组的两个替换词，均表「繁多、数不清」，可修饰复数名词（高频词汇 3.6）。\n○ various：意为「各种各样的」，强调种类而非数量，3.6 的 many 组没有收（高频词汇 3.6）。\n○ a wealth of：书信替换表虽列为 many 的替换，但属量词短语，不合题干「形容词」的要求（书信 高级词汇替换表）。",
     "source": "高频词汇 3.6"
   },
   {
@@ -12743,8 +13190,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "desirable（可取的）、beneficial（有益的）、rewarding、advantageous 都可提升 good 的表达层次。",
-    "source": "高频词汇 3.6"
+    "explain": "good 可用 desirable、beneficial 等词升级替换，本题选 D。",
+    "source": "书信 高级词汇替换表",
+    "optionExplains": [
+      "quick / fast：表速度快，不是「好」，3.6 的 good 组也未收（高频词汇 3.6）。",
+      "small / tiny：表尺寸小，对应 3.6 的 small 组 minimal、negligible（高频词汇 3.6）。",
+      "bad / harmful：是贬义词，对应 3.6 的 bad 组 detrimental、adverse，感情色彩相反（高频词汇 3.6）。",
+      "desirable / beneficial：书信替换表把 good 列为 desirable、beneficial、rewarding、advantageous，均表「可取、有益」（书信 高级词汇替换表）。"
+    ]
   },
   {
     "id": "en7-11",
@@ -12763,8 +13216,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "crucial、vital、indispensable、paramount 都是 important 的正式替换。",
-    "source": "高频词汇 3.6"
+    "explain": "important 可用 crucial、indispensable 等词替换，本题选 A。",
+    "source": "高频词汇 3.6",
+    "optionExplains": [
+      "crucial / indispensable：3.6 的 important 组列 crucial、vital、indispensable、paramount、pivotal，均表「至关重要、不可或缺」（高频词汇 3.6）。",
+      "difficult / hard：表「困难」，不是「重要」，词义方向不对（高频词汇 3.6）。",
+      "interesting / funny：表「有趣、好笑」，感情色彩不符（高频词汇 3.6）。",
+      "common / usual：表「常见」，与「重要」无关（高频词汇 3.6）。"
+    ]
   },
   {
     "id": "en7-12",
@@ -12781,8 +13240,12 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "高分词贵在准确、搭配地道；生僻却用错会扣分，宁可少而准，不可多而错。",
-    "source": "高频词汇 前言"
+    "explain": "这句话错误：高分词要准确、搭配地道，不是越生僻越好。",
+    "source": "高频词汇 前言",
+    "optionExplains": [
+      "正确：与资料相反，3.6 也提醒「替换词的选择应结合语境，避免生搬硬套」，用错反而扣分（高频词汇 3.6）。",
+      "错误：前言明确说高分词汇并非「生僻词」，应结合例句与搭配做到「知音、知形、知义、知用」（高频词汇 前言）。"
+    ]
   },
   {
     "id": "en8-01",
@@ -12801,8 +13264,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       2
     ],
-    "explain": "I am writing to formally apply for… 正式、直接、得体；其余过于口语或强硬。",
-    "source": "书信 开头段"
+    "explain": "申请信开头应正式点明申请职位，本题选 C。",
+    "source": "书信 开头段",
+    "optionExplains": [
+      "I want this job very much.：口语化，缺正式申请语，也没点明具体职位（书信 1.1）。",
+      "You must give me the job.：must 像命令，强硬且冒犯收信人（书信 1.1）。",
+      "I am writing to formally apply for the position of...：1.1 申请类首句，formally 标明正式文体，直接点明申请对象（书信 1.1）。",
+      "Hello, I am here for the job.：像面谈开场白，不合书面申请文体（书信 1.1）。"
+    ]
   },
   {
     "id": "en8-02",
@@ -12821,8 +13290,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       2
     ],
-    "explain": "On behalf of…, it is my great pleasure to invite you to… 礼貌、正式，适合正式邀请。",
-    "source": "书信 开头段"
+    "explain": "邀请信开头应礼貌、正式地发出邀请，本题选 C。",
+    "source": "书信 开头段",
+    "optionExplains": [
+      "Come if you want.：过于随意，没有礼貌标记，像朋友之间的闲聊（书信 1.2）。",
+      "You have to come to our party.：have to 带强迫意味，不适合邀请（书信 1.2）。",
+      "On behalf of our school, it is my great pleasure to invite you to...：1.2 邀请类正式句型，On behalf of 表明代表集体发出邀请（书信 1.2）。",
+      "I invite you.：过短且生硬，缺少礼貌用语与活动信息（书信 1.2）。"
+    ]
   },
   {
     "id": "en8-03",
@@ -12841,8 +13316,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "I am delighted to learn that… I would strongly recommend… 先建立语境再推荐，正式且有理据。",
-    "source": "书信 开头段"
+    "explain": "推荐信开头应先建立语境、再正式推荐，本题选 A。",
+    "source": "书信 开头段",
+    "optionExplains": [
+      "I am delighted to learn that... and I would strongly recommend...：1.3 推荐类的标准组合，would 弱化语气，显得有分寸（书信 1.3）。",
+      "He is good. Trust me.：good 太笼统，Trust me 口语化，没有具体理据（书信 1.3）。",
+      "You should take him.：should 像下命令，且没有说明推荐理由（书信 1.3）。",
+      "I recommend him because I like him.：以个人好恶为理由，主观且不专业（书信 1.3）。"
+    ]
   },
   {
     "id": "en8-04",
@@ -12861,8 +13342,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "I am writing to express my sincere gratitude for… 正式、具体，是感谢信的标准开头。",
-    "source": "书信 开头段"
+    "explain": "感谢信开头应正式、具体地表达谢意，本题选 D。",
+    "source": "书信 开头段",
+    "optionExplains": [
+      "Thanks a lot for everything.：口语化，everything 过于笼统，撑不起正式书信（书信 1.4）。",
+      "You helped me, so I write this.：只陈述因果，缺感谢词，语气生硬（书信 1.4）。",
+      "I owe you one.：俚语「欠你个人情」，不合书面正式文体（书信 1.4）。",
+      "I am writing to express my sincere gratitude for...：1.4 感谢类标准开头，sincere gratitude 正式且指向具体事由（书信 1.4）。"
+    ]
   },
   {
     "id": "en8-05",
@@ -12881,8 +13368,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "I am afraid I must apologize for… 语气正式、承担责任；后续应说明原因并提出补救。",
-    "source": "书信 开头段"
+    "explain": "道歉信开头应正式认错、承担责任，本题选 D。",
+    "source": "书信 开头段",
+    "optionExplains": [
+      "Sorry, my bad.：口语俚语，承担意味弱，不适合正式书信（书信 1.5）。",
+      "It is not my fault.：把责任推给对方，与道歉目的完全相反（书信 1.5）。",
+      "I did nothing wrong.：直接否认过错，只会激化矛盾（书信 1.5）。",
+      "I am afraid I must apologize for...：1.5 道歉类句型，afraid 表歉意，must 表担当，语气得体（书信 1.5）。"
+    ]
   },
   {
     "id": "en8-06",
@@ -12901,8 +13394,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "First and foremost 用于第一点；Last but not least 用于最后一点；In conclusion 用于收束。",
-    "source": "书信 分点句型"
+    "explain": "展开第一个理由用 First and foremost，本题选 A。",
+    "source": "书信 分点句型",
+    "optionExplains": [
+      "First and foremost, ...：2.1 引出第一点的高级表达，foremost 强调首要（书信 2.1）。",
+      "In conclusion, ...：属结尾总结类，不是展开第一点（书信 5.2 总结）。",
+      "By the way, ...：表示顺便一提，会弱化论证，不适合正式分点（书信 二、分点陈述）。",
+      "Last but not least, ...：2.3 用于最后一点，顺序正好相反（书信 2.3）。"
+    ]
   },
   {
     "id": "en8-07",
@@ -12921,8 +13420,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       2
     ],
-    "explain": "Last but certainly not least 用于最后一点，既标明顺序又强调其重要性。",
-    "source": "书信 分点句型"
+    "explain": "最后一点用 Last but certainly not least，本题选 C。",
+    "source": "书信 分点句型",
+    "optionExplains": [
+      "First of all, ...：用于第一点，与「最后一点」的顺序不符（书信 2.1）。",
+      "For instance, ...：用于举例说明，不表示顺序（书信 2.4）。",
+      "Last but certainly not least, ...：2.3 引出第三点、最后一点，既标顺序又强调重要性（书信 2.3）。",
+      "In contrast, ...：属对比转折类（资料作 By contrast），不表示最后一点（书信 6.2）。"
+    ]
   },
   {
     "id": "en8-08",
@@ -12941,8 +13446,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       2
     ],
-    "explain": "A case in point is…（一个恰当的例子是）用于举例；其余表结果、转折、总结。",
-    "source": "书信 举例句型"
+    "explain": "举例说明用 A case in point is...，本题选 C。",
+    "source": "书信 举例句型",
+    "optionExplains": [
+      "In summary, ...：表总结，用于结尾而非举例（书信 5.2）。",
+      "As a result, ...：表结果关系，与举例的逻辑不符（书信 6.3）。",
+      "A case in point is...：2.4 举例句型，意为「一个恰当的例子是」，承上启下（书信 2.4）。",
+      "On the contrary, ...：表相反或转折，不是举例（书信 6.2）。"
+    ]
   },
   {
     "id": "en8-09",
@@ -12961,8 +13472,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       1
     ],
-    "explain": "We would greatly appreciate it if you could… 用虚拟语气弱化要求，礼貌且正式。",
-    "source": "书信 礼貌请求"
+    "explain": "礼貌请求用 We would greatly appreciate it if you could...，本题选 B。",
+    "source": "书信 礼貌请求",
+    "optionExplains": [
+      "Do it or else.：威胁口吻，极不礼貌，收信人会觉得被冒犯（书信 4.1）。",
+      "We would greatly appreciate it if you could...：4.1 委婉请求，would/could 虚拟语气把要求说得客气（书信 4.1）。",
+      "I order you to...：order 居高临下，不适合书信请求（书信 4.1）。",
+      "You must do it now.：must 强硬命令，now 又在催促，语气太急（书信 4.1）。"
+    ]
   },
   {
     "id": "en8-10",
@@ -12981,8 +13498,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       2
     ],
-    "explain": "Should you require… 是省略 if 的倒装条件句，正式、客气，适合书信结尾主动提供帮助。",
-    "source": "书信 主动帮助"
+    "explain": "主动提供帮助用 Should you require... 倒装句，本题选 C。",
+    "source": "书信 主动帮助",
+    "optionExplains": [
+      "You can call me if you want.：口语随意，缺正式礼貌标记（书信 4.2）。",
+      "Ask me later.：显得敷衍，没有主动帮忙的诚意（书信 4.2）。",
+      "Should you require any assistance, please do not hesitate to let me know.：4.2 主动帮助句型，省略 if 的倒装条件句，正式客气（书信 4.2）。",
+      "I can help you maybe.：maybe 语气犹豫，听起来不可靠（书信 4.2）。"
+    ]
   },
   {
     "id": "en8-11",
@@ -13001,8 +13524,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "It might be worth considering… 用 might 弱化语气，是委婉建议的高分句型。",
-    "source": "书信 建议句型"
+    "explain": "委婉建议用 It might be worth considering...，本题选 D。",
+    "source": "书信 建议句型",
+    "optionExplains": [
+      "You have to change now.：have to 加 now 像命令，容易冒犯对方（书信 4.3）。",
+      "I insist that you...：insist 语气强硬，适合坚持而非建议（书信 4.3）。",
+      "You are wrong.：直接否定对方，冲突性强（书信 4.3）。",
+      "It might be worth considering...：4.3 温和建议，might 弱化语气，给对方留余地（书信 4.3）。"
+    ]
   },
   {
     "id": "en8-12",
@@ -13021,8 +13550,14 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       3
     ],
-    "explain": "I look forward to your favorable reply. 是书信结尾的标准客套；也可用 Your prompt response would be greatly appreciated.",
-    "source": "书信 结尾句型"
+    "explain": "期待回复用 I look forward to your favorable reply.，本题选 D。",
+    "source": "书信 结尾句型",
+    "optionExplains": [
+      "Reply me quickly.：quickly 在催促，且 reply 缺 to，语法和语气都不当（书信 5.3）。",
+      "You'd better answer me.：had better 带警告意味，很不礼貌，像在施压（书信 5.3）。",
+      "Waiting.：片段句，生硬且缺礼貌与完整信息（书信 5.3）。",
+      "I look forward to your favorable reply.：5.3 礼貌收束句，look forward to 后接名词，期待肯定答复（书信 5.3）。"
+    ]
   },
   {
     "id": "en8-13",
@@ -13039,8 +13574,12 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
     "answer": [
       0
     ],
-    "explain": "英文书信讲求效率：开头段一句话点明目的（I am writing to…），再展开细节。",
-    "source": "书信 开头段"
+    "explain": "这句话正确：英文书信首段应直接点明写信目的。",
+    "source": "书信 开头段",
+    "optionExplains": [
+      "正确：资料把「一、开头段」的功能定为「写信目的」，7.1–7.3 三个模板的首句也都是目的句（书信 一、7.1–7.3）。",
+      "错误：首段若长篇寒暄，会稀释写信目的，不符合英文书信开门见山的格式（书信 一、开头段）。"
+    ]
   },
   {
     "id": "en8-14",
@@ -13063,7 +13602,7 @@ window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
       "感谢",
       "道歉"
     ],
-    "explain": "I am writing to + 动词原形，用于直接点明写信目的，后接 apply / invite / express / apologize 等。",
+    "explain": "I am writing to... 意为「我写信是为了……」，to 后接动词原形点明目的。逐项看：\n✓ 申请：I am writing to apply for... 即「我写信是为了申请……」，对应 1.1 的申请开头（书信 1.1）。\n✓ 邀请：I am writing to invite you to... 即「我写信是为了邀请你……」，对应 1.2（书信 1.2）。\n✓ 感谢：I am writing to express my sincere gratitude for... 即「我写信是为了感谢……」（书信 1.4）。\n✓ 道歉：I am writing to apologize for... 即「我写信是为了道歉……」（书信 1.5）。\n○ 填名词或形容词：to 后须接 apply、invite、express、apologize 等动词原形，词性不符就错（书信 一、开头段）。",
     "source": "书信 开头段"
   }
 ]);
