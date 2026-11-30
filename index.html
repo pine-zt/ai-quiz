@@ -753,7 +753,7 @@ button, input, select { font-family: inherit; font-size: inherit; color: inherit
 <main id="view" class="view" aria-live="polite"></main>
 
 <footer class="footer">
-  <span>覆盖 <strong>《计算机与人工智能》</strong>全部核心知识点</span>
+  <span id="footLead">覆盖 <strong>《计算机与人工智能》</strong>全部核心知识点</span>
   <span class="dot">·</span>
   <span id="footCount">—</span>
   <span class="dot">·</span>
@@ -10858,6 +10858,2217 @@ window.QUESTIONS = [
 ];
 
 </script>
+<script>
+/* 英语写作积累 · 专题 1–4（选项已由 tools/rebalance_en.js 打散） */
+window.EN_CHAPTERS = [
+  {
+    "id": "en-1",
+    "sub": "en",
+    "name": "英语1 · 评分标准与写作要求",
+    "short": "英语一",
+    "desc": "四六级 15 分五档、考研英语一/二字数与分值、14 分范文结构",
+    "source": "Lecture 2 · 31 页"
+  },
+  {
+    "id": "en-2",
+    "sub": "en",
+    "name": "英语2 · 描写文",
+    "short": "英语二",
+    "desc": "人物/场景/图表描写、空间顺序、趋势与幅度用词、五感细节",
+    "source": "Lecture 7 · 57 页"
+  },
+  {
+    "id": "en-3",
+    "sub": "en",
+    "name": "英语3 · 说明文",
+    "short": "英语三",
+    "desc": "举例/对比/因果三大写法、例证型/比较对照型/因果分析型",
+    "source": "Lecture 8 · 32 页"
+  },
+  {
+    "id": "en-4",
+    "sub": "en",
+    "name": "英语4 · 议论文",
+    "short": "英语四",
+    "desc": "三要素、立论与驳论、论点位置、论据类型与论证方法",
+    "source": "Lecture 9 · 34 页"
+  },
+  {
+    "id": "en-5",
+    "sub": "en",
+    "name": "英语5 · 核心句型",
+    "short": "英语五",
+    "desc": "开头/主体/结尾/过渡句型、十大话题、数据引用与设问",
+    "source": "四六级写作核心句型 · 77 页"
+  },
+  {
+    "id": "en-6",
+    "sub": "en",
+    "name": "英语6 · 核心语法",
+    "short": "英语六",
+    "desc": "简单句扩展、从句、非谓语、倒装强调虚拟",
+    "source": "四六级写作核心语法 · 21 页"
+  },
+  {
+    "id": "en-7",
+    "sub": "en",
+    "name": "英语7 · 高频词汇",
+    "short": "英语七",
+    "desc": "动词/名词/形容词/副词/介词搭配/高分替换词",
+    "source": "四六级写作高频词汇 · 143 页"
+  },
+  {
+    "id": "en-8",
+    "sub": "en",
+    "name": "英语8 · 书信写作",
+    "short": "英语八",
+    "desc": "申请/邀请/推荐/感谢/道歉、分点展开与礼貌收束",
+    "source": "四级书信写作句型汇总 · 5 页"
+  }
+];
+
+window.EN_QUESTIONS = [
+  {
+    "id": "en1-01",
+    "ch": "en-1",
+    "type": "single",
+    "tag": "评分标准",
+    "kp": "CET 作文满分",
+    "diff": "基础",
+    "stem": "四、六级写作（作文）部分的满分是多少？",
+    "options": [
+      "15 分",
+      "100 分",
+      "30 分",
+      "25 分"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "四六级作文满分 15 分，采用总体印象评分，按五个档次给分。",
+    "source": "Lecture 2 p1"
+  },
+  {
+    "id": "en1-02",
+    "ch": "en-1",
+    "type": "single",
+    "tag": "评分标准",
+    "kp": "14 分档区间",
+    "diff": "基础",
+    "stem": "四六级作文 14 分档对应的分数区间是：",
+    "options": [
+      "13–15 分",
+      "14–15 分",
+      "10–12 分",
+      "11–13 分"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "14 分档是 13–15 分；11 分档是 10–12 分；8 分档是 7–9 分；5 分档是 4–6 分；2 分档是 1–3 分。",
+    "source": "Lecture 2 p1"
+  },
+  {
+    "id": "en1-03",
+    "ch": "en-1",
+    "type": "single",
+    "tag": "评分标准",
+    "kp": "11 分档区间",
+    "diff": "基础",
+    "stem": "四六级作文 11 分档对应的分数区间是：",
+    "options": [
+      "9–11 分",
+      "8–10 分",
+      "10–12 分",
+      "11–13 分"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "11 分档为 10–12 分，属于中等偏上、表达基本清楚但仍有欠缺的一档。",
+    "source": "Lecture 2 p1"
+  },
+  {
+    "id": "en1-04",
+    "ch": "en-1",
+    "type": "single",
+    "tag": "评分标准",
+    "kp": "8 分档区间",
+    "diff": "基础",
+    "stem": "四六级作文 8 分档对应的分数区间是：",
+    "options": [
+      "8–10 分",
+      "6–8 分",
+      "7–9 分",
+      "5–7 分"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "8 分档为 7–9 分，表示基本切题但语言错误较多、连贯性不足。",
+    "source": "Lecture 2 p1"
+  },
+  {
+    "id": "en1-05",
+    "ch": "en-1",
+    "type": "judge",
+    "tag": "评分标准",
+    "kp": "评分方式",
+    "diff": "基础",
+    "stem": "四六级作文采用「按档次总体印象评分」的方式，而不是逐句扣分。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "四六级作文按五档总体印象给分：先定档，再在档内微调，因此结构和整体表达比单句小错更重要。",
+    "source": "Lecture 2 p1"
+  },
+  {
+    "id": "en1-06",
+    "ch": "en-1",
+    "type": "multi",
+    "tag": "评分标准",
+    "kp": "考核技能",
+    "diff": "基础",
+    "stem": "四六级写作的考核技能包括哪些？（多选）",
+    "options": [
+      "思想表达（中心思想、重要信息、观点态度）",
+      "篇章组织（围绕题目、连贯组句成段）",
+      "写作策略",
+      "语言运用（词汇、语法、句式、标点、衔接）"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explain": "四项都是评分观察点：内容、组织、语言、策略，四者共同决定档次。",
+    "source": "Lecture 2 p1"
+  },
+  {
+    "id": "en1-07",
+    "ch": "en-1",
+    "type": "single",
+    "tag": "考研要求",
+    "kp": "英语一写作总分",
+    "diff": "基础",
+    "stem": "考研英语（一）写作部分的总分是：",
+    "options": [
+      "20 分",
+      "25 分",
+      "30 分",
+      "15 分"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "英语（一）写作 25 分：A 节应用文 10 分 + B 节短文 15 分。",
+    "source": "Lecture 2 p2"
+  },
+  {
+    "id": "en1-08",
+    "ch": "en-1",
+    "type": "single",
+    "tag": "考研要求",
+    "kp": "英语二 B 节字数",
+    "diff": "基础",
+    "stem": "考研英语（二）B 节短文写作的字数要求是：",
+    "options": [
+      "150 词左右",
+      "160–200 词",
+      "100 词左右",
+      "200–250 词"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "英语（二）B 节要求 160–200 词、20 分；英语（一）B 节则是 150 词、15 分。",
+    "source": "Lecture 2 p2"
+  },
+  {
+    "id": "en1-09",
+    "ch": "en-1",
+    "type": "fill",
+    "tag": "考研要求",
+    "kp": "英语一 A 节字数",
+    "diff": "基础",
+    "stem": "考研英语（一）A 节应用文（书信/通知等）要求约 ______ 词。",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "100",
+      "100词",
+      "100 词",
+      "约100词"
+    ],
+    "explain": "英语（一）和（二）的 A 节应用文都要求约 100 词、10 分。",
+    "source": "Lecture 2 p2"
+  },
+  {
+    "id": "en1-10",
+    "ch": "en-1",
+    "type": "judge",
+    "tag": "考研要求",
+    "kp": "英语二 B 节分值",
+    "diff": "基础",
+    "stem": "考研英语（二）B 节短文写作的分值是 15 分。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "英语（二）B 节是 20 分（160–200 词）；15 分是英语（一）B 节的分数。",
+    "source": "Lecture 2 p2"
+  },
+  {
+    "id": "en1-11",
+    "ch": "en-1",
+    "type": "single",
+    "tag": "范文结构",
+    "kp": "14 分范文思路",
+    "diff": "进阶",
+    "stem": "讲义中 14 分范文的典型行文逻辑是：",
+    "options": [
+      "数据堆砌 → 对比 → 反问 → 结束",
+      "先道歉 → 说明原因 → 请求原谅 → 署名",
+      "直接下结论 → 罗列三个例子 → 结尾口号",
+      "现象引入 → 让步 → 明确立场 → 分层论证 → 结论"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "14 分范文先用现象引入，再让步以显客观，随后亮明立场、分层论证，最后收束，整体有层次、有观点。",
+    "source": "Lecture 2 p3"
+  },
+  {
+    "id": "en1-12",
+    "ch": "en-1",
+    "type": "judge",
+    "tag": "备考策略",
+    "kp": "字数与得分",
+    "diff": "基础",
+    "stem": "四六级作文写得越长，得分一定越高。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "评分看内容、组织与语言质量，不看绝对长度；超长但空洞、错误多反而降档。",
+    "source": "Lecture 2 p1"
+  },
+  {
+    "id": "en2-01",
+    "ch": "en-2",
+    "type": "single",
+    "tag": "文体定义",
+    "kp": "描写文",
+    "diff": "基础",
+    "stem": "描写文（description）的核心任务是：",
+    "options": [
+      "用生动具体的语言描绘人物、景物或场面，使读者如见其形、如临其境",
+      "用数据和事实说明一个事理",
+      "提出观点并用论据说服读者",
+      "按时间顺序叙述一件事情的经过"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "描写文诉诸感官与形象，把对象写得可见可感；说明文重解释，议论文重说服，记叙文重叙事。",
+    "source": "Lecture 7 p1"
+  },
+  {
+    "id": "en2-02",
+    "ch": "en-2",
+    "type": "multi",
+    "tag": "写作方法",
+    "kp": "描写顺序",
+    "diff": "基础",
+    "stem": "描写文常用的组织方法有哪些？（多选）",
+    "options": [
+      "按字母顺序罗列所有细节",
+      "按空间顺序（从上到下、从左到右等）展开",
+      "先写最显眼的部分，再写周围细节",
+      "先写次要细节，把重点留到最后"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explain": "常见三种：显著优先、空间顺序、次要—重点；字母顺序不是描写文的组织逻辑。",
+    "source": "Lecture 7 p2"
+  },
+  {
+    "id": "en2-03",
+    "ch": "en-2",
+    "type": "judge",
+    "tag": "文体特点",
+    "kp": "客观具体",
+    "diff": "基础",
+    "stem": "描写文应以主观抒情为主，细节可以凭想象补充。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "描写文要客观、具体，靠细节和感官描写让读者自己感受；凭空想象会削弱真实性。",
+    "source": "Lecture 7 p1"
+  },
+  {
+    "id": "en2-04",
+    "ch": "en-2",
+    "type": "single",
+    "tag": "图表描写",
+    "kp": "上升趋势",
+    "diff": "基础",
+    "stem": "描述图表中数据持续上升，最贴切的表达是：",
+    "options": [
+      "The figures account for an upward trend.",
+      "The figures show an upward trend.",
+      "The figures result from an upward trend.",
+      "The figures differ from an upward trend."
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "show/illustrate/demonstrate an upward trend 是描述上升趋势的固定搭配；result from 表原因，differ from 表差异。",
+    "source": "Lecture 7 p5"
+  },
+  {
+    "id": "en2-05",
+    "ch": "en-2",
+    "type": "single",
+    "tag": "图表描写",
+    "kp": "幅度形容词",
+    "diff": "基础",
+    "stem": "表示「急剧上升」时，应选用的形容词是：",
+    "options": [
+      "gradual",
+      "steady",
+      "modest",
+      "sharp"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "sharp/dramatic/drastic/steep 表急剧；gradual/moderate/modest/steady 表平缓、温和或稳定。",
+    "source": "Lecture 7 p5"
+  },
+  {
+    "id": "en2-06",
+    "ch": "en-2",
+    "type": "single",
+    "tag": "图表描写",
+    "kp": "平缓变化",
+    "diff": "基础",
+    "stem": "「缓慢而平稳地上升」应选用：",
+    "options": [
+      "a sharp rise",
+      "a dramatic rise",
+      "a drastic rise",
+      "a gradual rise"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "gradual 强调渐进、平缓；sharp/dramatic/drastic 都强调幅度大、变化猛。",
+    "source": "Lecture 7 p5"
+  },
+  {
+    "id": "en2-07",
+    "ch": "en-2",
+    "type": "fill",
+    "tag": "图表描写",
+    "kp": "下降表达",
+    "diff": "基础",
+    "stem": "请填入表示「下降」的动词（原形，一个词）：The number of visitors began to ______ after 2019.",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "decline",
+      "decrease",
+      "drop",
+      "fall"
+    ],
+    "explain": "decline/decrease/drop/fall 都可表下降；decline 最正式，常用于数据描述。",
+    "source": "Lecture 7 p5"
+  },
+  {
+    "id": "en2-08",
+    "ch": "en-2",
+    "type": "judge",
+    "tag": "人物描写",
+    "kp": "抓住特征",
+    "diff": "基础",
+    "stem": "描写人物时必须从头到脚、面面俱到，不能取舍。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "人物描写要抓主要特征和最能表现性格的细节，面面俱到会变成流水账。",
+    "source": "Lecture 7 p3"
+  },
+  {
+    "id": "en2-09",
+    "ch": "en-2",
+    "type": "single",
+    "tag": "篇章结构",
+    "kp": "描写文结构",
+    "diff": "基础",
+    "stem": "描写文常见的篇章结构是：",
+    "options": [
+      "Question → Answer → Question",
+      "Introduction（点明对象与总体印象）→ Body（细节描写）→ Conclusion（收束感受）",
+      "Problem → Solution → Evaluation",
+      "Thesis → Counter-argument → Refutation"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "描写文通常先交代对象和整体印象，再展开细节，最后收束，形成完整画面。",
+    "source": "Lecture 7 p6"
+  },
+  {
+    "id": "en2-10",
+    "ch": "en-2",
+    "type": "multi",
+    "tag": "描写对象",
+    "kp": "描写文类型",
+    "diff": "基础",
+    "stem": "讲义把描写文分为哪几类？（多选）",
+    "options": [
+      "实验报告",
+      "图表描写",
+      "场景描写",
+      "人物描写"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explain": "描写文常见三类：图表（数据趋势）、人物、场景；实验报告属于说明/科技写作。",
+    "source": "Lecture 7 p7"
+  },
+  {
+    "id": "en2-11",
+    "ch": "en-2",
+    "type": "judge",
+    "tag": "图表描写",
+    "kp": "先总后分",
+    "diff": "进阶",
+    "stem": "图表描写通常应先概述总体趋势，再给出关键数据细节。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "先总述（overall trend）再分述（key figures），读者才能迅速抓住重点。",
+    "source": "Lecture 7 p5"
+  },
+  {
+    "id": "en2-12",
+    "ch": "en-2",
+    "type": "fill",
+    "tag": "图表描写",
+    "kp": "outnumber",
+    "diff": "进阶",
+    "stem": "填入一个动词：In 2023, online learners ______ classroom learners by nearly two to one.（数量超过）",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "outnumber",
+      "outnumbered",
+      "outnumbering"
+    ],
+    "explain": "outnumber 表示「在数量上超过」，是图表对比中的高分动词。",
+    "source": "Lecture 7 p5"
+  },
+  {
+    "id": "en3-01",
+    "ch": "en-3",
+    "type": "single",
+    "tag": "文体定义",
+    "kp": "说明文",
+    "diff": "基础",
+    "stem": "说明文（exposition）的主要目的是：",
+    "options": [
+      "记录一天中发生的事件",
+      "提出主张并驳斥对立观点",
+      "解释事物或事理，使读者获得知识、理解原因与规律",
+      "用形象语言描绘景物"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "说明文以解释为核心，对象可以是具体事物，也可以是抽象事理（原因、构造、特性、规律）。",
+    "source": "Lecture 8 p1"
+  },
+  {
+    "id": "en3-02",
+    "ch": "en-3",
+    "type": "multi",
+    "tag": "说明方法",
+    "kp": "三大写法",
+    "diff": "基础",
+    "stem": "说明文常用的说明方法包括哪些？（多选）",
+    "options": [
+      "举例（exemplification）",
+      "抒情（lyricism）",
+      "分析（cause and effect）",
+      "对比（comparison and contrast）"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explain": "举例、对比、因果分析是说明文的三大基本写法；抒情属于描写/散文手法。",
+    "source": "Lecture 8 p2"
+  },
+  {
+    "id": "en3-03",
+    "ch": "en-3",
+    "type": "judge",
+    "tag": "对比",
+    "kp": "可比性",
+    "diff": "基础",
+    "stem": "对比的两个对象可以毫无共同点，随便拿来比较也能说明问题。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "对比对象必须具有可比性（同属一类或有共同维度），否则比较没有意义。",
+    "source": "Lecture 8 p2"
+  },
+  {
+    "id": "en3-04",
+    "ch": "en-3",
+    "type": "single",
+    "tag": "举例表达",
+    "kp": "a case in point",
+    "diff": "基础",
+    "stem": "下列哪个表达最适合用来「举例」？",
+    "options": [
+      "On the contrary…",
+      "A case in point is…",
+      "As a result of…",
+      "In contrast to…"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "a case in point 意为「一个恰当的例子」；其余分别表对比、因果、转折。",
+    "source": "Lecture 8 p3"
+  },
+  {
+    "id": "en3-05",
+    "ch": "en-3",
+    "type": "single",
+    "tag": "对比表达",
+    "kp": "similar",
+    "diff": "基础",
+    "stem": "表示「相似」时，应选用的连接词是：",
+    "options": [
+      "likewise",
+      "despite",
+      "conversely",
+      "whereas"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "likewise/similarly 表相似；whereas/conversely/despite 表对照或让步。",
+    "source": "Lecture 8 p4"
+  },
+  {
+    "id": "en3-06",
+    "ch": "en-3",
+    "type": "single",
+    "tag": "对比表达",
+    "kp": "contrast",
+    "diff": "基础",
+    "stem": "表示「对比、相反」时，应选用的表达是：",
+    "options": [
+      "as a result",
+      "in addition",
+      "in contrast",
+      "for instance"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "in contrast / on the contrary / conversely 表对照；in addition 表递进，as a result 表结果。",
+    "source": "Lecture 8 p4"
+  },
+  {
+    "id": "en3-07",
+    "ch": "en-3",
+    "type": "single",
+    "tag": "因果表达",
+    "kp": "result in",
+    "diff": "基础",
+    "stem": "「A 导致 B」的正确表达是：",
+    "options": [
+      "A results in B",
+      "A is a result of B",
+      "A is caused by B",
+      "A results from B"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "result in = 导致（后接结果）；result from / be caused by = 由……造成（后接原因）。",
+    "source": "Lecture 8 p5"
+  },
+  {
+    "id": "en3-08",
+    "ch": "en-3",
+    "type": "single",
+    "tag": "因果表达",
+    "kp": "result from",
+    "diff": "进阶",
+    "stem": "「B 是由 A 造成的」应表达为：",
+    "options": [
+      "B contributes to A",
+      "B leads to A",
+      "B results from A",
+      "B results in A"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "result from 后接原因，主语是结果；results in / leads to / contributes to 后面接结果。",
+    "source": "Lecture 8 p5"
+  },
+  {
+    "id": "en3-09",
+    "ch": "en-3",
+    "type": "judge",
+    "tag": "因果表达",
+    "kp": "result from 方向",
+    "diff": "进阶",
+    "stem": "在 result from 结构中，from 后面跟的是原因。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "X results from Y = X 由 Y 造成，Y 是原因；方向与 result in 正好相反。",
+    "source": "Lecture 8 p5"
+  },
+  {
+    "id": "en3-10",
+    "ch": "en-3",
+    "type": "single",
+    "tag": "篇章类型",
+    "kp": "说明文三类",
+    "diff": "基础",
+    "stem": "讲义归纳的说明文三种类型是：",
+    "options": [
+      "描写型、记叙型、抒情型",
+      "例证型、比较对照型、因果分析型",
+      "申请型、邀请型、道歉型",
+      "图表型、人物型、场景型"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "说明文按组织方式分为例证型（exemplification）、比较对照型（comparison & contrast）、因果分析型（cause & effect）。",
+    "source": "Lecture 8 p6"
+  },
+  {
+    "id": "en3-11",
+    "ch": "en-3",
+    "type": "single",
+    "tag": "组织模式",
+    "kp": "point-by-point",
+    "diff": "进阶",
+    "stem": "比较对照型中，「逐点交替」的组织模式称为：",
+    "options": [
+      "Block",
+      "Point by Point",
+      "Exemplification",
+      "Cause and Effect"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "Point by Point 是按维度交替比较（A 的第一点 vs B 的第一点）；Block 是整体先讲 A 再讲 B。",
+    "source": "Lecture 8 p7"
+  },
+  {
+    "id": "en3-12",
+    "ch": "en-3",
+    "type": "single",
+    "tag": "组织模式",
+    "kp": "block",
+    "diff": "进阶",
+    "stem": "「整体模式」的比较对照写法称为：",
+    "options": [
+      "Problem–Solution",
+      "Point by Point",
+      "Block / Subject by Subject",
+      "Thesis–Refutation"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "Block 模式先集中讲对象 A 的全部特点，再集中讲对象 B，适合差异明显的两个对象。",
+    "source": "Lecture 8 p7"
+  },
+  {
+    "id": "en3-13",
+    "ch": "en-3",
+    "type": "fill",
+    "tag": "篇章类型",
+    "kp": "exemplification",
+    "diff": "基础",
+    "stem": "「例证型说明文」的英文术语是 ______。",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "exemplification",
+      "exemplification essay",
+      "example"
+    ],
+    "explain": "exemplification 即「举例说明」，是说明文最常用的组织方式之一。",
+    "source": "Lecture 8 p6"
+  },
+  {
+    "id": "en3-14",
+    "ch": "en-3",
+    "type": "multi",
+    "tag": "举例要求",
+    "kp": "好例子的标准",
+    "diff": "基础",
+    "stem": "说明文中，好的例子应满足哪些要求？（多选）",
+    "options": [
+      "有代表性",
+      "具体生动",
+      "真实可信",
+      "越长越好"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explain": "例子要真实、有代表性、具体生动并有启发性；长度不是标准，切题和说明力才是。",
+    "source": "Lecture 8 p3"
+  },
+  {
+    "id": "en4-01",
+    "ch": "en-4",
+    "type": "multi",
+    "tag": "三要素",
+    "kp": "议论文三要素",
+    "diff": "基础",
+    "stem": "议论文的三要素是哪些？（多选）",
+    "options": [
+      "论证（reasoning）",
+      "论据（evidence）",
+      "抒情（emotion）",
+      "论点（thesis）"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explain": "论点、论据、论证是议论文的三要素；抒情不是议论文的构成要素。",
+    "source": "Lecture 9 p1"
+  },
+  {
+    "id": "en4-02",
+    "ch": "en-4",
+    "type": "judge",
+    "tag": "论据",
+    "kp": "论据数量",
+    "diff": "基础",
+    "stem": "议论文中论据堆得越多越好，不需要考虑论证是否合理。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "论据要为论点服务，关键在于论证合理、切题；堆砌无关论据反而削弱说服力。",
+    "source": "Lecture 9 p2"
+  },
+  {
+    "id": "en4-03",
+    "ch": "en-4",
+    "type": "single",
+    "tag": "立论型",
+    "kp": "主体结构",
+    "diff": "基础",
+    "stem": "立论型议论文的主体段通常怎样展开？",
+    "options": [
+      "先承认对方有理，再全盘否定",
+      "列举数据后不作解释",
+      "围绕中心论点分层给出理由和论据，逐层推进",
+      "按时间顺序讲一个故事"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "立论型以正面论证为主：提出论点后，用理由、例子、数据等分层支撑，最后重申结论。",
+    "source": "Lecture 9 p3"
+  },
+  {
+    "id": "en4-04",
+    "ch": "en-4",
+    "type": "single",
+    "tag": "驳论型",
+    "kp": "驳论顺序",
+    "diff": "进阶",
+    "stem": "驳论型议论文在批驳对方观点前，首先应当：",
+    "options": [
+      "先引用名人名言",
+      "准确概括对方的观点，再指出其漏洞",
+      "先讲自己的经历",
+      "直接宣布对方错误，不必复述"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "先公平、准确地概括对方观点（concession/summary），再指出论据或推理的漏洞，批驳才有针对性。",
+    "source": "Lecture 9 p4"
+  },
+  {
+    "id": "en4-05",
+    "ch": "en-4",
+    "type": "single",
+    "tag": "论点",
+    "kp": "thesis 位置",
+    "diff": "基础",
+    "stem": "议论文的中心论点（thesis statement）通常放在：",
+    "options": [
+      "任意一段中间",
+      "文章最后一句",
+      "引言段末尾",
+      "标题里"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "中心论点通常出现在引言段末尾，起统领全文的作用；结论段再以不同措辞重申。",
+    "source": "Lecture 9 p2"
+  },
+  {
+    "id": "en4-06",
+    "ch": "en-4",
+    "type": "single",
+    "tag": "驳论",
+    "kp": "批驳步骤",
+    "diff": "进阶",
+    "stem": "批驳对立观点时，比较合理的顺序是：",
+    "options": [
+      "概括对方观点 → 指出漏洞 → 给出反例或反证 → 回到己方立场",
+      "只列举数据 → 不作解释",
+      "先道歉 → 再让步 → 不表态",
+      "给出己方立场 → 忽略对方 → 结束"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "驳论讲究「先立靶、再打靶」：准确概括、指出漏洞、用反例或反证击破，最后回到自己的立场。",
+    "source": "Lecture 9 p4"
+  },
+  {
+    "id": "en4-07",
+    "ch": "en-4",
+    "type": "judge",
+    "tag": "篇章组织",
+    "kp": "批驳位置",
+    "diff": "进阶",
+    "stem": "在「有立有驳」型议论文中，批驳部分可以放在正面论证之前，也可以放在之后。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "两种组织都常见：先驳后立（先破后立）或先立后驳；关键是逻辑连贯、立场一致。",
+    "source": "Lecture 9 p5"
+  },
+  {
+    "id": "en4-08",
+    "ch": "en-4",
+    "type": "multi",
+    "tag": "篇章类型",
+    "kp": "议论文三类",
+    "diff": "基础",
+    "stem": "讲义把议论文分为哪几类？（多选）",
+    "options": [
+      "说明型",
+      "立论型",
+      "驳论型",
+      "有立有驳型"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explain": "议论文按论证方式分为立论型、有立有驳型（综合型）、驳论型；说明型属于说明文。",
+    "source": "Lecture 9 p3"
+  },
+  {
+    "id": "en4-09",
+    "ch": "en-4",
+    "type": "fill",
+    "tag": "论点",
+    "kp": "thesis statement",
+    "diff": "基础",
+    "stem": "「中心论点」的英文术语是 ______ statement。",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "thesis",
+      "thesis statement"
+    ],
+    "explain": "thesis statement 是全文的中心主张，通常一句话，放在引言段末尾。",
+    "source": "Lecture 9 p2"
+  },
+  {
+    "id": "en4-10",
+    "ch": "en-4",
+    "type": "single",
+    "tag": "论证",
+    "kp": "以理服人",
+    "diff": "基础",
+    "stem": "议论文的论证核心是：",
+    "options": [
+      "用反问句代替论证",
+      "用华丽辞藻堆砌",
+      "用理由和证据以理服人",
+      "用强烈情绪感染读者"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "议论文靠逻辑和证据说服读者；情绪、辞藻、反问只能辅助，不能替代论证。",
+    "source": "Lecture 9 p1"
+  },
+  {
+    "id": "en4-11",
+    "ch": "en-4",
+    "type": "judge",
+    "tag": "驳论型",
+    "kp": "有破有立",
+    "diff": "进阶",
+    "stem": "驳论型议论文只需要批驳对方，不必提出自己的主张。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "驳论也要「有破有立」：批驳之后必须亮出自己的立场，否则文章没有落点。",
+    "source": "Lecture 9 p4"
+  },
+  {
+    "id": "en4-12",
+    "ch": "en-4",
+    "type": "single",
+    "tag": "结论段",
+    "kp": "结论功能",
+    "diff": "基础",
+    "stem": "议论文结论段最主要的功能是：",
+    "options": [
+      "重申论点、总结论证，并给出呼吁或展望",
+      "详细展开新的论据",
+      "逐条复述全文每一句话",
+      "提出一个全新的论点"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "结论段收束全文：重申立场、概括要点，可提出建议或展望，但不引入全新论点。",
+    "source": "Lecture 9 p6"
+  },
+  {
+    "id": "en4-13",
+    "ch": "en-4",
+    "type": "multi",
+    "tag": "论据",
+    "kp": "论据类型",
+    "diff": "基础",
+    "stem": "下列哪些可以作为议论文的论据？（多选）",
+    "options": [
+      "个人情绪宣泄",
+      "事实与数据",
+      "具体事例",
+      "权威观点或研究结论"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explain": "事实、数据、事例、权威观点都可作论据；情绪宣泄不是论据。",
+    "source": "Lecture 9 p2"
+  },
+  {
+    "id": "en4-14",
+    "ch": "en-4",
+    "type": "judge",
+    "tag": "语言",
+    "kp": "客观克制",
+    "diff": "基础",
+    "stem": "议论文的语言应尽量客观、克制，避免情绪化表达。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "议论文以理服人，语气应客观、克制、有分寸；过度情绪化会削弱可信度。",
+    "source": "Lecture 9 p7"
+  }
+];
+
+</script>
+<script>
+/* 英语写作积累 · 专题 5–8（选项已由 tools/rebalance_en.js 打散） */
+window.EN_QUESTIONS = (window.EN_QUESTIONS || []).concat([
+  {
+    "id": "en5-01",
+    "ch": "en-5",
+    "type": "single",
+    "tag": "开头段",
+    "kp": "开头段词数",
+    "diff": "基础",
+    "stem": "四六级作文开头段比较合适的长度是：",
+    "options": [
+      "40–60 词",
+      "80–100 词",
+      "10–20 词",
+      "120 词以上"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "开头段不宜过长，40–60 词内完成「切入话题 + 表明立场」最稳妥。",
+    "source": "核心句型 2.1"
+  },
+  {
+    "id": "en5-02",
+    "ch": "en-5",
+    "type": "multi",
+    "tag": "开头段",
+    "kp": "开头三要求",
+    "diff": "基础",
+    "stem": "好的开头段应做到哪些？（多选）",
+    "options": [
+      "展示语言功底",
+      "迅速切入话题",
+      "明确全文立场",
+      "把所有论据先列一遍"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explain": "开头段三件事：切入、亮功底、表态；论据应留到主体段展开。",
+    "source": "核心句型 2.1"
+  },
+  {
+    "id": "en5-03",
+    "ch": "en-5",
+    "type": "single",
+    "tag": "开头句型",
+    "kp": "现象描述",
+    "diff": "基础",
+    "stem": "「In recent years, there has been a growing awareness of…」属于哪类开头？",
+    "options": [
+      "设问式",
+      "引言式",
+      "现象描述式",
+      "数据引用式"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "该句描述近年逐渐增强的社会意识，属于现象描述式开头。",
+    "source": "核心句型 2.1"
+  },
+  {
+    "id": "en5-04",
+    "ch": "en-5",
+    "type": "single",
+    "tag": "开头句型",
+    "kp": "数据引用",
+    "diff": "基础",
+    "stem": "「According to a recent survey conducted by…, approximately X% of respondents…」属于哪类开头？",
+    "options": [
+      "对比式",
+      "数据引用式",
+      "现象描述式",
+      "设问式"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "引用调查数据增强客观性和说服力，是数据引用式开头。",
+    "source": "核心句型 2.1"
+  },
+  {
+    "id": "en5-05",
+    "ch": "en-5",
+    "type": "single",
+    "tag": "开头句型",
+    "kp": "设问式",
+    "diff": "基础",
+    "stem": "「Have you ever pondered over…?」属于哪类开头？",
+    "options": [
+      "共识式",
+      "设问式",
+      "让步式",
+      "数据引用式"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "以问句引发读者思考，是设问式开头；注意设问后要尽快给出自己的回答。",
+    "source": "核心句型 2.1"
+  },
+  {
+    "id": "en5-06",
+    "ch": "en-5",
+    "type": "single",
+    "tag": "开头句型",
+    "kp": "共识引出",
+    "diff": "基础",
+    "stem": "「It is universally acknowledged that…」属于哪类开头？",
+    "options": [
+      "共识引出式",
+      "设问式",
+      "对比式",
+      "数据引用式"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "借用普遍共识引出话题，属于共识引出式，语气正式、稳妥。",
+    "source": "核心句型 2.1"
+  },
+  {
+    "id": "en5-07",
+    "ch": "en-5",
+    "type": "judge",
+    "tag": "倒装",
+    "kp": "Hardly 倒装",
+    "diff": "进阶",
+    "stem": "「Hardly a day goes by without…」使用了倒装结构。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "否定副词 Hardly 置于句首，句子部分倒装（a day goes by 为陈述语序的倒装变体），强调「几乎每天」。",
+    "source": "核心句型 2.1"
+  },
+  {
+    "id": "en5-08",
+    "ch": "en-5",
+    "type": "fill",
+    "tag": "修辞",
+    "kp": "not uncommon",
+    "diff": "进阶",
+    "stem": "「It is not uncommon to see…」中，not uncommon 使用的修辞手法是 ______（中文作答）。",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "双重否定",
+      "否定之否定",
+      "double negative"
+    ],
+    "explain": "not uncommon = 并不罕见，用双重否定弱化绝对化、增强分寸感，是议论文常见修辞。",
+    "source": "核心句型 2.1"
+  },
+  {
+    "id": "en5-09",
+    "ch": "en-5",
+    "type": "single",
+    "tag": "主体句型",
+    "kp": "让步",
+    "diff": "基础",
+    "stem": "主体段中「Admittedly, …, yet…」的功能是：",
+    "options": [
+      "先让步再转折，使论证更客观",
+      "表示举例",
+      "表示总结",
+      "表示因果"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "Admittedly 引出让步，yet 转折回到己方立场，能显示思维的辩证性。",
+    "source": "核心句型 2.2"
+  },
+  {
+    "id": "en5-10",
+    "ch": "en-5",
+    "type": "single",
+    "tag": "结尾句型",
+    "kp": "呼吁建议",
+    "diff": "基础",
+    "stem": "「It is high time that we took action to…」在结尾段的作用是：",
+    "options": [
+      "引用数据",
+      "发出呼吁、提出建议",
+      "举例说明",
+      "概括对方观点"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "It is high time that… 是典型的呼吁句型，常用于结尾提出行动建议（从句用过去式）。",
+    "source": "核心句型 2.3"
+  },
+  {
+    "id": "en5-11",
+    "ch": "en-5",
+    "type": "multi",
+    "tag": "过渡",
+    "kp": "过渡类型",
+    "diff": "基础",
+    "stem": "段落之间常见的过渡关系包括哪些？（多选）",
+    "options": [
+      "递进",
+      "转折",
+      "强调",
+      "因果"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explain": "递进（Moreover）、转折（Nevertheless）、因果（Consequently）、强调（Above all）都是常用过渡关系。",
+    "source": "核心句型 2.4"
+  },
+  {
+    "id": "en5-12",
+    "ch": "en-5",
+    "type": "single",
+    "tag": "备考策略",
+    "kp": "句型数量",
+    "diff": "基础",
+    "stem": "讲义建议，一篇 30 分钟作文熟练调用多少个核心句型即可？",
+    "options": [
+      "越多越好",
+      "1–2 个",
+      "5–8 个",
+      "20 个以上"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "掌握 5–8 个高质量句型并熟练变通，比堆砌几十个生硬句型更有效。",
+    "source": "核心句型 前言"
+  },
+  {
+    "id": "en5-13",
+    "ch": "en-5",
+    "type": "judge",
+    "tag": "备考策略",
+    "kp": "句型使用",
+    "diff": "基础",
+    "stem": "句型应当原封不动地死记硬背、整句照搬。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "正确做法是仿写、改写、替换关键词，让句型适配具体题目；整句照搬容易跑题、生硬。",
+    "source": "核心句型 前言"
+  },
+  {
+    "id": "en5-14",
+    "ch": "en-5",
+    "type": "fill",
+    "tag": "话题句型",
+    "kp": "spark discussion",
+    "diff": "进阶",
+    "stem": "「The issue has sparked widespread discussion.」中 sparked 在此处的意思是 ______（中文）。",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "引发",
+      "引起",
+      "激起",
+      "触发"
+    ],
+    "explain": "spark 本义「点燃」，此处引申为「引发（讨论/争议）」，是话题类作文的高频动词。",
+    "source": "核心句型 2.8"
+  },
+  {
+    "id": "en6-01",
+    "ch": "en-6",
+    "type": "single",
+    "tag": "系动词",
+    "kp": "remain",
+    "diff": "基础",
+    "stem": "「The problem remains unsolved.」中 remain 的作用是：",
+    "options": [
+      "实义动词，表示停留",
+      "情态动词，表示可能",
+      "系动词，表示状态延续",
+      "助动词，构成时态"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "remain + 形容词/过去分词作表语，表示「仍然处于某种状态」，是写作中常用的系动词。",
+    "source": "核心语法 1.1"
+  },
+  {
+    "id": "en6-02",
+    "ch": "en-6",
+    "type": "fill",
+    "tag": "系动词",
+    "kp": "prove / turn out",
+    "diff": "基础",
+    "stem": "「The plan ______ (证明) to be effective.」请填入一个动词（原形）。",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "proved",
+      "proves",
+      "turned out",
+      "turns out"
+    ],
+    "explain": "prove / turn out to be… 表示「证明是、结果是」，常接 to be 结构作表语。",
+    "source": "核心语法 1.1"
+  },
+  {
+    "id": "en6-03",
+    "ch": "en-6",
+    "type": "single",
+    "tag": "双宾",
+    "kp": "provide sb with sth",
+    "diff": "基础",
+    "stem": "「The school provides students ______ free access to the library.」空格应填：",
+    "options": [
+      "of",
+      "to",
+      "for",
+      "with"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "provide sb with sth = provide sth for sb；写作中 with 结构更常用。",
+    "source": "核心语法 1.1"
+  },
+  {
+    "id": "en6-04",
+    "ch": "en-6",
+    "type": "single",
+    "tag": "宾补",
+    "kp": "make sb do",
+    "diff": "基础",
+    "stem": "「The new policy makes it easier for students to…」中 it 的作用是：",
+    "options": [
+      "形式宾语，真正宾语是 to…",
+      "形式主语",
+      "关系代词",
+      "强调词"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "make + it + 形容词 + to do 中，it 是形式宾语，真正宾语是后面的不定式。",
+    "source": "核心语法 1.1"
+  },
+  {
+    "id": "en6-05",
+    "ch": "en-6",
+    "type": "judge",
+    "tag": "there be",
+    "kp": "与 have 区别",
+    "diff": "基础",
+    "stem": "there be 结构表示「拥有」，可以与 have 随意互换。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "there be 表示「某处存在」，have 表示「拥有」；两者语义不同，不能随意互换。",
+    "source": "核心语法 1.1"
+  },
+  {
+    "id": "en6-06",
+    "ch": "en-6",
+    "type": "judge",
+    "tag": "there be",
+    "kp": "主谓一致",
+    "diff": "进阶",
+    "stem": "there be 句型的谓语单复数由后面的真正主语决定。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "there be 是倒装，be 的单复数看后面的主语：There are two reasons… / There is a reason…",
+    "source": "核心语法 1.1"
+  },
+  {
+    "id": "en6-07",
+    "ch": "en-6",
+    "type": "single",
+    "tag": "虚拟语气",
+    "kp": "high time",
+    "diff": "进阶",
+    "stem": "「It is high time that we ______ more attention to mental health.」应填：",
+    "options": [
+      "will pay",
+      "have paid",
+      "pay",
+      "paid"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "It is high time that… 从句用一般过去时（或 should + 动词原形）表示虚拟，故用 paid。",
+    "source": "核心语法 1.7"
+  },
+  {
+    "id": "en6-08",
+    "ch": "en-6",
+    "type": "single",
+    "tag": "倒装",
+    "kp": "Not only",
+    "diff": "进阶",
+    "stem": "「Not only ______ the problem, but it also offers a solution.」应填：",
+    "options": [
+      "does the report analyze",
+      "the report does analyze",
+      "the report analyzes",
+      "analyzes the report"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "Not only 置于句首时，主句要部分倒装：助动词 + 主语 + 实义动词，故用 does the report analyze。",
+    "source": "核心语法 1.7"
+  },
+  {
+    "id": "en6-09",
+    "ch": "en-6",
+    "type": "judge",
+    "tag": "状语从句",
+    "kp": "although/but",
+    "diff": "基础",
+    "stem": "although 与 but 可以在同一个句子里连用。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "although 与 but 不能连用，二者择一；同理 because 与 so 也不连用。",
+    "source": "核心语法 1.5"
+  },
+  {
+    "id": "en6-10",
+    "ch": "en-6",
+    "type": "single",
+    "tag": "主谓一致",
+    "kp": "neither…nor",
+    "diff": "进阶",
+    "stem": "「Neither the students nor the teacher ______ aware of the change.」应填：",
+    "options": [
+      "are",
+      "were",
+      "be",
+      "is"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "neither…nor 连接主语时，谓语遵循「就近原则」，靠近谓语的是 the teacher，故用 is。",
+    "source": "核心语法 1.2"
+  },
+  {
+    "id": "en6-11",
+    "ch": "en-6",
+    "type": "multi",
+    "tag": "名词性从句",
+    "kp": "四类从句",
+    "diff": "基础",
+    "stem": "名词性从句包括哪几类？（多选）",
+    "options": [
+      "同位语从句",
+      "主语从句",
+      "表语从句",
+      "宾语从句"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explain": "名词性从句包括主语、宾语、表语、同位语从句四类，写作中常用于提升句式多样性。",
+    "source": "核心语法 1.3"
+  },
+  {
+    "id": "en6-12",
+    "ch": "en-6",
+    "type": "single",
+    "tag": "定语从句",
+    "kp": "关系词",
+    "diff": "基础",
+    "stem": "「The book ______ I borrowed from the library is worth reading.」应填：",
+    "options": [
+      "what",
+      "which",
+      "who",
+      "where"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "先行词 book 是物，关系代词用 which/that；what 不能引导定语从句。",
+    "source": "核心语法 1.4"
+  },
+  {
+    "id": "en6-13",
+    "ch": "en-6",
+    "type": "single",
+    "tag": "状语从句",
+    "kp": "unless",
+    "diff": "基础",
+    "stem": "「You will fail ______ you work harder.」应填：",
+    "options": [
+      "if",
+      "because",
+      "so that",
+      "unless"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "unless = if…not（除非），表示「如果不更努力就会失败」。",
+    "source": "核心语法 1.5"
+  },
+  {
+    "id": "en6-14",
+    "ch": "en-6",
+    "type": "single",
+    "tag": "状语从句",
+    "kp": "provided that",
+    "diff": "进阶",
+    "stem": "「______ you submit the form before Friday, your application will be considered.」应填：",
+    "options": [
+      "As though",
+      "Even though",
+      "Provided that",
+      "In case"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "provided that = on condition that（只要），提出条件，常用于正式文体。",
+    "source": "核心语法 1.5"
+  },
+  {
+    "id": "en6-15",
+    "ch": "en-6",
+    "type": "judge",
+    "tag": "让步状语从句",
+    "kp": "no matter + 疑问词",
+    "diff": "进阶",
+    "stem": "「no matter + 疑问词」与「疑问词 + -ever」在引导让步状语从句时基本可以互换。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "no matter what = whatever，no matter how = however，二者都引导让步状语从句。",
+    "source": "核心语法 1.5"
+  },
+  {
+    "id": "en6-16",
+    "ch": "en-6",
+    "type": "fill",
+    "tag": "强调句",
+    "kp": "It is…that…",
+    "diff": "基础",
+    "stem": "强调句的基本结构是：It is / It was + 被强调部分 + ______ + 其余部分。",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "that",
+      "who"
+    ],
+    "explain": "强调句用 It is/was…that/who… 结构；被强调部分指人时可用 who，其余用 that。",
+    "source": "核心语法 1.7"
+  },
+  {
+    "id": "en7-01",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "动词",
+    "kp": "advocate",
+    "diff": "基础",
+    "stem": "「Many educators advocate a more flexible curriculum.」中 advocate 的意思是：",
+    "options": [
+      "复制",
+      "反对",
+      "忽视",
+      "提倡、主张"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "advocate 意为公开提倡、主张，可替换 support / call for，是议论文高频动词。",
+    "source": "高频词汇 3.1"
+  },
+  {
+    "id": "en7-02",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "动词",
+    "kp": "cultivate",
+    "diff": "基础",
+    "stem": "下列哪个词最适合替换「develop students' creativity」中的 develop？",
+    "options": [
+      "delay",
+      "cultivate",
+      "borrow",
+      "destroy"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "cultivate 本义「耕种」，引申为培养（能力、习惯、兴趣），比 develop 更书面。",
+    "source": "高频词汇 3.1"
+  },
+  {
+    "id": "en7-03",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "动词",
+    "kp": "facilitate",
+    "diff": "基础",
+    "stem": "「The new platform facilitates communication between teachers and students.」中 facilitates 的意思是：",
+    "options": [
+      "推迟",
+      "促进、使便利",
+      "禁止",
+      "阻碍"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "facilitate = make easier，促进、便利，是替换 help 的高分动词。",
+    "source": "高频词汇 3.1"
+  },
+  {
+    "id": "en7-04",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "动词",
+    "kp": "jeopardize",
+    "diff": "进阶",
+    "stem": "「Staying up late may jeopardize your health.」中 jeopardize 的意思是：",
+    "options": [
+      "危及、损害",
+      "忽略",
+      "改善",
+      "保证"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "jeopardize 意为使处于危险中、危及，常用于健康、环境、就业等话题。",
+    "source": "高频词汇 3.1"
+  },
+  {
+    "id": "en7-05",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "动词",
+    "kp": "mitigate",
+    "diff": "进阶",
+    "stem": "「Planting trees can mitigate the effects of climate change.」中 mitigate 的意思是：",
+    "options": [
+      "忽视",
+      "加剧",
+      "缓解、减轻",
+      "测量"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "mitigate = make less severe，缓解、减轻，常与 effects / impact / risk 搭配。",
+    "source": "高频词汇 3.1"
+  },
+  {
+    "id": "en7-06",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "动词",
+    "kp": "exacerbate",
+    "diff": "进阶",
+    "stem": "「The shortage of teachers exacerbates the problem.」中 exacerbates 的意思是：",
+    "options": [
+      "缓解",
+      "解释",
+      "解决",
+      "加剧、使恶化"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "exacerbate 意为使（问题、病情）恶化，是 mitigate 的反义高分词。",
+    "source": "高频词汇 3.1"
+  },
+  {
+    "id": "en7-07",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "动词",
+    "kp": "undermine",
+    "diff": "进阶",
+    "stem": "「Constant criticism can undermine a child's confidence.」中 undermine 的意思是：",
+    "options": [
+      "建立",
+      "忽视",
+      "增强",
+      "削弱、逐渐破坏"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "undermine 意为从根基上削弱、暗中破坏，常与 confidence / authority / trust 搭配。",
+    "source": "高频词汇 3.1"
+  },
+  {
+    "id": "en7-08",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "动词",
+    "kp": "harness",
+    "diff": "进阶",
+    "stem": "「We should harness the power of technology for good.」中 harness 的意思是：",
+    "options": [
+      "放弃",
+      "利用、驾驭",
+      "害怕",
+      "限制"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "harness 本义「给马上挽具」，引申为利用（资源、力量），科技类作文常用。",
+    "source": "高频词汇 3.1"
+  },
+  {
+    "id": "en7-09",
+    "ch": "en-7",
+    "type": "fill",
+    "tag": "形容词",
+    "kp": "numerous",
+    "diff": "基础",
+    "stem": "填入一个形容词替换 many：There are ______ reasons for this phenomenon.",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "numerous",
+      "countless",
+      "various",
+      "a wealth of"
+    ],
+    "explain": "numerous / countless 可替换 many；a wealth of 后接不可数或复数名词，也表「大量」。",
+    "source": "高频词汇 3.6"
+  },
+  {
+    "id": "en7-10",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "替换表",
+    "kp": "good",
+    "diff": "基础",
+    "stem": "下列哪组词最适合替换「good」？",
+    "options": [
+      "quick / fast",
+      "small / tiny",
+      "bad / harmful",
+      "desirable / beneficial"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "desirable（可取的）、beneficial（有益的）、rewarding、advantageous 都可提升 good 的表达层次。",
+    "source": "高频词汇 3.6"
+  },
+  {
+    "id": "en7-11",
+    "ch": "en-7",
+    "type": "single",
+    "tag": "替换表",
+    "kp": "important",
+    "diff": "基础",
+    "stem": "下列哪组词最适合替换「important」？",
+    "options": [
+      "crucial / indispensable",
+      "difficult / hard",
+      "interesting / funny",
+      "common / usual"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "crucial、vital、indispensable、paramount 都是 important 的正式替换。",
+    "source": "高频词汇 3.6"
+  },
+  {
+    "id": "en7-12",
+    "ch": "en-7",
+    "type": "judge",
+    "tag": "用词策略",
+    "kp": "高分词的用法",
+    "diff": "基础",
+    "stem": "写作中高分词用得越生僻越好，不必考虑搭配是否正确。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "高分词贵在准确、搭配地道；生僻却用错会扣分，宁可少而准，不可多而错。",
+    "source": "高频词汇 前言"
+  },
+  {
+    "id": "en8-01",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "申请信",
+    "kp": "申请开头",
+    "diff": "基础",
+    "stem": "申请信最得体的开头句是：",
+    "options": [
+      "I want this job very much.",
+      "You must give me the job.",
+      "I am writing to formally apply for the position of…",
+      "Hello, I am here for the job."
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "I am writing to formally apply for… 正式、直接、得体；其余过于口语或强硬。",
+    "source": "书信 开头段"
+  },
+  {
+    "id": "en8-02",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "邀请信",
+    "kp": "邀请开头",
+    "diff": "基础",
+    "stem": "邀请信最得体的开头句是：",
+    "options": [
+      "Come if you want.",
+      "You have to come to our party.",
+      "On behalf of our school, it is my great pleasure to invite you to…",
+      "I invite you."
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "On behalf of…, it is my great pleasure to invite you to… 礼貌、正式，适合正式邀请。",
+    "source": "书信 开头段"
+  },
+  {
+    "id": "en8-03",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "推荐信",
+    "kp": "推荐开头",
+    "diff": "基础",
+    "stem": "推荐信最得体的开头句是：",
+    "options": [
+      "I am delighted to learn that… and I would strongly recommend…",
+      "He is good. Trust me.",
+      "You should take him.",
+      "I recommend him because I like him."
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "I am delighted to learn that… I would strongly recommend… 先建立语境再推荐，正式且有理据。",
+    "source": "书信 开头段"
+  },
+  {
+    "id": "en8-04",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "感谢信",
+    "kp": "感谢开头",
+    "diff": "基础",
+    "stem": "感谢信最得体的开头句是：",
+    "options": [
+      "Thanks a lot for everything.",
+      "You helped me, so I write this.",
+      "I owe you one.",
+      "I am writing to express my sincere gratitude for…"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "I am writing to express my sincere gratitude for… 正式、具体，是感谢信的标准开头。",
+    "source": "书信 开头段"
+  },
+  {
+    "id": "en8-05",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "道歉信",
+    "kp": "道歉开头",
+    "diff": "基础",
+    "stem": "道歉信最得体的开头句是：",
+    "options": [
+      "Sorry, my bad.",
+      "It is not my fault.",
+      "I did nothing wrong.",
+      "I am afraid I must apologize for…"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "I am afraid I must apologize for… 语气正式、承担责任；后续应说明原因并提出补救。",
+    "source": "书信 开头段"
+  },
+  {
+    "id": "en8-06",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "分点",
+    "kp": "第一点",
+    "diff": "基础",
+    "stem": "书信主体展开第一个理由时，最合适的表达是：",
+    "options": [
+      "First and foremost, …",
+      "In conclusion, …",
+      "By the way, …",
+      "Last but not least, …"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "First and foremost 用于第一点；Last but not least 用于最后一点；In conclusion 用于收束。",
+    "source": "书信 分点句型"
+  },
+  {
+    "id": "en8-07",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "分点",
+    "kp": "最后一点",
+    "diff": "基础",
+    "stem": "书信主体最后一点常用的表达是：",
+    "options": [
+      "First of all, …",
+      "For instance, …",
+      "Last but certainly not least, …",
+      "In contrast, …"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "Last but certainly not least 用于最后一点，既标明顺序又强调其重要性。",
+    "source": "书信 分点句型"
+  },
+  {
+    "id": "en8-08",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "举例",
+    "kp": "A case in point",
+    "diff": "基础",
+    "stem": "书信中举例说明，最合适的表达是：",
+    "options": [
+      "In summary, …",
+      "As a result, …",
+      "A case in point is…",
+      "On the contrary, …"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "A case in point is…（一个恰当的例子是）用于举例；其余表结果、转折、总结。",
+    "source": "书信 举例句型"
+  },
+  {
+    "id": "en8-09",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "礼貌请求",
+    "kp": "请求句型",
+    "diff": "基础",
+    "stem": "书信中礼貌请求对方做某事，最得体的表达是：",
+    "options": [
+      "Do it or else.",
+      "We would greatly appreciate it if you could…",
+      "I order you to…",
+      "You must do it now."
+    ],
+    "answer": [
+      1
+    ],
+    "explain": "We would greatly appreciate it if you could… 用虚拟语气弱化要求，礼貌且正式。",
+    "source": "书信 礼貌请求"
+  },
+  {
+    "id": "en8-10",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "主动帮助",
+    "kp": "帮助句型",
+    "diff": "基础",
+    "stem": "书信中表示「如有需要，我很乐意帮忙」，最得体的表达是：",
+    "options": [
+      "You can call me if you want.",
+      "Ask me later.",
+      "Should you require any assistance, please do not hesitate to let me know.",
+      "I can help you maybe."
+    ],
+    "answer": [
+      2
+    ],
+    "explain": "Should you require… 是省略 if 的倒装条件句，正式、客气，适合书信结尾主动提供帮助。",
+    "source": "书信 主动帮助"
+  },
+  {
+    "id": "en8-11",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "建议",
+    "kp": "建议句型",
+    "diff": "基础",
+    "stem": "书信中委婉提出建议，最合适的表达是：",
+    "options": [
+      "You have to change now.",
+      "I insist that you…",
+      "You are wrong.",
+      "It might be worth considering…"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "It might be worth considering… 用 might 弱化语气，是委婉建议的高分句型。",
+    "source": "书信 建议句型"
+  },
+  {
+    "id": "en8-12",
+    "ch": "en-8",
+    "type": "single",
+    "tag": "结尾",
+    "kp": "期待回复",
+    "diff": "基础",
+    "stem": "书信结尾表示「期待您的回复」，最得体的表达是：",
+    "options": [
+      "Reply me quickly.",
+      "You'd better answer me.",
+      "Waiting.",
+      "I look forward to your favorable reply."
+    ],
+    "answer": [
+      3
+    ],
+    "explain": "I look forward to your favorable reply. 是书信结尾的标准客套；也可用 Your prompt response would be greatly appreciated.",
+    "source": "书信 结尾句型"
+  },
+  {
+    "id": "en8-13",
+    "ch": "en-8",
+    "type": "judge",
+    "tag": "书信结构",
+    "kp": "开头目的",
+    "diff": "基础",
+    "stem": "书信第一段应当直接表明写信目的，而不是长篇寒暄。",
+    "options": [
+      "正确",
+      "错误"
+    ],
+    "answer": [
+      0
+    ],
+    "explain": "英文书信讲求效率：开头段一句话点明目的（I am writing to…），再展开细节。",
+    "source": "书信 开头段"
+  },
+  {
+    "id": "en8-14",
+    "ch": "en-8",
+    "type": "fill",
+    "tag": "书信句型",
+    "kp": "I am writing to",
+    "diff": "基础",
+    "stem": "书信开头「I am writing to…」的中文意思是：我写信是为了 ______。",
+    "options": [],
+    "answer": [],
+    "accept": [
+      "…",
+      "……",
+      "说明",
+      "告知",
+      "表达",
+      "申请",
+      "邀请",
+      "感谢",
+      "道歉"
+    ],
+    "explain": "I am writing to + 动词原形，用于直接点明写信目的，后接 apply / invite / express / apologize 等。",
+    "source": "书信 开头段"
+  }
+]);
+
+</script>
 <script>window.AIQ_CLOUD = { url: "https://whljvycyrmgmepqcydih.supabase.co", key: "sb_publishable_rBGPyr7NXtMniLZXIa2U2A_hg_o_qDF" };</script>
   <script>
 /* ============================================================
@@ -11035,8 +13246,13 @@ window.Cloud = (function () {
 (function () {
   "use strict";
 
-  var QUESTIONS = window.QUESTIONS || [];
-  var CHAPTERS = window.QUIZ_CHAPTERS || [];
+  var QUESTIONS = (window.QUESTIONS || []).concat(window.EN_QUESTIONS || []);
+  var CHAPTERS = (window.QUIZ_CHAPTERS || []).concat(window.EN_CHAPTERS || []);
+  var SUBJECTS = [
+    { id: "cs", name: "计算机与AI", hint: "9 个讲次 · 课程题库" },
+    { id: "en", name: "英语写作积累", hint: "8 个专题 · 四六级/考研" },
+  ];
+  function chapterSubject(c) { return (c && c.sub) || "cs"; }
   var QMAP = {};
   QUESTIONS.forEach(function (q) { QMAP[q.id] = q; });
 
@@ -11047,6 +13263,7 @@ window.Cloud = (function () {
   var themeBtn = document.getElementById("themeBtn");
   var themeIcon = document.getElementById("themeIcon");
   var footCount = document.getElementById("footCount");
+var footLead = document.getElementById("footLead");
   var acctBtn = document.getElementById("acctBtn");
   var acctIcon = document.getElementById("acctIcon");
   var acctImg = document.getElementById("acctImg");
@@ -11060,6 +13277,7 @@ window.Cloud = (function () {
       v: 1,
       attempts: {},
       skin: "ink",
+      subject: "cs",
       streak: 0,
       bestStreak: 0,
       days: {},
@@ -11076,7 +13294,9 @@ window.Cloud = (function () {
       if (!raw) return defaultState();
       var s = JSON.parse(raw);
       var d = defaultState();
-      return Object.assign(d, s, { attempts: s.attempts || {}, days: s.days || {}, profile: s.profile || {}, look: s.look || { img: "", ts: 0 } });
+      var merged = Object.assign(d, s, { attempts: s.attempts || {}, days: s.days || {}, profile: s.profile || {}, look: s.look || { img: "", ts: 0 } });
+      if (merged.subject !== "cs" && merged.subject !== "en") merged.subject = "cs";
+      return merged;
     } catch (e) {
       return defaultState();
     }
@@ -11302,12 +13522,42 @@ window.Cloud = (function () {
     go("/quiz");
   }
 
+  function curChapters() {
+    return CHAPTERS.filter(function (c) { return chapterSubject(c) === state.subject; });
+  }
+
+  function curChapterIds() {
+    return curChapters().map(function (c) { return c.id; });
+  }
+
+  function curQuestionIds() {
+    var ids = curChapterIds();
+    return QUESTIONS.filter(function (q) { return ids.indexOf(q.ch) >= 0; }).map(function (q) { return q.id; });
+  }
+
+  function subjLabel() {
+    var s = SUBJECTS.filter(function (x) { return x.id === state.subject; })[0];
+    return s ? s.name : "";
+  }
+
+  function chapterModeName() {
+    return state.subject === "en" ? "按专题练习" : "按章练习";
+  }
+
+  function subjTabs() {
+    return '<div class="seg subject-seg">' + SUBJECTS.map(function (s) {
+      return '<button data-act="subject" data-sub="' + s.id + '" class="' + (state.subject === s.id ? "on" : "") + '">' + esc(s.name) + '</button>';
+    }).join("") + '</div>';
+  }
+
   function smartIds(n) {
     n = n || 10;
-    var wrong = wrongIds();
+    var ids = curChapterIds();
+    function inSub(id) { return QMAP[id] && ids.indexOf(QMAP[id].ch) >= 0; }
+    var wrong = wrongIds().filter(inSub);
     var seen = Object.keys(state.attempts);
-    var unseen = QUESTIONS.filter(function (q) { return seen.indexOf(q.id) < 0; }).map(function (q) { return q.id; });
-    var rest = QUESTIONS.filter(function (q) { return seen.indexOf(q.id) >= 0 && wrong.indexOf(q.id) < 0; }).map(function (q) { return q.id; });
+    var unseen = QUESTIONS.filter(function (q) { return ids.indexOf(q.ch) >= 0 && seen.indexOf(q.id) < 0; }).map(function (q) { return q.id; });
+    var rest = QUESTIONS.filter(function (q) { return ids.indexOf(q.ch) >= 0 && seen.indexOf(q.id) >= 0 && wrong.indexOf(q.id) < 0; }).map(function (q) { return q.id; });
 
     var picked = [];
     shuffle(wrong).forEach(function (id) { if (picked.length < Math.min(4, n)) picked.push(id); });
@@ -11363,12 +13613,21 @@ window.Cloud = (function () {
   }
 
   function renderHome() {
-    var done = totalDone();
-    var acc = accuracy();
-    var wrong = wrongIds().length;
-    var cov = Math.round((Object.keys(state.attempts).filter(function (id) { return QMAP[id]; }).length / QUESTIONS.length) * 100);
+    var ids = curQuestionIds();
+    var done = 0, right = 0, wrong = 0, seen = 0;
+    ids.forEach(function (id) {
+      var a = state.attempts[id];
+      if (!a) return;
+      seen += 1;
+      done += (a.r || 0) + (a.w || 0);
+      right += a.r || 0;
+      if (a.last === "wrong") wrong += 1;
+    });
+    var acc = done ? Math.round((right / done) * 100) : 0;
+    var cov = ids.length ? Math.round((seen / ids.length) * 100) : 0;
+    var isEn = state.subject === "en";
 
-    var cards = CHAPTERS.map(function (c) {
+    var cards = curChapters().map(function (c) {
       var s = chapterStats(c.id);
       return (
         '<div class="chapter-card" data-act="start-ch" data-ch="' + c.id + '" role="button" tabindex="0">' +
@@ -11385,10 +13644,13 @@ window.Cloud = (function () {
     }).join("");
 
     view.innerHTML =
+      subjTabs() +
       '<section class="hero">' +
-        '<div class="eyebrow">Computer &amp; AI · 题库</div>' +
-        '<h1>' + greeting() + '，<span class="glow">今天练几道？</span></h1>' +
-        '<p>题目覆盖《计算机与人工智能》9 个讲次的核心知识点，做错自动收进错题本，连续答对会累积连击。</p>' +
+        '<div class="eyebrow">' + (isEn ? 'English Writing · 积累' : 'Computer &amp; AI · 题库') + '</div>' +
+        '<h1>' + greeting() + '，<span class="glow">' + (isEn ? '今天背几句？' : '今天练几道？') + '</span></h1>' +
+        '<p>' + (isEn
+          ? '从评分标准、描写、说明、议论，到句型、语法、词汇与书信，8 个专题按相关性串起来练；做错自动进错题本，连续答对累积连击。'
+          : '题目覆盖《计算机与人工智能》9 个讲次的核心知识点，做错自动收进错题本，连续答对会累积连击。') + '</p>' +
         '<div class="hero-actions">' +
           '<button class="btn btn-primary" data-act="start-smart">开始智能练习 →</button>' +
           '<button class="btn btn-ghost" data-act="start-review">重练错题' + (wrong ? '（' + wrong + '）' : '') + '</button>' +
@@ -11402,14 +13664,14 @@ window.Cloud = (function () {
         '<div class="stat"><div class="k">当前连击</div><div class="v">' + state.streak + '<small>连对</small></div></div>' +
       '</div>' +
 
-      '<div class="section-head"><h2>按章练习</h2><span class="hint">已覆盖 ' + cov + '% 的题目</span></div>' +
+      '<div class="section-head"><h2>' + (isEn ? '按专题练习' : '按章练习') + '</h2><span class="hint">已覆盖 ' + cov + '% 的题目</span></div>' +
       '<div class="chapter-grid">' + cards + '</div>' +
 
       '<div class="section-head"><h2>怎么练</h2><span class="hint">三条路线</span></div>' +
       '<div class="panel" style="margin:0">' +
         '<div class="source-list">' +
           '<div class="row"><span>智能练习</span><span>优先错题，其次没做过的，再随机抽满 10 题</span></div>' +
-          '<div class="row"><span>按章练习</span><span>按讲次顺序逐题过，适合课后自测</span></div>' +
+          '<div class="row"><span>' + (isEn ? '按专题练习' : '按章练习') + '</span><span>' + (isEn ? '按四六级写作专题逐题过，适合考前积累' : '按讲次顺序逐题过，适合课后自测') + '</span></div>' +
           '<div class="row"><span>错题本</span><span>答错自动收录，重做答对后自动移出</span></div>' +
         '</div>' +
       '</div>';
@@ -11417,7 +13679,16 @@ window.Cloud = (function () {
 
   /* ---------------- 视图：练习入口 ---------------- */
   function renderPractice() {
-    var cards = CHAPTERS.map(function (c) {
+    var ids = curQuestionIds();
+    var done = 0, wrong = 0;
+    ids.forEach(function (id) {
+      var a = state.attempts[id];
+      if (!a) return;
+      done += (a.r || 0) + (a.w || 0);
+      if (a.last === "wrong") wrong += 1;
+    });
+    var isEn = state.subject === "en";
+    var cards = curChapters().map(function (c) {
       var s = chapterStats(c.id);
       return (
         '<div class="chapter-card" data-act="start-ch" data-ch="' + c.id + '" role="button" tabindex="0">' +
@@ -11433,17 +13704,18 @@ window.Cloud = (function () {
     }).join("");
 
     view.innerHTML =
-      '<div class="section-head" style="margin-top:6px"><h2>练习</h2><span class="hint">共 ' + QUESTIONS.length + ' 题 · ' + CHAPTERS.length + ' 个讲次</span></div>' +
+      subjTabs() +
+      '<div class="section-head" style="margin-top:6px"><h2>练习</h2><span class="hint">' + (isEn ? '8 个写作专题 · ' : '') + '共 ' + ids.length + ' 题</span></div>' +
       '<div class="panel">' +
         '<div class="kv">' +
-          '<div class="item"><div class="k">题库总量</div><div class="v">' + QUESTIONS.length + '</div></div>' +
-          '<div class="item"><div class="k">已作答（次）</div><div class="v">' + totalDone() + '</div></div>' +
-          '<div class="item"><div class="k">错题待复习</div><div class="v">' + wrongIds().length + '</div></div>' +
+          '<div class="item"><div class="k">题库总量</div><div class="v">' + ids.length + '</div></div>' +
+          '<div class="item"><div class="k">已作答（次）</div><div class="v">' + done + '</div></div>' +
+          '<div class="item"><div class="k">错题待复习</div><div class="v">' + wrong + '</div></div>' +
         '</div>' +
         '<div class="actions"><button class="btn btn-primary" data-act="start-smart">智能练习（10 题）</button>' +
         '<button class="btn btn-ghost" data-act="start-review">重练错题</button></div>' +
       '</div>' +
-      '<div class="section-head"><h2>按章练习</h2><span class="hint">共 ' + CHAPTERS.length + ' 个讲次</span></div>' +
+      '<div class="section-head"><h2>' + (isEn ? '按专题练习' : '按章练习') + '</h2><span class="hint">共 ' + curChapters().length + (isEn ? ' 个专题' : ' 个讲次') + '</span></div>' +
       '<div class="chapter-grid">' + cards + '</div>';
   }
 
@@ -11462,7 +13734,7 @@ window.Cloud = (function () {
     var meta =
       '<div class="q-meta">' +
         '<span class="tag accent">' + esc(typeLabel(q.type)) + '</span>' +
-        '<span class="tag">' + esc(q.sec) + '</span>' +
+        '<span class="tag">' + esc(q.sec || q.tag) + '</span>' +
         '<span class="tag">' + esc(diffLabel(q.diff)) + '</span>' +
       '</div>';
 
@@ -11583,7 +13855,7 @@ window.Cloud = (function () {
       return '<div class="review-item" data-act="start-q" data-q="' + q.id + '">' +
         '<div class="no">' + esc(q.source.split(" p")[1] ? "p" + q.source.split(" p")[1] : "?") + '</div>' +
         '<div class="body"><div class="stem">' + esc(q.stem) + '</div>' +
-        '<div class="meta"><span>' + esc(q.sec) + '</span><span>' + esc(q.kp || "") + '</span></div></div></div>';
+        '<div class="meta"><span>' + esc(q.sec || q.tag) + '</span><span>' + esc(q.kp || "") + '</span></div></div></div>';
     }).join("");
 
     view.innerHTML =
@@ -11618,7 +13890,7 @@ window.Cloud = (function () {
       return '<div class="review-item" data-act="start-q" data-q="' + id + '">' +
         '<div class="no">' + (a.w || 0) + '</div>' +
         '<div class="body"><div class="stem">' + esc(q.stem) + '</div>' +
-        '<div class="meta"><span>' + esc(q.sec) + '</span><span>' + esc(q.source) + '</span><span>' + esc(q.kp || "") + '</span></div></div>' +
+        '<div class="meta"><span>' + esc(q.sec || q.tag) + '</span><span>' + esc(q.source) + '</span><span>' + esc(q.kp || "") + '</span></div></div>' +
       '</div>';
     }).join("");
 
@@ -11675,15 +13947,25 @@ window.Cloud = (function () {
 
   /* ---------------- 视图：关于 ---------------- */
   function renderAbout() {
+    var csCh = CHAPTERS.filter(function (c) { return chapterSubject(c) === "cs"; });
+    var enCh = CHAPTERS.filter(function (c) { return chapterSubject(c) === "en"; });
+    var csQ = QUESTIONS.filter(function (q) { return csCh.some(function (c) { return c.id === q.ch; }); }).length;
+    var enQ = QUESTIONS.filter(function (q) { return enCh.some(function (c) { return c.id === q.ch; }); }).length;
+    var rows = function (list) {
+      return list.map(function (c) {
+        return '<div class="row"><span>' + esc(c.name) + '</span><span>' + QUESTIONS.filter(function (q) { return q.ch === c.id; }).length + ' 题</span></div>';
+      }).join("");
+    };
     view.innerHTML =
-      '<div class="section-head" style="margin-top:6px"><h2>关于</h2><span class="hint">v0.3 · 全章版</span></div>' +
+      '<div class="section-head" style="margin-top:6px"><h2>关于</h2><span class="hint">v0.4 · 双板块</span></div>' +
       '<div class="panel">' +
-        '<div class="exp-block" style="margin-top:0">由小挽制作。题目覆盖《计算机与人工智能》全部 9 个讲次的知识点，目前共 ' + QUESTIONS.length + ' 道，含单选、多选、判断、填空与代码阅读；账号登录与跨设备同步已可用。</div>' +
+        '<div class="exp-block" style="margin-top:0">由小挽制作。目前两个板块：<b>计算机与人工智能</b>（9 个讲次 · ' + csQ + ' 题）和<b>英语写作积累</b>（8 个专题 · ' + enQ + ' 题，覆盖四六级与考研写作的评分标准、描写/说明/议论三大文体、核心句型、核心语法、高频词汇与书信模板）。含单选、多选、判断、填空；账号登录与跨设备同步已可用。</div>' +
       '</div>' +
-      '<div class="panel"><div class="section-head" style="margin:0 0 8px"><h2 style="font-size:14px">题目分布</h2></div>' +
-        '<div class="source-list">' + CHAPTERS.map(function (c) {
-          return '<div class="row"><span>' + esc(c.name) + '</span><span>' + QUESTIONS.filter(function (q) { return q.ch === c.id; }).length + ' 题</span></div>';
-        }).join("") + '</div>' +
+      '<div class="panel"><div class="section-head" style="margin:0 0 8px"><h2 style="font-size:14px">计算机与AI · 题目分布</h2></div>' +
+        '<div class="source-list">' + rows(csCh) + '</div>' +
+      '</div>' +
+      '<div class="panel"><div class="section-head" style="margin:0 0 8px"><h2 style="font-size:14px">英语写作 · 专题分布</h2></div>' +
+        '<div class="source-list">' + rows(enCh) + '</div>' +
       '</div>' +
       '<div class="panel"><div class="section-head" style="margin:0 0 8px"><h2 style="font-size:14px">说明</h2></div>' +
         '<div class="source-list">' +
@@ -11774,6 +14056,26 @@ window.Cloud = (function () {
       });
     }
 
+    if (params.sub === "en" || params.sub === "cs") {
+      if (state.subject !== params.sub) { state.subject = params.sub; save(); }
+    }
+    var brandSub = document.querySelector(".brand small");
+    if (brandSub) brandSub.textContent = state.subject === "en" ? "英语写作 · 四六级/考研" : "计算机与人工智能 · 题库";
+    if (footCount) {
+      var csCh = CHAPTERS.filter(function (c) { return chapterSubject(c) === "cs"; });
+      var csIds = csCh.map(function (c) { return c.id; });
+      var csQ = QUESTIONS.filter(function (q) { return csIds.indexOf(q.ch) >= 0; }).length;
+      if (footLead) {
+        footLead.innerHTML = state.subject === "en"
+          ? "英语写作积累 · 四六级 / 考研"
+          : "覆盖 <strong>《计算机与人工智能》</strong>全部核心知识点";
+      }
+      footCount.textContent = state.subject === "en"
+        ? curQuestionIds().length + " 题 · " + curChapters().length + " 个专题"
+        : csQ + " 题 · " + csCh.length + " 个讲次";
+    }
+
+
     // 深链接：直接带参数开始练习（#/quiz?ch=2-1 / #/quiz?smart=1 / #/quiz?q=题目id）
     if (path === "/quiz" && !session) {
       if (params.q && QMAP[params.q]) {
@@ -11784,7 +14086,7 @@ window.Cloud = (function () {
         var chOk = CHAPTERS.some(function (c) { return c.id === params.ch; });
         if (chOk) {
           var c0 = CHAPTERS.filter(function (c) { return c.id === params.ch; })[0];
-          startSession(chapterIds(params.ch), c0.short + " · 按章练习", "chapter", "ch:" + params.ch);
+          startSession(chapterIds(params.ch), c0.short + " · " + chapterModeName(), "chapter", "ch:" + params.ch);
           return;
         }
       }
@@ -11859,18 +14161,23 @@ window.Cloud = (function () {
     if (act === "next") { nextQuestion(); return; }
     if (act === "quit") { saveResume(); session = null; go("/practice"); return; }
     if (act === "home") { go("/home"); return; }
+    if (act === "subject") {
+      var sub = t.getAttribute("data-sub") === "en" ? "en" : "cs";
+      if (state.subject !== sub) { state.subject = sub; save(); render(); }
+      return;
+    }
     if (act === "start-smart") { startSession(smartIds(10), "智能练习", "smart", "smart"); return; }
     if (act === "restart-ch") {
       var rch = t.getAttribute("data-ch");
       dropResume("ch:" + rch);
       var rc = CHAPTERS.filter(function (x) { return x.id === rch; })[0];
-      startSession(chapterIds(rch), rc ? rc.short + " · 按章练习" : "按章练习", "chapter", "ch:" + rch);
+      startSession(chapterIds(rch), rc ? rc.short + " · " + chapterModeName() : "按章练习", "chapter", "ch:" + rch);
       return;
     }
     if (act === "start-ch") {
       var ch = t.getAttribute("data-ch");
       var c = CHAPTERS.filter(function (x) { return x.id === ch; })[0];
-      startSession(chapterIds(ch), c ? c.short + " · 按章练习" : "按章练习", "chapter", "ch:" + ch);
+      startSession(chapterIds(ch), c ? c.short + " · " + chapterModeName() : "按章练习", "chapter", "ch:" + ch);
       return;
     }
     if (act === "start-review") {
