@@ -513,6 +513,8 @@ button, input, select { font-family: inherit; font-size: inherit; color: inherit
 .exp-block .li { display: flex; gap: 8px; margin: 5px 0; }
 .exp-block .li i { font-style: normal; color: var(--muted); flex: none; }
 .exp-src { color: var(--muted); font-size: 12px; margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); }
+.joke { display: flex; gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line); color: var(--muted); font-size: 12.5px; line-height: 1.7; }
+.joke-tag { flex: none; color: var(--accent); font-weight: 600; }
 
 /* ---------------- 结果页 ---------------- */
 .result { text-align: center; padding: 46px 26px; }
@@ -13484,6 +13486,105 @@ window.Cloud = (function () {
     { id: "en", name: "英语写作积累", hint: "7 个专题 · 四六级/考研" },
   ];
   function chapterSubject(c) { return (c && c.sub) || "cs"; }
+  var JOKES = {
+    "1-1": [
+      "1956 年达特茅斯会议开了两个月，会没开完，AI 的“三起两落”先开了两回。",
+      "图灵测试的机器要是反问“你是人吗”，这局算它赢还是它出局？",
+      "专家系统最怕知识库更新——像背题库的人，一换教材就露馅。"
+    ],
+    "2-1": [
+      "程序的三要素是输入、处理、输出；我的一天：输入咖啡，处理消息，输出 bug。",
+      "0.1+0.2≠0.3 不是计算机算错，是它不肯用十进制哄你。",
+      "运算符优先级记不住的人，最后都学会了加括号——和吵架一样。"
+    ],
+    "2-2": [
+      "列表能改，元组不能改；像我的计划和我的实际执行。",
+      "字典查 key 是 O(1)，我找眼镜是 O(n)——眼镜从不在它该在的地方。",
+      "继承是“儿子会爹的”，多态是“儿子偏不按爹的来”。"
+    ],
+    "3-1": [
+      "监督学习有答案，无监督没答案，强化学习只有分数——三种老师，三种绝望。",
+      "训练集 100%、测试集 50%，这叫过拟合，也叫“在家练得挺好，一上台忘词”。",
+      "pandas 的 axis=0 是行、axis=1 是列；每次都要想一下，说明我还没 axis 对齐。"
+    ],
+    "3-2": [
+      "K-Means 的 K 是你定的，类是你猜的，结果是你信的。",
+      "逻辑回归虽然叫回归，干的是分类；像“大学物理”叫物理，干的是数学。",
+      "强化学习：奖励给对了叫策略，给错了叫玄学。"
+    ],
+    "4-1": [
+      "“乒乓球拍卖完了”是拍卖还是拍/卖？jieba 分词也会沉默。",
+      "TF-IDF：一个词在这篇多、全集中少就越重要——“作业”在期末周分量最重。",
+      "word2vec 里 king−man+woman≈queen；我：论文−睡眠+咖啡≈一片空白。"
+    ],
+    "5-1": [
+      "RGB 叠出彩色，我熬夜后的脸色是第四通道：灰。",
+      "高斯滤波磨平噪声也磨掉细节，像美颜，也像我的记忆。",
+      "边缘检测找灰度突变，所以照片里最先被框出来的，永远是我的黑眼圈。"
+    ],
+    "6-1": [
+      "注意力机制让每个词都看所有词，只有我在看手机。",
+      "温度调高回答更有创意；我今晚的温度是 0，只想原样复读。",
+      "预训练什么都读，微调专项补课，对齐学会别说错话——像极了长大。"
+    ],
+    "7-1": [
+      "智能体四组件：感知、规划、行动、记忆；我：看见作业、计划明天、打开手机、忘记计划。",
+      "多智能体协作最怕的不是任务难，是都在等对方先动手。",
+      "规划器说三思而后行，执行器说先跑再说，于是它学会了边跑边想。"
+    ],
+    "cs": [
+      "计算机里最玄的三件事：缓存、时区、还有“我这儿能跑”。",
+      "写代码 10 分钟，调环境 2 小时——环境才是真正的毕业设计。",
+      "程序员的浪漫：0 和 1 之间，还夹着一个 bug。"
+    ],
+    "en-2": [
+      "描写文要五感：看见手机、听见闹钟、闻到外卖、摸到键盘、尝到苦。",
+      "图表作文：上升 surge，下降 plunge；我的成绩曲线叫 fluctuate。",
+      "from left to right：我的书桌从左到右是书、书、泡面、书。"
+    ],
+    "en-3": [
+      "说明文三写法：举例、对比、因果；解释“为什么没写作业”时三种一起用。",
+      "举例不是堆例子，是让例子替你说理——所以 I have a friend 是万能句。",
+      "因果分析最怕倒果为因：先定结论再找理由，那叫议论文。"
+    ],
+    "en-4": [
+      "议论文三要素：论点、论据、论证；我的三要素：想写、没写、下次一定。",
+      "驳论不是骂人，是先承认对方有道理，再说“但是”——家庭群里尤其好用。",
+      "论点放段首读者一眼看见；放段尾，老师一眼看不见。"
+    ],
+    "en-5": [
+      "强调句 It is … that …：强调谁就把谁框起来，比如 It is 作业 that keeps me up。",
+      "Hardly a day goes by without…：字面“几乎不”，实际“天天都”。",
+      "倒装为强调把状语提前：Never have I ever… 写完作业。"
+    ],
+    "en-6": [
+      "定语从句是名词的跟班，状语从句交代时间、地点和理由。",
+      "虚拟语气 If I had studied…：翻译过来叫“早知道就”。",
+      "非谓语三件套：to do 想做，doing 在做，done 做完了却在后悔。"
+    ],
+    "en-7": [
+      "高分替换：important→crucial，many→numerous；我只会 very very。",
+      "词伙要搭对：make a decision、take measures；take a decision 能懂，但老师会皱眉。",
+      "词汇像盐，少了没味，多了齁——关键是在对的句子里放一撮。"
+    ],
+    "en-8": [
+      "书信第一句就说目的：I am writing to…；寒暄两行，老师找不到重点。",
+      "Yours sincerely 配已知姓名，Yours faithfully 配不知姓名——写错人怪。",
+      "道歉信三步：道歉、解释、补救；像极了迟交作业的我。"
+    ],
+    "en": [
+      "英语写作的尽头是词伙：词认识，搭配不认识。",
+      "写作文先搭骨架再填肉；我常常先写标题，然后开始发呆。",
+      "语法是路牌，词汇是油；只背单词不学语法，等于推着车看路牌。"
+    ]
+  };
+  function jokeFor(q) {
+    if (!q) return "";
+    var pool = JOKES[q.ch] || JOKES[String(q.ch || "").indexOf("en-") === 0 ? "en" : "cs"];
+    if (!pool || !pool.length) return "";
+    var i = Math.floor(session.idx / 3) % pool.length;
+    return pool[i];
+  }
   var QMAP = {};
   QUESTIONS.forEach(function (q) { QMAP[q.id] = q; });
 
@@ -14028,11 +14129,15 @@ var footLead = document.getElementById("footLead");
         '<span class="spacer"></span><button class="btn btn-ghost" data-act="quit">退出</button></div>';
 
     var explain = session.graded ? renderExplain(q) : "";
+    var jokeText = (session.idx % 3 === 2) ? jokeFor(q) : "";
+    var joke = jokeText
+      ? '<div class="joke"><span class="joke-tag">❄ 小挽的冷笑话</span><span>' + esc(jokeText) + '</span></div>'
+      : "";
 
     view.innerHTML =
       '<div class="quiz-shell">' + head +
         '<div class="q-card">' + meta +
-          '<p class="q-stem">' + esc(q.stem) + '</p>' + code + body + actions + explain +
+          '<p class="q-stem">' + esc(q.stem) + '</p>' + code + body + actions + explain + joke +
         '</div>' +
       '</div>';
 
